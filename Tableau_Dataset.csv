@@ -1,0 +1,1501 @@
+Order_ID,Order_Date,Customer_Name,City,Restaurant_Name,Food_Category,Quantity,Order_Amount_INR,Discount_Percent,Delivery_Time_Minutes,Payment_Mode,Order_Status,Customer_Rating
+FD0001,2025-11-12,Customer_079,Nagpur,Nagpur Cafe,Chinese,3,671.2,10,42,Credit Card,Delivered,4.0
+FD0002,2025-10-01,Customer_034,Ahmedabad,Ahmedabad Bistro,South Indian,1,127.64,0,36,Cash,Delivered,4.0
+FD0003,2025-09-29,Customer_050,Ahmedabad,Ahmedabad Spice House,Desserts,1,128.82,0,21,Credit Card,Delivered,4.0
+FD0004,2026-04-11,Customer_060,Ahmedabad,Ahmedabad Kitchen,Indian,2,359.12,10,16,Wallet,Delivered,3.0
+FD0005,2026-04-14,Customer_060,Nashik,Nashik Express,Burger,5,705.04,10,24,Cash,Delivered,3.0
+FD0006,2025-05-16,Customer_085,Pune,Pune Food Hub,Burger,2,251.22,15,35,Debit Card,Delivered,4.0
+FD0007,2026-03-11,Customer_012,Pune,Pune Spice House,Pizza,2,517.91,5,44,Credit Card,Delivered,5.0
+FD0008,2026-09-11,Customer_036,Delhi,Delhi Bistro,Chinese,2,547.07,0,18,UPI,Delivered,4.0
+FD0009,2025-11-25,Customer_081,Thane,Thane Food Hub,South Indian,2,169.9,0,26,UPI,Delivered,4.0
+FD0010,2026-08-23,Customer_002,Nashik,Nashik Cafe,Pizza,2,295.57,10,34,UPI,Delivered,4.0
+FD0011,2025-06-04,Customer_118,Hyderabad,Hyderabad Express,Pizza,2,648.97,15,44,UPI,Delivered,5.0
+FD0012,2025-06-21,Customer_109,Hyderabad,Hyderabad Spice House,South Indian,1,136.79,5,20,Debit Card,Cancelled,
+FD0013,2026-08-21,Customer_027,Chennai,Chennai Express,Chinese,2,452.85,10,47,UPI,Delivered,5.0
+FD0014,2025-06-11,Customer_114,Mumbai,Mumbai Express,Pizza,3,749.19,0,51,UPI,Cancelled,
+FD0015,2026-06-05,Customer_120,Thane,Thane Bistro,Healthy,2,443.46,0,50,UPI,Delivered,5.0
+FD0016,2026-04-10,Customer_112,Thane,Thane Spice House,Chinese,1,200.12,10,20,UPI,Delivered,4.0
+FD0017,2026-03-20,Customer_062,Pune,Pune Food Hub,Healthy,1,194.79,0,37,UPI,Delivered,3.0
+FD0018,2026-10-09,Customer_001,Delhi,Delhi Food Hub,Chinese,4,854.34,5,28,Cash,Delivered,5.0
+FD0019,2025-06-05,Customer_056,Thane,Thane Cafe,Chinese,2,402.89,5,47,Credit Card,Delivered,3.0
+FD0020,2025-06-08,Customer_033,Bengaluru,Bengaluru Bistro,Biryani,3,1376.86,0,30,UPI,Delivered,5.0
+FD0021,2026-09-09,Customer_110,Ahmedabad,Ahmedabad Kitchen,Burger,1,165.0,0,32,UPI,Delivered,4.0
+FD0022,2026-04-01,Customer_062,Nagpur,Nagpur Spice House,Indian,2,378.37,15,27,UPI,Delivered,4.0
+FD0023,2025-10-06,Customer_114,Hyderabad,Hyderabad Spice House,Pizza,2,549.88,0,48,UPI,Delivered,4.0
+FD0024,2026-08-27,Customer_097,Chennai,Chennai Express,Healthy,3,657.03,10,31,Credit Card,Delivered,4.0
+FD0025,2025-11-06,Customer_101,Ahmedabad,Ahmedabad Express,Indian,2,468.65,0,15,UPI,Delivered,5.0
+FD0026,2025-08-08,Customer_089,Bengaluru,Bengaluru Food Hub,Indian,3,489.15,20,41,Credit Card,Delivered,5.0
+FD0027,2026-03-13,Customer_059,Ahmedabad,Ahmedabad Express,Desserts,2,284.1,0,45,Cash,Delivered,5.0
+FD0028,2026-02-16,Customer_115,Ahmedabad,Ahmedabad Kitchen,Pizza,3,724.32,20,34,Credit Card,Delayed,3.0
+FD0029,2026-06-16,Customer_120,Nagpur,Nagpur Cafe,Healthy,1,168.44,0,38,Credit Card,Delivered,5.0
+FD0030,2026-05-27,Customer_088,Hyderabad,Hyderabad Spice House,Desserts,2,122.32,20,41,Debit Card,Delivered,5.0
+FD0031,2026-06-03,Customer_111,Delhi,Delhi Food Hub,Biryani,2,500.39,15,37,UPI,Delivered,4.0
+FD0032,2026-09-19,Customer_011,Ahmedabad,Ahmedabad Kitchen,Indian,2,525.06,10,25,UPI,Delivered,5.0
+FD0033,2026-04-26,Customer_001,Hyderabad,Hyderabad Express,Healthy,1,313.0,10,12,UPI,Delivered,4.0
+FD0034,2026-07-07,Customer_087,Mumbai,Mumbai Food Hub,Burger,2,280.6,0,40,Wallet,Delivered,3.0
+FD0035,2025-07-09,Customer_083,Mumbai,Mumbai Express,Desserts,1,144.26,0,37,UPI,Delivered,4.0
+FD0036,2025-05-13,Customer_098,Chennai,Chennai Cafe,South Indian,3,451.93,0,44,UPI,Delivered,3.0
+FD0037,2025-02-08,Customer_030,Thane,Thane Express,Desserts,4,525.93,10,49,UPI,Delivered,4.0
+FD0038,2026-05-14,Customer_065,Hyderabad,Hyderabad Spice House,Biryani,4,876.19,10,25,Wallet,Delivered,5.0
+FD0039,2025-02-06,Customer_062,Delhi,Delhi Spice House,Biryani,1,244.73,10,45,Wallet,Delivered,4.0
+FD0040,2026-06-09,Customer_066,Bengaluru,Bengaluru Food Hub,Biryani,2,483.67,20,31,Debit Card,Delivered,5.0
+FD0041,2025-04-10,Customer_019,Nagpur,Nagpur Express,Chinese,2,686.03,0,35,Credit Card,Delivered,5.0
+FD0042,2026-03-01,Customer_049,Delhi,Delhi Spice House,Indian,2,257.52,10,22,Credit Card,Delivered,4.0
+FD0043,2026-01-18,Customer_012,Pune,Pune Bistro,Chinese,3,607.46,10,41,Credit Card,Delivered,5.0
+FD0044,2025-08-30,Customer_064,Bengaluru,Bengaluru Spice House,Chinese,3,587.6,20,34,UPI,Delivered,4.0
+FD0045,2025-11-27,Customer_047,Bengaluru,Bengaluru Express,Pizza,1,322.08,0,31,UPI,Delivered,4.0
+FD0046,2025-01-10,Customer_109,Mumbai,Mumbai Cafe,Desserts,4,728.03,0,27,Wallet,Delivered,2.0
+FD0047,2026-06-01,Customer_054,Mumbai,Mumbai Express,Indian,3,411.68,5,36,Credit Card,Delivered,5.0
+FD0048,2025-04-21,Customer_086,Nagpur,Nagpur Kitchen,Desserts,5,468.01,15,49,UPI,Delivered,5.0
+FD0049,2026-05-21,Customer_101,Nashik,Nashik Kitchen,Indian,2,404.98,0,30,UPI,Delivered,3.0
+FD0050,2026-01-28,Customer_120,Pune,Pune Food Hub,Chinese,1,128.31,15,37,Debit Card,Delivered,4.0
+FD0051,2025-09-03,Customer_087,Hyderabad,Hyderabad Kitchen,Chinese,2,494.63,5,38,Cash,Delivered,4.0
+FD0052,2026-07-23,Customer_015,Nashik,Nashik Spice House,Indian,2,390.27,0,34,Debit Card,Cancelled,
+FD0053,2025-08-15,Customer_002,Nashik,Nashik Bistro,Burger,1,138.3,5,37,UPI,Delivered,4.0
+FD0054,2026-02-28,Customer_064,Pune,Pune Cafe,Healthy,2,498.35,15,38,Cash,Delivered,3.0
+FD0055,2025-03-18,Customer_009,Nagpur,Nagpur Express,Biryani,2,411.14,10,52,Debit Card,Delayed,4.0
+FD0056,2025-08-20,Customer_077,Ahmedabad,Ahmedabad Cafe,Pizza,1,223.98,5,43,Credit Card,Delivered,3.0
+FD0057,2025-02-26,Customer_078,Mumbai,Mumbai Cafe,Chinese,3,684.86,15,39,UPI,Delivered,5.0
+FD0058,2026-04-23,Customer_092,Ahmedabad,Ahmedabad Cafe,Biryani,4,683.36,15,37,Cash,Delivered,5.0
+FD0059,2025-12-11,Customer_115,Nagpur,Nagpur Kitchen,Biryani,1,210.07,15,49,UPI,Delivered,2.0
+FD0060,2025-07-19,Customer_109,Delhi,Delhi Express,Chinese,2,382.31,15,22,Debit Card,Delivered,4.0
+FD0061,2026-10-31,Customer_065,Nagpur,Nagpur Cafe,Burger,2,296.44,10,15,Credit Card,Delivered,4.0
+FD0062,2025-09-02,Customer_013,Nashik,Nashik Kitchen,Pizza,1,264.36,5,36,Wallet,Delivered,4.0
+FD0063,2025-12-28,Customer_061,Ahmedabad,Ahmedabad Cafe,Burger,4,424.83,0,40,Credit Card,Delivered,2.0
+FD0064,2025-07-20,Customer_004,Hyderabad,Hyderabad Spice House,Burger,2,311.21,15,39,Cash,Delivered,4.0
+FD0065,2025-11-15,Customer_104,Hyderabad,Hyderabad Food Hub,Healthy,3,623.91,0,43,Wallet,Delivered,4.0
+FD0066,2025-10-17,Customer_113,Delhi,Delhi Spice House,Pizza,5,1063.56,0,12,Credit Card,Delivered,3.0
+FD0067,2025-02-04,Customer_006,Delhi,Delhi Bistro,Pizza,2,576.02,10,24,Credit Card,Delivered,4.0
+FD0068,2025-03-16,Customer_035,Pune,Pune Kitchen,South Indian,1,144.95,5,17,Cash,Delivered,4.0
+FD0069,2025-08-04,Customer_028,Bengaluru,Bengaluru Bistro,Burger,2,270.97,0,38,Credit Card,Delayed,3.0
+FD0070,2025-04-11,Customer_023,Chennai,Chennai Cafe,Pizza,1,275.91,0,43,Debit Card,Delivered,3.0
+FD0071,2026-01-16,Customer_011,Nagpur,Nagpur Bistro,Chinese,4,833.78,15,54,Cash,Delivered,4.0
+FD0072,2026-09-07,Customer_030,Thane,Thane Bistro,Indian,2,582.16,5,24,Credit Card,Delivered,5.0
+FD0073,2025-10-04,Customer_062,Thane,Thane Bistro,Indian,1,236.49,0,35,Debit Card,Delivered,3.0
+FD0074,2025-08-01,Customer_100,Nashik,Nashik Cafe,South Indian,2,320.85,0,22,Wallet,Delivered,4.0
+FD0075,2025-01-12,Customer_111,Thane,Thane Kitchen,Healthy,2,391.98,15,35,UPI,Delivered,3.0
+FD0076,2026-02-02,Customer_054,Delhi,Delhi Kitchen,Burger,3,309.53,0,45,UPI,Delivered,5.0
+FD0077,2026-01-06,Customer_023,Hyderabad,Hyderabad Spice House,Indian,3,762.23,10,33,Credit Card,Delayed,3.0
+FD0078,2026-06-17,Customer_005,Ahmedabad,Ahmedabad Kitchen,Chinese,2,351.62,15,30,Wallet,Delivered,4.0
+FD0079,2025-05-14,Customer_082,Thane,Thane Bistro,South Indian,4,452.56,5,14,UPI,Cancelled,
+FD0080,2026-05-12,Customer_011,Nagpur,Nagpur Spice House,Biryani,3,1128.55,0,30,Cash,Cancelled,
+FD0081,2025-05-17,Customer_001,Bengaluru,Bengaluru Kitchen,Biryani,1,377.48,5,54,UPI,Cancelled,
+FD0082,2026-02-12,Customer_042,Hyderabad,Hyderabad Bistro,Chinese,2,465.86,20,29,UPI,Delivered,4.0
+FD0083,2025-04-19,Customer_040,Delhi,Delhi Kitchen,Biryani,2,642.12,0,19,UPI,Delivered,4.0
+FD0084,2025-05-05,Customer_118,Nagpur,Nagpur Bistro,Chinese,2,475.08,0,23,Credit Card,Delayed,4.0
+FD0085,2025-06-18,Customer_029,Chennai,Chennai Kitchen,Burger,3,405.49,20,45,UPI,Delayed,3.0
+FD0086,2025-07-23,Customer_113,Nagpur,Nagpur Kitchen,Chinese,1,135.03,10,28,UPI,Delivered,4.0
+FD0087,2026-01-26,Customer_045,Pune,Pune Express,Biryani,1,176.13,5,36,Wallet,Delivered,5.0
+FD0088,2026-08-23,Customer_028,Nagpur,Nagpur Kitchen,Pizza,1,198.44,0,39,Debit Card,Delivered,4.0
+FD0089,2026-08-09,Customer_069,Pune,Pune Express,Indian,2,571.98,0,31,Debit Card,Delayed,4.0
+FD0090,2025-11-25,Customer_034,Nashik,Nashik Spice House,Chinese,2,455.47,0,35,Wallet,Delayed,4.0
+FD0091,2026-01-06,Customer_045,Pune,Pune Kitchen,Burger,1,205.17,0,37,Credit Card,Delivered,4.0
+FD0092,2025-12-22,Customer_064,Ahmedabad,Ahmedabad Food Hub,Burger,5,829.44,10,16,UPI,Delivered,4.0
+FD0093,2025-08-18,Customer_112,Bengaluru,Bengaluru Kitchen,Desserts,2,237.9,15,52,Credit Card,Cancelled,
+FD0094,2025-01-02,Customer_091,Thane,Thane Spice House,Healthy,1,182.82,5,35,UPI,Delivered,4.0
+FD0095,2025-08-02,Customer_078,Pune,Pune Express,Biryani,2,458.28,10,39,UPI,Delayed,2.0
+FD0096,2026-07-20,Customer_119,Mumbai,Mumbai Cafe,Pizza,2,502.08,10,41,UPI,Delivered,4.0
+FD0097,2025-09-03,Customer_086,Nashik,Nashik Express,Biryani,2,543.11,10,36,Credit Card,Cancelled,
+FD0098,2025-08-18,Customer_049,Pune,Pune Spice House,Indian,2,440.29,0,42,UPI,Delivered,5.0
+FD0099,2025-05-13,Customer_097,Chennai,Chennai Bistro,Biryani,4,776.25,10,35,UPI,Delivered,4.0
+FD0100,2026-09-02,Customer_110,Thane,Thane Cafe,Burger,2,145.86,20,12,UPI,Delivered,4.0
+FD0101,2025-09-25,Customer_063,Delhi,Delhi Express,Biryani,1,210.36,15,45,Cash,Delivered,5.0
+FD0102,2025-12-31,Customer_103,Nashik,Nashik Bistro,Indian,2,366.21,0,29,Cash,Cancelled,
+FD0103,2026-05-14,Customer_003,Ahmedabad,Ahmedabad Express,Biryani,3,1227.27,5,51,UPI,Delivered,4.0
+FD0104,2025-10-02,Customer_044,Nagpur,Nagpur Spice House,Burger,3,637.04,0,34,Cash,Delivered,4.0
+FD0105,2026-06-03,Customer_084,Thane,Thane Kitchen,Pizza,2,337.78,0,37,Wallet,Delivered,5.0
+FD0106,2025-02-16,Customer_076,Thane,Thane Express,Pizza,3,672.03,15,30,UPI,Delivered,3.0
+FD0107,2026-01-05,Customer_061,Pune,Pune Food Hub,Chinese,3,598.86,20,48,Wallet,Delivered,4.0
+FD0108,2025-11-05,Customer_036,Nashik,Nashik Bistro,Indian,1,232.89,5,42,Credit Card,Delivered,4.0
+FD0109,2026-05-16,Customer_029,Nashik,Nashik Bistro,Desserts,2,265.19,0,35,Credit Card,Delivered,4.0
+FD0110,2025-02-05,Customer_062,Thane,Thane Kitchen,Pizza,2,493.02,0,32,UPI,Delivered,4.0
+FD0111,2026-07-05,Customer_033,Mumbai,Mumbai Express,Chinese,3,891.92,5,49,Credit Card,Delivered,4.0
+FD0112,2025-11-07,Customer_086,Bengaluru,Bengaluru Cafe,Indian,1,164.65,15,42,UPI,Delivered,4.0
+FD0113,2025-09-24,Customer_008,Mumbai,Mumbai Cafe,Healthy,1,191.51,5,36,Wallet,Cancelled,
+FD0114,2025-05-09,Customer_055,Ahmedabad,Ahmedabad Express,Burger,3,433.29,10,24,Debit Card,Delivered,5.0
+FD0115,2025-02-03,Customer_064,Nagpur,Nagpur Kitchen,Chinese,2,444.27,5,34,UPI,Delivered,4.0
+FD0116,2025-12-16,Customer_016,Delhi,Delhi Bistro,Indian,2,362.54,0,34,Debit Card,Delivered,4.0
+FD0117,2026-08-19,Customer_101,Delhi,Delhi Bistro,Indian,2,415.16,0,56,Debit Card,Delivered,3.0
+FD0118,2025-03-08,Customer_108,Mumbai,Mumbai Bistro,Burger,2,371.43,0,27,UPI,Delivered,4.0
+FD0119,2025-06-27,Customer_042,Bengaluru,Bengaluru Food Hub,Biryani,1,214.84,20,12,Credit Card,Delivered,3.0
+FD0120,2026-07-25,Customer_024,Nagpur,Nagpur Kitchen,Biryani,3,732.76,20,25,Wallet,Delivered,5.0
+FD0121,2026-06-24,Customer_110,Mumbai,Mumbai Spice House,Burger,5,597.14,5,12,Credit Card,Delivered,4.0
+FD0122,2025-08-03,Customer_079,Nagpur,Nagpur Kitchen,Burger,1,195.98,10,53,Debit Card,Delivered,5.0
+FD0123,2026-09-17,Customer_097,Nashik,Nashik Express,Indian,2,480.27,10,26,UPI,Delivered,4.0
+FD0124,2025-09-11,Customer_009,Ahmedabad,Ahmedabad Food Hub,Pizza,1,301.3,5,43,UPI,Delivered,4.0
+FD0125,2026-09-13,Customer_117,Bengaluru,Bengaluru Cafe,Chinese,3,770.76,20,30,Credit Card,Cancelled,
+FD0126,2025-01-26,Customer_074,Ahmedabad,Ahmedabad Kitchen,Biryani,2,479.82,10,12,UPI,Delivered,5.0
+FD0127,2025-08-10,Customer_113,Bengaluru,Bengaluru Cafe,South Indian,2,378.02,0,30,Credit Card,Delivered,3.0
+FD0128,2026-10-07,Customer_010,Thane,Thane Express,South Indian,1,107.12,15,12,Credit Card,Delivered,5.0
+FD0129,2026-02-11,Customer_088,Hyderabad,Hyderabad Express,Indian,2,406.36,0,43,UPI,Delivered,4.0
+FD0130,2025-01-17,Customer_008,Delhi,Delhi Express,Chinese,2,605.71,0,28,UPI,Delivered,3.0
+FD0131,2025-12-16,Customer_116,Bengaluru,Bengaluru Food Hub,Burger,1,197.75,0,23,Cash,Delayed,4.0
+FD0132,2025-02-24,Customer_030,Nagpur,Nagpur Express,Biryani,4,1013.95,5,39,Wallet,Delivered,4.0
+FD0133,2025-01-28,Customer_080,Nagpur,Nagpur Express,Biryani,2,546.55,0,41,Cash,Delivered,4.0
+FD0134,2025-12-24,Customer_087,Ahmedabad,Ahmedabad Kitchen,South Indian,2,287.01,5,45,UPI,Delayed,4.0
+FD0135,2026-10-08,Customer_024,Bengaluru,Bengaluru Bistro,Pizza,4,1070.62,15,44,UPI,Delivered,3.0
+FD0136,2026-01-01,Customer_037,Ahmedabad,Ahmedabad Cafe,Chinese,4,1144.1,10,12,UPI,Delivered,4.0
+FD0137,2025-03-02,Customer_014,Pune,Pune Food Hub,Pizza,3,498.28,20,51,UPI,Delivered,4.0
+FD0138,2025-05-27,Customer_099,Thane,Thane Express,Chinese,4,662.25,0,31,UPI,Delivered,4.0
+FD0139,2026-09-03,Customer_044,Pune,Pune Spice House,Chinese,2,454.06,15,59,Wallet,Cancelled,
+FD0140,2025-03-02,Customer_014,Pune,Pune Food Hub,Burger,2,392.01,5,32,UPI,Delivered,4.0
+FD0141,2026-03-27,Customer_021,Pune,Pune Spice House,Indian,1,251.69,0,32,Credit Card,Delivered,3.0
+FD0142,2025-12-06,Customer_004,Bengaluru,Bengaluru Spice House,Indian,5,758.24,5,27,UPI,Delivered,3.0
+FD0143,2025-02-04,Customer_074,Delhi,Delhi Spice House,Healthy,2,407.53,5,31,Cash,Delivered,4.0
+FD0144,2026-03-03,Customer_055,Ahmedabad,Ahmedabad Food Hub,South Indian,2,401.12,10,45,Credit Card,Delayed,3.0
+FD0145,2025-12-05,Customer_045,Hyderabad,Hyderabad Cafe,Biryani,2,345.76,10,36,Debit Card,Delivered,4.0
+FD0146,2025-07-02,Customer_088,Thane,Thane Express,Pizza,5,1188.27,0,39,Debit Card,Delivered,4.0
+FD0147,2025-04-28,Customer_101,Pune,Pune Cafe,Indian,2,471.79,0,28,Debit Card,Delivered,4.0
+FD0148,2025-11-18,Customer_051,Pune,Pune Kitchen,Desserts,3,461.5,5,28,UPI,Delivered,5.0
+FD0149,2025-09-20,Customer_042,Thane,Thane Food Hub,Burger,3,734.12,0,35,UPI,Delivered,5.0
+FD0150,2026-05-26,Customer_065,Ahmedabad,Ahmedabad Bistro,South Indian,2,253.14,15,21,Cash,Delivered,4.0
+FD0151,2025-11-05,Customer_044,Bengaluru,Bengaluru Cafe,Pizza,1,131.0,5,41,Cash,Delivered,5.0
+FD0152,2025-05-31,Customer_086,Ahmedabad,Ahmedabad Kitchen,Desserts,4,378.58,15,32,UPI,Delivered,4.0
+FD0153,2026-09-21,Customer_076,Chennai,Chennai Spice House,Indian,2,493.36,0,17,Credit Card,Delivered,4.0
+FD0154,2026-04-01,Customer_001,Mumbai,Mumbai Express,Burger,1,200.26,0,30,Cash,Delivered,3.0
+FD0155,2025-07-04,Customer_116,Nagpur,Nagpur Bistro,Healthy,1,253.58,5,35,UPI,Delivered,4.0
+FD0156,2025-05-23,Customer_101,Delhi,Delhi Express,Pizza,2,266.7,0,48,UPI,Delivered,5.0
+FD0157,2026-05-15,Customer_041,Pune,Pune Food Hub,Indian,1,163.71,5,19,Debit Card,Cancelled,
+FD0158,2026-10-20,Customer_017,Delhi,Delhi Cafe,Indian,2,463.1,0,23,Credit Card,Delivered,5.0
+FD0159,2025-05-05,Customer_021,Pune,Pune Bistro,Indian,1,183.56,20,30,UPI,Delivered,4.0
+FD0160,2026-09-24,Customer_003,Thane,Thane Kitchen,Indian,1,127.29,5,26,Cash,Delivered,4.0
+FD0161,2026-09-06,Customer_048,Pune,Pune Bistro,South Indian,4,863.94,0,46,Debit Card,Delivered,3.0
+FD0162,2026-06-07,Customer_015,Hyderabad,Hyderabad Kitchen,South Indian,3,495.41,15,32,Debit Card,Delivered,4.0
+FD0163,2025-03-20,Customer_051,Hyderabad,Hyderabad Bistro,Burger,2,297.98,10,33,UPI,Delivered,4.0
+FD0164,2026-03-30,Customer_035,Delhi,Delhi Cafe,Chinese,1,208.41,20,43,Wallet,Cancelled,
+FD0165,2026-03-03,Customer_043,Nashik,Nashik Food Hub,Indian,5,884.94,5,35,UPI,Delivered,4.0
+FD0166,2026-08-15,Customer_058,Hyderabad,Hyderabad Express,Burger,3,295.91,10,39,UPI,Delivered,4.0
+FD0167,2026-01-12,Customer_039,Ahmedabad,Ahmedabad Cafe,Chinese,1,232.73,15,37,UPI,Delivered,5.0
+FD0168,2025-06-22,Customer_065,Nashik,Nashik Cafe,South Indian,3,498.84,0,39,UPI,Delivered,5.0
+FD0169,2026-10-04,Customer_041,Nagpur,Nagpur Kitchen,Biryani,2,246.16,10,55,UPI,Delivered,4.0
+FD0170,2026-06-28,Customer_101,Mumbai,Mumbai Express,Indian,2,343.24,20,36,UPI,Cancelled,
+FD0171,2025-05-22,Customer_035,Chennai,Chennai Bistro,Pizza,1,177.67,20,47,Credit Card,Delivered,3.0
+FD0172,2026-02-27,Customer_005,Mumbai,Mumbai Cafe,South Indian,2,274.42,10,29,UPI,Delivered,3.0
+FD0173,2025-06-24,Customer_094,Nagpur,Nagpur Cafe,Burger,1,188.95,0,42,Debit Card,Delivered,4.0
+FD0174,2025-05-25,Customer_091,Thane,Thane Bistro,Biryani,4,862.44,10,47,Credit Card,Delivered,5.0
+FD0175,2025-04-01,Customer_111,Pune,Pune Spice House,Biryani,3,723.56,0,23,UPI,Delivered,3.0
+FD0176,2026-05-13,Customer_100,Nashik,Nashik Food Hub,Burger,3,390.45,15,20,Wallet,Delivered,5.0
+FD0177,2025-12-20,Customer_116,Ahmedabad,Ahmedabad Food Hub,Chinese,3,763.36,10,12,Credit Card,Cancelled,
+FD0178,2026-10-06,Customer_117,Bengaluru,Bengaluru Food Hub,Indian,1,269.15,0,34,Debit Card,Delivered,4.0
+FD0179,2026-01-17,Customer_026,Delhi,Delhi Kitchen,Burger,4,552.35,10,39,Debit Card,Delivered,4.0
+FD0180,2026-08-29,Customer_030,Pune,Pune Bistro,Chinese,3,697.74,20,13,UPI,Delivered,4.0
+FD0181,2026-10-27,Customer_091,Hyderabad,Hyderabad Spice House,Healthy,2,368.56,15,43,Cash,Delivered,5.0
+FD0182,2025-10-22,Customer_113,Thane,Thane Bistro,Healthy,5,928.8,15,35,Credit Card,Delivered,4.0
+FD0183,2026-03-02,Customer_070,Pune,Pune Spice House,Indian,3,529.22,0,35,Credit Card,Delivered,3.0
+FD0184,2026-05-23,Customer_013,Mumbai,Mumbai Bistro,Chinese,1,274.92,0,37,UPI,Delivered,5.0
+FD0185,2025-01-15,Customer_097,Ahmedabad,Ahmedabad Spice House,Desserts,1,92.12,5,23,Cash,Delivered,5.0
+FD0186,2025-04-30,Customer_066,Pune,Pune Kitchen,South Indian,2,336.58,0,28,Wallet,Delivered,3.0
+FD0187,2025-07-20,Customer_068,Chennai,Chennai Food Hub,Indian,2,282.6,0,50,Credit Card,Delivered,4.0
+FD0188,2026-02-13,Customer_030,Bengaluru,Bengaluru Spice House,Biryani,3,940.32,0,26,UPI,Delivered,2.0
+FD0189,2025-11-01,Customer_070,Chennai,Chennai Bistro,Indian,1,134.35,20,46,UPI,Cancelled,
+FD0190,2026-09-29,Customer_063,Nashik,Nashik Express,Pizza,3,559.5,20,26,Cash,Delivered,5.0
+FD0191,2026-02-16,Customer_113,Mumbai,Mumbai Spice House,Indian,2,368.36,10,22,Credit Card,Delivered,3.0
+FD0192,2025-07-28,Customer_066,Delhi,Delhi Spice House,Healthy,3,821.49,0,16,Debit Card,Delivered,3.0
+FD0193,2026-07-30,Customer_114,Mumbai,Mumbai Bistro,Indian,4,673.99,10,20,Wallet,Delivered,3.0
+FD0194,2025-03-01,Customer_055,Bengaluru,Bengaluru Kitchen,Biryani,2,430.03,5,35,Cash,Delivered,3.0
+FD0195,2026-07-18,Customer_039,Delhi,Delhi Spice House,Indian,5,1030.7,0,36,UPI,Delivered,4.0
+FD0196,2025-02-01,Customer_016,Pune,Pune Cafe,Burger,1,146.21,5,32,Credit Card,Delivered,4.0
+FD0197,2026-03-12,Customer_040,Nashik,Nashik Food Hub,Pizza,1,332.59,5,36,Credit Card,Delivered,4.0
+FD0198,2025-01-15,Customer_018,Thane,Thane Spice House,Chinese,2,394.86,0,39,Credit Card,Delayed,4.0
+FD0199,2025-07-10,Customer_109,Thane,Thane Cafe,Desserts,2,197.84,20,30,UPI,Delivered,4.0
+FD0200,2026-10-23,Customer_012,Delhi,Delhi Food Hub,Pizza,2,656.0,0,21,UPI,Delayed,4.0
+FD0201,2026-09-25,Customer_088,Thane,Thane Kitchen,Burger,2,276.08,5,40,UPI,Delivered,4.0
+FD0202,2026-07-30,Customer_088,Chennai,Chennai Spice House,Indian,1,89.37,5,29,UPI,Delayed,3.0
+FD0203,2025-09-20,Customer_049,Pune,Pune Kitchen,Burger,3,559.63,10,38,Debit Card,Delivered,5.0
+FD0204,2025-08-30,Customer_079,Nagpur,Nagpur Food Hub,South Indian,2,284.04,20,22,UPI,Delivered,3.0
+FD0205,2026-05-15,Customer_082,Ahmedabad,Ahmedabad Bistro,Pizza,3,625.88,10,28,UPI,Delivered,3.0
+FD0206,2025-12-14,Customer_014,Bengaluru,Bengaluru Kitchen,Chinese,1,290.93,0,40,UPI,Delivered,4.0
+FD0207,2025-07-03,Customer_041,Delhi,Delhi Bistro,Pizza,1,177.11,5,35,UPI,Delivered,3.0
+FD0208,2025-05-16,Customer_028,Hyderabad,Hyderabad Kitchen,Biryani,5,1475.4,10,29,Debit Card,Delivered,4.0
+FD0209,2026-08-23,Customer_058,Delhi,Delhi Express,Indian,3,773.94,0,26,Debit Card,Delivered,5.0
+FD0210,2026-03-16,Customer_034,Mumbai,Mumbai Kitchen,Pizza,3,622.92,10,23,Credit Card,Delivered,4.0
+FD0211,2025-10-27,Customer_080,Chennai,Chennai Kitchen,Burger,2,272.52,15,36,Credit Card,Cancelled,
+FD0212,2025-12-03,Customer_089,Delhi,Delhi Bistro,Indian,1,218.64,0,59,Cash,Delivered,4.0
+FD0213,2026-10-11,Customer_081,Ahmedabad,Ahmedabad Bistro,Desserts,5,576.98,0,37,Credit Card,Delivered,4.0
+FD0214,2026-09-14,Customer_020,Nashik,Nashik Bistro,Pizza,2,437.69,0,24,Credit Card,Delivered,4.0
+FD0215,2026-03-20,Customer_009,Thane,Thane Bistro,Pizza,4,1091.32,0,38,Credit Card,Delivered,5.0
+FD0216,2025-03-11,Customer_086,Nagpur,Nagpur Kitchen,Healthy,2,562.09,5,41,Wallet,Delivered,5.0
+FD0217,2025-07-30,Customer_042,Hyderabad,Hyderabad Express,Indian,2,410.99,0,38,UPI,Delivered,4.0
+FD0218,2026-03-14,Customer_014,Bengaluru,Bengaluru Kitchen,Indian,3,311.65,20,15,UPI,Cancelled,
+FD0219,2025-09-04,Customer_113,Chennai,Chennai Bistro,Chinese,1,181.3,5,35,UPI,Delivered,3.0
+FD0220,2025-09-17,Customer_040,Nashik,Nashik Spice House,Indian,2,401.74,5,41,Cash,Delayed,3.0
+FD0221,2025-02-09,Customer_043,Ahmedabad,Ahmedabad Cafe,Indian,3,762.12,5,54,Debit Card,Delivered,4.0
+FD0222,2026-04-29,Customer_010,Mumbai,Mumbai Spice House,South Indian,2,226.02,15,26,UPI,Cancelled,
+FD0223,2025-05-25,Customer_086,Mumbai,Mumbai Spice House,South Indian,3,531.22,0,20,UPI,Delivered,3.0
+FD0224,2026-05-27,Customer_086,Nagpur,Nagpur Express,Burger,1,194.38,10,19,UPI,Delivered,4.0
+FD0225,2025-01-29,Customer_075,Mumbai,Mumbai Cafe,Pizza,3,511.8,15,42,UPI,Delivered,5.0
+FD0226,2025-10-16,Customer_068,Delhi,Delhi Spice House,Chinese,4,457.92,0,36,UPI,Delivered,4.0
+FD0227,2026-05-27,Customer_013,Thane,Thane Bistro,Chinese,4,1047.94,0,41,Wallet,Delivered,4.0
+FD0228,2025-05-13,Customer_015,Nashik,Nashik Bistro,Chinese,2,579.92,5,47,Debit Card,Delivered,4.0
+FD0229,2025-09-05,Customer_100,Thane,Thane Express,Chinese,1,263.58,0,48,UPI,Delivered,5.0
+FD0230,2026-07-13,Customer_085,Ahmedabad,Ahmedabad Express,Pizza,1,197.17,15,12,Cash,Delivered,4.0
+FD0231,2025-12-01,Customer_004,Chennai,Chennai Food Hub,Healthy,1,271.82,0,50,Debit Card,Cancelled,
+FD0232,2025-06-26,Customer_092,Ahmedabad,Ahmedabad Cafe,Indian,2,393.13,5,48,UPI,Delivered,4.0
+FD0233,2026-08-07,Customer_097,Mumbai,Mumbai Kitchen,Chinese,1,248.87,15,17,UPI,Delivered,4.0
+FD0234,2026-10-23,Customer_022,Thane,Thane Cafe,Pizza,3,832.34,10,32,Credit Card,Delivered,4.0
+FD0235,2025-06-22,Customer_117,Pune,Pune Express,Burger,1,178.23,10,41,Cash,Delivered,4.0
+FD0236,2026-01-07,Customer_064,Thane,Thane Bistro,Burger,2,411.78,10,24,Credit Card,Delivered,4.0
+FD0237,2025-06-08,Customer_047,Nashik,Nashik Kitchen,Chinese,1,281.65,0,32,Cash,Delivered,5.0
+FD0238,2025-02-15,Customer_013,Ahmedabad,Ahmedabad Cafe,Biryani,2,466.92,15,43,Debit Card,Delivered,4.0
+FD0239,2026-01-29,Customer_008,Pune,Pune Express,Biryani,2,443.57,20,42,Credit Card,Delivered,4.0
+FD0240,2025-02-02,Customer_007,Chennai,Chennai Spice House,Indian,2,447.29,10,45,Debit Card,Delivered,4.0
+FD0241,2026-02-10,Customer_004,Ahmedabad,Ahmedabad Spice House,Pizza,1,203.76,15,29,UPI,Delivered,5.0
+FD0242,2026-07-08,Customer_108,Mumbai,Mumbai Cafe,Chinese,2,392.59,5,12,UPI,Delivered,4.0
+FD0243,2025-04-06,Customer_094,Nashik,Nashik Kitchen,Burger,2,267.17,10,55,Cash,Delivered,5.0
+FD0244,2026-06-01,Customer_101,Chennai,Chennai Food Hub,Desserts,1,70.7,20,38,Cash,Delivered,4.0
+FD0245,2026-01-05,Customer_119,Hyderabad,Hyderabad Spice House,Burger,3,802.13,0,29,UPI,Delayed,4.0
+FD0246,2026-09-22,Customer_072,Chennai,Chennai Kitchen,South Indian,2,309.99,5,28,UPI,Delivered,3.0
+FD0247,2025-04-08,Customer_044,Nashik,Nashik Express,Burger,2,282.1,0,49,Cash,Delivered,4.0
+FD0248,2026-09-04,Customer_116,Nagpur,Nagpur Kitchen,South Indian,3,435.47,10,37,Wallet,Delivered,4.0
+FD0249,2026-06-07,Customer_021,Ahmedabad,Ahmedabad Spice House,Indian,1,193.02,10,44,Wallet,Delivered,4.0
+FD0250,2025-08-02,Customer_074,Nagpur,Nagpur Bistro,Burger,2,454.82,10,12,UPI,Delivered,5.0
+FD0251,2025-11-07,Customer_031,Thane,Thane Bistro,Pizza,2,562.66,10,38,UPI,Delivered,4.0
+FD0252,2026-03-15,Customer_056,Delhi,Delhi Kitchen,Healthy,1,170.27,15,50,Debit Card,Delivered,3.0
+FD0253,2025-03-23,Customer_112,Chennai,Chennai Express,South Indian,1,96.62,0,42,UPI,Delivered,4.0
+FD0254,2025-10-29,Customer_025,Thane,Thane Kitchen,Indian,3,613.02,10,46,UPI,Cancelled,
+FD0255,2026-09-23,Customer_113,Nashik,Nashik Food Hub,Healthy,2,406.18,5,34,Credit Card,Delivered,4.0
+FD0256,2026-03-22,Customer_095,Chennai,Chennai Bistro,Indian,4,756.25,5,39,UPI,Delivered,3.0
+FD0257,2026-07-05,Customer_067,Nashik,Nashik Express,South Indian,4,827.0,0,47,Credit Card,Delivered,4.0
+FD0258,2025-07-13,Customer_008,Nashik,Nashik Food Hub,Burger,1,191.34,15,34,Credit Card,Delivered,3.0
+FD0259,2026-07-05,Customer_030,Hyderabad,Hyderabad Bistro,Burger,3,450.22,10,40,Debit Card,Delivered,4.0
+FD0260,2026-03-21,Customer_001,Ahmedabad,Ahmedabad Cafe,Desserts,5,656.5,15,17,UPI,Delivered,5.0
+FD0261,2025-03-12,Customer_065,Nagpur,Nagpur Spice House,Burger,4,633.52,5,47,Cash,Delivered,3.0
+FD0262,2026-01-20,Customer_089,Hyderabad,Hyderabad Kitchen,Indian,2,362.55,5,14,Credit Card,Delivered,4.0
+FD0263,2026-05-14,Customer_084,Delhi,Delhi Cafe,Indian,3,883.22,0,28,UPI,Delivered,5.0
+FD0264,2025-06-20,Customer_021,Delhi,Delhi Cafe,Chinese,4,806.0,15,47,UPI,Cancelled,
+FD0265,2025-01-22,Customer_066,Chennai,Chennai Cafe,Indian,4,690.04,10,34,Credit Card,Delivered,3.0
+FD0266,2025-06-03,Customer_038,Bengaluru,Bengaluru Express,Burger,3,778.46,0,14,UPI,Cancelled,
+FD0267,2026-10-25,Customer_064,Nashik,Nashik Spice House,Pizza,2,424.5,15,23,Debit Card,Delivered,4.0
+FD0268,2025-04-02,Customer_037,Chennai,Chennai Cafe,Indian,4,876.15,0,42,Credit Card,Delivered,4.0
+FD0269,2025-12-21,Customer_007,Delhi,Delhi Bistro,Biryani,2,290.29,15,48,Cash,Delivered,5.0
+FD0270,2025-05-05,Customer_093,Pune,Pune Bistro,Chinese,1,277.15,10,20,Cash,Delivered,4.0
+FD0271,2026-04-13,Customer_062,Ahmedabad,Ahmedabad Express,Biryani,2,486.76,20,44,Wallet,Delivered,5.0
+FD0272,2026-03-28,Customer_011,Bengaluru,Bengaluru Food Hub,Desserts,5,634.57,15,34,UPI,Delivered,4.0
+FD0273,2025-12-10,Customer_067,Hyderabad,Hyderabad Spice House,Burger,1,208.87,0,36,Debit Card,Delivered,3.0
+FD0274,2025-12-27,Customer_086,Thane,Thane Cafe,South Indian,2,449.62,0,22,Credit Card,Delayed,5.0
+FD0275,2025-08-25,Customer_103,Bengaluru,Bengaluru Spice House,Biryani,3,1229.57,5,25,UPI,Delivered,3.0
+FD0276,2026-05-05,Customer_069,Hyderabad,Hyderabad Bistro,Burger,1,139.2,15,23,Credit Card,Delivered,4.0
+FD0277,2026-02-04,Customer_092,Bengaluru,Bengaluru Bistro,Indian,4,849.77,10,44,Debit Card,Delayed,2.0
+FD0278,2025-05-28,Customer_030,Mumbai,Mumbai Food Hub,Desserts,3,552.85,5,43,Debit Card,Delivered,5.0
+FD0279,2025-06-30,Customer_060,Ahmedabad,Ahmedabad Spice House,Indian,1,187.67,5,23,Credit Card,Delivered,4.0
+FD0280,2025-02-12,Customer_071,Chennai,Chennai Bistro,Biryani,2,525.39,5,30,Wallet,Delivered,4.0
+FD0281,2025-10-16,Customer_115,Nagpur,Nagpur Spice House,Biryani,2,566.13,10,41,UPI,Delivered,4.0
+FD0282,2026-01-08,Customer_079,Chennai,Chennai Food Hub,South Indian,1,209.72,5,38,UPI,Delivered,4.0
+FD0283,2025-09-26,Customer_018,Pune,Pune Bistro,Chinese,1,211.74,0,43,UPI,Delivered,5.0
+FD0284,2026-09-22,Customer_060,Nagpur,Nagpur Kitchen,Pizza,1,202.68,20,56,UPI,Delivered,5.0
+FD0285,2025-05-17,Customer_049,Nashik,Nashik Express,Biryani,2,437.4,20,37,Debit Card,Delayed,4.0
+FD0286,2025-02-08,Customer_072,Thane,Thane Express,South Indian,2,246.41,0,28,UPI,Delivered,5.0
+FD0287,2026-07-26,Customer_031,Chennai,Chennai Bistro,Pizza,3,1050.33,0,36,Credit Card,Delivered,3.0
+FD0288,2026-01-29,Customer_050,Thane,Thane Cafe,Indian,3,477.43,0,51,Debit Card,Cancelled,
+FD0289,2025-08-04,Customer_089,Delhi,Delhi Food Hub,Pizza,1,213.35,20,20,UPI,Delivered,3.0
+FD0290,2025-08-06,Customer_016,Delhi,Delhi Food Hub,Desserts,5,699.7,0,40,Credit Card,Delivered,4.0
+FD0291,2025-04-16,Customer_083,Pune,Pune Food Hub,Pizza,1,189.97,15,27,UPI,Delivered,5.0
+FD0292,2025-08-03,Customer_041,Ahmedabad,Ahmedabad Spice House,Burger,2,395.57,5,30,Credit Card,Delivered,5.0
+FD0293,2026-03-14,Customer_024,Nagpur,Nagpur Cafe,Biryani,3,755.81,10,38,UPI,Delivered,5.0
+FD0294,2025-02-10,Customer_060,Delhi,Delhi Bistro,Chinese,1,146.87,15,27,Credit Card,Delivered,5.0
+FD0295,2026-03-15,Customer_099,Mumbai,Mumbai Food Hub,Burger,5,909.77,15,26,UPI,Delivered,3.0
+FD0296,2026-01-30,Customer_079,Nashik,Nashik Cafe,Pizza,1,261.4,0,33,UPI,Delivered,5.0
+FD0297,2026-09-27,Customer_093,Chennai,Chennai Cafe,Pizza,2,437.67,10,12,UPI,Delivered,4.0
+FD0298,2026-07-30,Customer_102,Nashik,Nashik Bistro,Chinese,2,512.15,0,35,Debit Card,Delivered,5.0
+FD0299,2025-01-04,Customer_110,Delhi,Delhi Spice House,Burger,2,270.16,20,36,Debit Card,Delivered,4.0
+FD0300,2025-06-16,Customer_095,Hyderabad,Hyderabad Express,South Indian,1,130.15,15,20,UPI,Delivered,5.0
+FD0301,2025-06-30,Customer_061,Chennai,Chennai Bistro,Chinese,2,554.08,15,61,UPI,Delivered,4.0
+FD0302,2025-10-28,Customer_008,Pune,Pune Cafe,Pizza,5,1347.01,10,17,UPI,Cancelled,
+FD0303,2026-02-12,Customer_011,Mumbai,Mumbai Spice House,Burger,1,232.43,10,30,UPI,Delivered,5.0
+FD0304,2026-01-01,Customer_090,Nagpur,Nagpur Food Hub,South Indian,4,480.41,15,21,UPI,Delivered,4.0
+FD0305,2025-06-22,Customer_075,Nashik,Nashik Food Hub,Burger,5,476.8,20,38,UPI,Delivered,5.0
+FD0306,2025-05-05,Customer_053,Delhi,Delhi Spice House,South Indian,2,281.92,10,34,UPI,Delivered,4.0
+FD0307,2025-07-01,Customer_098,Delhi,Delhi Cafe,Burger,1,189.55,0,50,Credit Card,Delivered,3.0
+FD0308,2026-04-06,Customer_075,Thane,Thane Kitchen,Healthy,2,411.98,0,31,Cash,Delivered,4.0
+FD0309,2026-06-04,Customer_009,Bengaluru,Bengaluru Kitchen,Indian,2,385.71,20,25,Debit Card,Delivered,4.0
+FD0310,2026-07-29,Customer_018,Mumbai,Mumbai Cafe,Burger,1,100.2,5,46,UPI,Delivered,3.0
+FD0311,2026-09-05,Customer_094,Chennai,Chennai Kitchen,Indian,5,880.9,0,45,UPI,Delivered,4.0
+FD0312,2025-02-21,Customer_065,Mumbai,Mumbai Bistro,Chinese,5,924.02,10,41,Cash,Delivered,4.0
+FD0313,2025-01-03,Customer_084,Delhi,Delhi Food Hub,Chinese,4,938.44,5,26,Debit Card,Delivered,5.0
+FD0314,2025-04-06,Customer_018,Pune,Pune Express,Burger,1,147.84,10,21,Credit Card,Delivered,4.0
+FD0315,2025-04-14,Customer_068,Bengaluru,Bengaluru Kitchen,South Indian,3,418.88,20,39,Credit Card,Cancelled,
+FD0316,2025-02-11,Customer_029,Mumbai,Mumbai Kitchen,Pizza,1,299.16,10,40,Debit Card,Delivered,4.0
+FD0317,2025-01-09,Customer_074,Thane,Thane Food Hub,Burger,2,312.67,15,33,Cash,Delivered,4.0
+FD0318,2025-05-11,Customer_056,Ahmedabad,Ahmedabad Cafe,Biryani,2,464.34,0,32,UPI,Delivered,4.0
+FD0319,2025-07-10,Customer_030,Nagpur,Nagpur Express,Indian,2,425.66,10,28,Credit Card,Delivered,3.0
+FD0320,2026-06-21,Customer_034,Thane,Thane Food Hub,South Indian,2,176.4,10,36,Cash,Delivered,4.0
+FD0321,2025-07-26,Customer_098,Mumbai,Mumbai Kitchen,Chinese,1,151.0,10,27,UPI,Delivered,3.0
+FD0322,2026-05-26,Customer_118,Nagpur,Nagpur Bistro,Healthy,1,255.21,10,32,Cash,Delivered,4.0
+FD0323,2025-12-23,Customer_050,Pune,Pune Food Hub,Indian,1,203.41,0,38,Debit Card,Delivered,4.0
+FD0324,2025-10-09,Customer_017,Mumbai,Mumbai Spice House,Pizza,2,516.01,10,48,Wallet,Delivered,5.0
+FD0325,2025-11-29,Customer_115,Nashik,Nashik Cafe,Indian,1,191.35,0,34,UPI,Delayed,3.0
+FD0326,2025-01-18,Customer_025,Ahmedabad,Ahmedabad Kitchen,Chinese,1,228.74,20,41,UPI,Delivered,5.0
+FD0327,2025-03-10,Customer_105,Pune,Pune Cafe,Pizza,2,522.07,5,38,Cash,Delivered,3.0
+FD0328,2026-07-22,Customer_012,Ahmedabad,Ahmedabad Food Hub,Chinese,1,291.01,0,38,UPI,Delivered,5.0
+FD0329,2026-08-14,Customer_068,Nashik,Nashik Spice House,Burger,2,391.49,15,39,Debit Card,Delivered,4.0
+FD0330,2026-01-30,Customer_017,Chennai,Chennai Cafe,Biryani,2,513.53,0,22,UPI,Delivered,3.0
+FD0331,2025-11-18,Customer_113,Bengaluru,Bengaluru Spice House,Biryani,3,1081.07,0,46,UPI,Delivered,5.0
+FD0332,2026-03-10,Customer_040,Bengaluru,Bengaluru Cafe,Pizza,2,583.37,0,41,Credit Card,Delivered,4.0
+FD0333,2026-09-05,Customer_080,Hyderabad,Hyderabad Kitchen,Indian,5,1135.76,15,40,Debit Card,Delivered,5.0
+FD0334,2026-09-24,Customer_113,Ahmedabad,Ahmedabad Spice House,Indian,1,204.02,10,44,Wallet,Delivered,4.0
+FD0335,2025-03-15,Customer_088,Chennai,Chennai Kitchen,Biryani,3,836.34,15,38,Cash,Cancelled,
+FD0336,2025-12-12,Customer_050,Chennai,Chennai Cafe,Burger,2,179.06,10,35,UPI,Delivered,4.0
+FD0337,2026-02-19,Customer_053,Hyderabad,Hyderabad Bistro,Desserts,1,163.18,15,18,UPI,Delivered,4.0
+FD0338,2025-02-27,Customer_082,Nashik,Nashik Spice House,South Indian,4,680.63,10,31,Credit Card,Delayed,3.0
+FD0339,2025-08-04,Customer_054,Ahmedabad,Ahmedabad Bistro,Pizza,2,544.65,0,40,UPI,Delivered,4.0
+FD0340,2026-05-22,Customer_084,Mumbai,Mumbai Cafe,Indian,3,400.96,10,34,Cash,Delivered,5.0
+FD0341,2026-08-27,Customer_024,Thane,Thane Express,Pizza,3,936.98,15,34,Cash,Delivered,4.0
+FD0342,2025-07-21,Customer_047,Mumbai,Mumbai Spice House,Indian,5,862.07,5,41,Credit Card,Delivered,3.0
+FD0343,2026-09-01,Customer_052,Chennai,Chennai Cafe,South Indian,2,242.82,10,18,Debit Card,Delivered,5.0
+FD0344,2026-05-15,Customer_037,Thane,Thane Cafe,Burger,2,224.38,0,12,Cash,Delivered,4.0
+FD0345,2026-05-23,Customer_090,Thane,Thane Cafe,Indian,4,815.8,10,35,Credit Card,Delivered,5.0
+FD0346,2026-06-26,Customer_052,Delhi,Delhi Food Hub,Biryani,1,356.07,10,17,Debit Card,Delayed,3.0
+FD0347,2025-04-26,Customer_102,Ahmedabad,Ahmedabad Spice House,Chinese,3,573.75,15,56,Credit Card,Delivered,4.0
+FD0348,2025-04-13,Customer_112,Hyderabad,Hyderabad Kitchen,Desserts,2,246.84,0,17,Cash,Delivered,5.0
+FD0349,2026-02-01,Customer_086,Hyderabad,Hyderabad Bistro,Burger,2,290.67,10,36,Credit Card,Delivered,3.0
+FD0350,2026-10-30,Customer_117,Nagpur,Nagpur Food Hub,Pizza,4,1228.63,10,18,Cash,Delivered,5.0
+FD0351,2026-09-12,Customer_065,Ahmedabad,Ahmedabad Food Hub,Biryani,2,630.18,10,29,Cash,Delivered,5.0
+FD0352,2025-11-20,Customer_002,Delhi,Delhi Express,Desserts,2,285.51,0,21,UPI,Delivered,4.0
+FD0353,2025-06-21,Customer_051,Pune,Pune Cafe,Biryani,1,225.88,15,32,Cash,Delivered,5.0
+FD0354,2025-11-20,Customer_014,Ahmedabad,Ahmedabad Food Hub,Biryani,1,313.63,0,40,Wallet,Delivered,4.0
+FD0355,2026-08-14,Customer_090,Bengaluru,Bengaluru Express,Healthy,2,505.18,0,35,UPI,Delivered,4.0
+FD0356,2025-06-14,Customer_030,Bengaluru,Bengaluru Kitchen,Burger,1,184.39,0,18,Credit Card,Cancelled,
+FD0357,2025-09-02,Customer_053,Bengaluru,Bengaluru Cafe,Burger,2,216.08,10,31,Debit Card,Delivered,3.0
+FD0358,2026-08-16,Customer_094,Nashik,Nashik Spice House,Biryani,3,720.05,0,46,Credit Card,Delivered,5.0
+FD0359,2026-07-05,Customer_069,Nashik,Nashik Kitchen,Burger,3,481.64,0,39,UPI,Delivered,3.0
+FD0360,2025-08-23,Customer_034,Hyderabad,Hyderabad Cafe,Indian,1,301.15,0,21,UPI,Delivered,5.0
+FD0361,2025-04-17,Customer_061,Chennai,Chennai Kitchen,Indian,4,762.22,0,38,Debit Card,Cancelled,
+FD0362,2025-10-08,Customer_031,Nashik,Nashik Bistro,Burger,1,150.92,10,57,UPI,Delivered,4.0
+FD0363,2026-08-11,Customer_095,Ahmedabad,Ahmedabad Cafe,Indian,2,483.38,0,62,Credit Card,Delivered,4.0
+FD0364,2025-03-05,Customer_092,Mumbai,Mumbai Bistro,Indian,5,1380.23,5,43,Credit Card,Delivered,5.0
+FD0365,2025-10-11,Customer_119,Thane,Thane Cafe,Burger,1,145.03,5,36,Debit Card,Delivered,5.0
+FD0366,2025-04-13,Customer_010,Bengaluru,Bengaluru Kitchen,Indian,3,511.99,10,46,Debit Card,Delivered,5.0
+FD0367,2026-07-11,Customer_108,Chennai,Chennai Express,Biryani,3,1007.02,5,33,Credit Card,Delivered,3.0
+FD0368,2026-06-19,Customer_094,Delhi,Delhi Cafe,Healthy,1,267.1,15,27,Credit Card,Cancelled,
+FD0369,2025-04-22,Customer_109,Hyderabad,Hyderabad Spice House,Healthy,1,256.98,15,44,Cash,Delivered,5.0
+FD0370,2025-03-02,Customer_002,Chennai,Chennai Spice House,Biryani,1,280.92,0,30,Credit Card,Delivered,4.0
+FD0371,2025-11-07,Customer_076,Pune,Pune Cafe,Indian,1,194.89,20,41,UPI,Delayed,3.0
+FD0372,2025-02-09,Customer_097,Nashik,Nashik Bistro,Desserts,2,216.89,10,36,Debit Card,Delayed,3.0
+FD0373,2026-06-15,Customer_057,Hyderabad,Hyderabad Cafe,Chinese,3,708.72,15,13,Wallet,Delivered,5.0
+FD0374,2025-12-18,Customer_043,Nagpur,Nagpur Bistro,South Indian,5,791.12,0,26,UPI,Delivered,4.0
+FD0375,2026-01-12,Customer_013,Chennai,Chennai Kitchen,Biryani,3,880.59,5,33,UPI,Delivered,4.0
+FD0376,2025-01-14,Customer_033,Bengaluru,Bengaluru Bistro,Burger,3,412.15,20,45,Credit Card,Delivered,4.0
+FD0377,2025-10-16,Customer_087,Thane,Thane Kitchen,Indian,2,331.9,10,66,Credit Card,Delivered,4.0
+FD0378,2026-04-29,Customer_066,Bengaluru,Bengaluru Kitchen,Chinese,1,124.94,20,16,Credit Card,Delivered,5.0
+FD0379,2025-07-14,Customer_035,Bengaluru,Bengaluru Food Hub,Indian,3,526.19,15,33,Debit Card,Delivered,4.0
+FD0380,2026-10-04,Customer_006,Mumbai,Mumbai Spice House,Chinese,3,782.89,0,30,UPI,Delivered,4.0
+FD0381,2026-02-08,Customer_054,Chennai,Chennai Food Hub,Burger,3,552.66,10,30,Debit Card,Delivered,4.0
+FD0382,2026-09-28,Customer_027,Mumbai,Mumbai Food Hub,Indian,2,389.8,10,39,UPI,Delivered,3.0
+FD0383,2026-10-31,Customer_070,Chennai,Chennai Kitchen,Indian,1,306.21,0,29,Debit Card,Delivered,4.0
+FD0384,2026-10-14,Customer_035,Chennai,Chennai Food Hub,Pizza,5,798.52,20,34,Credit Card,Delivered,4.0
+FD0385,2026-09-11,Customer_101,Delhi,Delhi Spice House,Biryani,2,579.6,0,39,Debit Card,Delivered,4.0
+FD0386,2025-09-08,Customer_013,Thane,Thane Spice House,Biryani,3,745.55,10,52,Cash,Delivered,5.0
+FD0387,2025-09-22,Customer_067,Thane,Thane Food Hub,Burger,2,363.51,10,37,UPI,Delivered,3.0
+FD0388,2025-05-19,Customer_008,Thane,Thane Express,Chinese,2,541.05,0,31,Credit Card,Delivered,3.0
+FD0389,2025-11-29,Customer_073,Delhi,Delhi Kitchen,Burger,2,316.32,5,44,UPI,Delivered,5.0
+FD0390,2025-04-29,Customer_100,Nashik,Nashik Spice House,South Indian,1,101.62,15,30,Wallet,Delivered,3.0
+FD0391,2025-02-16,Customer_014,Delhi,Delhi Cafe,Chinese,5,1310.19,0,38,Debit Card,Delivered,4.0
+FD0392,2025-08-19,Customer_112,Ahmedabad,Ahmedabad Bistro,Pizza,2,450.12,5,38,Credit Card,Delayed,4.0
+FD0393,2025-02-21,Customer_070,Delhi,Delhi Bistro,Burger,1,163.49,5,30,Credit Card,Delivered,4.0
+FD0394,2025-09-06,Customer_002,Thane,Thane Bistro,Pizza,1,134.85,20,54,UPI,Delayed,4.0
+FD0395,2025-06-09,Customer_001,Chennai,Chennai Bistro,Pizza,1,399.93,0,23,Cash,Delivered,3.0
+FD0396,2025-12-27,Customer_037,Nagpur,Nagpur Bistro,Burger,2,321.74,0,27,Wallet,Delivered,4.0
+FD0397,2026-01-14,Customer_051,Bengaluru,Bengaluru Kitchen,Chinese,1,286.91,0,19,UPI,Delivered,4.0
+FD0398,2026-06-17,Customer_088,Nagpur,Nagpur Express,Healthy,3,685.59,5,40,Debit Card,Delivered,5.0
+FD0399,2025-03-24,Customer_098,Thane,Thane Spice House,Indian,2,531.76,5,49,UPI,Delivered,4.0
+FD0400,2025-11-18,Customer_091,Hyderabad,Hyderabad Express,Burger,1,153.87,10,26,Credit Card,Delivered,4.0
+FD0401,2026-07-23,Customer_039,Hyderabad,Hyderabad Cafe,Burger,5,684.44,15,24,Credit Card,Delivered,4.0
+FD0402,2026-06-12,Customer_017,Thane,Thane Kitchen,Burger,3,435.01,0,38,UPI,Delivered,5.0
+FD0403,2025-09-30,Customer_098,Mumbai,Mumbai Kitchen,Biryani,2,437.68,5,22,UPI,Delivered,5.0
+FD0404,2026-09-10,Customer_106,Nagpur,Nagpur Spice House,Chinese,2,543.56,0,46,UPI,Delivered,4.0
+FD0405,2025-08-05,Customer_025,Pune,Pune Bistro,Chinese,2,504.79,20,31,UPI,Delivered,3.0
+FD0406,2025-03-05,Customer_082,Nashik,Nashik Express,Biryani,3,784.43,10,51,Credit Card,Delivered,4.0
+FD0407,2025-06-29,Customer_039,Nashik,Nashik Cafe,Chinese,4,733.95,5,27,UPI,Delivered,4.0
+FD0408,2025-04-13,Customer_074,Nagpur,Nagpur Express,Chinese,2,322.79,20,59,Credit Card,Delivered,4.0
+FD0409,2025-01-14,Customer_042,Pune,Pune Spice House,Chinese,4,643.19,15,33,UPI,Delivered,4.0
+FD0410,2025-06-20,Customer_052,Bengaluru,Bengaluru Food Hub,Pizza,3,834.26,5,44,UPI,Delivered,5.0
+FD0411,2025-02-17,Customer_005,Nagpur,Nagpur Express,Indian,1,228.78,0,25,UPI,Delivered,4.0
+FD0412,2025-09-28,Customer_119,Delhi,Delhi Kitchen,Chinese,2,316.45,10,12,Credit Card,Delivered,4.0
+FD0413,2026-10-22,Customer_067,Nashik,Nashik Spice House,Biryani,4,1372.85,0,25,Cash,Delivered,4.0
+FD0414,2025-03-31,Customer_110,Hyderabad,Hyderabad Kitchen,Pizza,2,524.83,10,41,Credit Card,Delivered,4.0
+FD0415,2026-08-15,Customer_012,Ahmedabad,Ahmedabad Kitchen,Burger,1,133.32,15,12,Debit Card,Delivered,5.0
+FD0416,2025-02-11,Customer_082,Thane,Thane Bistro,Indian,1,171.82,5,47,UPI,Delivered,4.0
+FD0417,2025-02-17,Customer_041,Mumbai,Mumbai Cafe,Healthy,3,803.37,0,46,Cash,Delivered,4.0
+FD0418,2025-04-29,Customer_107,Delhi,Delhi Spice House,Chinese,1,184.41,0,50,UPI,Delivered,3.0
+FD0419,2026-08-04,Customer_097,Nagpur,Nagpur Food Hub,Chinese,3,560.75,15,14,UPI,Delivered,5.0
+FD0420,2025-01-14,Customer_038,Nagpur,Nagpur Express,Burger,3,415.88,0,28,UPI,Delivered,5.0
+FD0421,2025-11-08,Customer_068,Chennai,Chennai Kitchen,Healthy,1,137.63,15,38,Credit Card,Delivered,3.0
+FD0422,2026-06-30,Customer_060,Nashik,Nashik Food Hub,Desserts,3,298.39,15,29,Cash,Delivered,4.0
+FD0423,2026-04-14,Customer_071,Chennai,Chennai Bistro,Pizza,2,789.51,0,39,UPI,Delivered,4.0
+FD0424,2026-02-09,Customer_109,Bengaluru,Bengaluru Express,Pizza,1,182.35,10,25,Credit Card,Delivered,3.0
+FD0425,2026-04-06,Customer_036,Ahmedabad,Ahmedabad Spice House,Indian,3,919.44,5,32,UPI,Delivered,5.0
+FD0426,2026-02-24,Customer_002,Delhi,Delhi Express,Chinese,3,594.08,15,35,Cash,Delivered,5.0
+FD0427,2025-09-23,Customer_091,Mumbai,Mumbai Express,Desserts,2,481.5,0,27,Debit Card,Delivered,4.0
+FD0428,2026-09-08,Customer_028,Nashik,Nashik Express,Pizza,4,779.12,5,48,UPI,Delivered,4.0
+FD0429,2026-06-27,Customer_070,Delhi,Delhi Spice House,Pizza,1,195.87,0,23,Cash,Delayed,4.0
+FD0430,2026-07-11,Customer_054,Delhi,Delhi Spice House,Burger,1,159.99,0,40,UPI,Delivered,4.0
+FD0431,2026-05-12,Customer_076,Hyderabad,Hyderabad Food Hub,Burger,2,289.46,20,29,UPI,Delivered,4.0
+FD0432,2025-07-09,Customer_005,Delhi,Delhi Food Hub,Pizza,2,337.11,10,39,Cash,Delivered,4.0
+FD0433,2025-12-16,Customer_116,Thane,Thane Kitchen,Indian,1,244.94,15,43,Debit Card,Delivered,4.0
+FD0434,2025-05-15,Customer_065,Pune,Pune Spice House,Biryani,2,480.29,5,25,UPI,Delivered,4.0
+FD0435,2026-06-18,Customer_082,Chennai,Chennai Cafe,Biryani,1,240.05,5,27,UPI,Cancelled,
+FD0436,2025-04-20,Customer_091,Nashik,Nashik Express,Indian,1,104.9,0,35,UPI,Delivered,4.0
+FD0437,2025-12-08,Customer_082,Thane,Thane Kitchen,Burger,1,134.56,0,27,UPI,Delivered,3.0
+FD0438,2025-01-20,Customer_035,Pune,Pune Bistro,Burger,4,726.78,5,55,UPI,Delivered,5.0
+FD0439,2025-07-21,Customer_042,Nashik,Nashik Bistro,Pizza,2,418.66,20,12,Credit Card,Delivered,4.0
+FD0440,2025-01-14,Customer_089,Thane,Thane Spice House,Desserts,5,686.43,10,32,Credit Card,Delivered,4.0
+FD0441,2026-07-06,Customer_085,Nashik,Nashik Kitchen,Indian,2,317.32,20,38,Debit Card,Delivered,4.0
+FD0442,2025-06-07,Customer_108,Ahmedabad,Ahmedabad Express,South Indian,1,155.17,0,17,UPI,Delivered,3.0
+FD0443,2026-10-12,Customer_051,Hyderabad,Hyderabad Cafe,Indian,2,394.27,0,56,UPI,Delivered,4.0
+FD0444,2025-12-23,Customer_092,Delhi,Delhi Bistro,Chinese,4,615.96,0,37,Credit Card,Delivered,3.0
+FD0445,2026-05-31,Customer_011,Thane,Thane Express,Pizza,2,383.79,5,34,UPI,Delivered,4.0
+FD0446,2025-08-04,Customer_015,Nashik,Nashik Cafe,Chinese,2,474.14,0,50,UPI,Delivered,5.0
+FD0447,2025-06-14,Customer_118,Hyderabad,Hyderabad Cafe,Pizza,2,477.69,15,47,Debit Card,Delivered,3.0
+FD0448,2026-01-04,Customer_120,Chennai,Chennai Bistro,Biryani,2,509.91,5,34,Cash,Delivered,4.0
+FD0449,2025-09-02,Customer_013,Delhi,Delhi Kitchen,Pizza,1,291.45,5,24,UPI,Delivered,2.0
+FD0450,2025-07-09,Customer_056,Pune,Pune Cafe,Pizza,3,704.98,10,35,Debit Card,Delivered,4.0
+FD0451,2026-04-16,Customer_045,Nashik,Nashik Kitchen,Healthy,1,183.98,15,37,UPI,Delivered,4.0
+FD0452,2026-01-21,Customer_111,Hyderabad,Hyderabad Spice House,Burger,4,601.24,5,26,UPI,Delivered,4.0
+FD0453,2025-02-20,Customer_071,Chennai,Chennai Food Hub,Biryani,3,595.62,20,39,Cash,Delivered,4.0
+FD0454,2026-08-15,Customer_023,Mumbai,Mumbai Spice House,Burger,2,261.43,0,31,UPI,Delayed,3.0
+FD0455,2025-09-23,Customer_002,Ahmedabad,Ahmedabad Bistro,Biryani,4,530.69,10,29,UPI,Delivered,5.0
+FD0456,2026-10-14,Customer_013,Delhi,Delhi Kitchen,South Indian,2,236.58,5,41,Credit Card,Delivered,4.0
+FD0457,2025-12-09,Customer_078,Bengaluru,Bengaluru Food Hub,Burger,4,557.7,15,15,UPI,Delivered,5.0
+FD0458,2025-06-27,Customer_022,Nagpur,Nagpur Bistro,Burger,2,251.19,0,37,Debit Card,Delivered,5.0
+FD0459,2025-05-28,Customer_118,Pune,Pune Bistro,Burger,1,183.7,0,38,UPI,Delayed,4.0
+FD0460,2025-11-07,Customer_102,Delhi,Delhi Bistro,Desserts,3,421.96,0,31,Cash,Cancelled,
+FD0461,2026-01-20,Customer_120,Pune,Pune Kitchen,Burger,3,522.7,5,52,Cash,Delivered,4.0
+FD0462,2026-08-09,Customer_048,Ahmedabad,Ahmedabad Food Hub,Burger,1,142.55,0,32,UPI,Delivered,4.0
+FD0463,2025-02-21,Customer_085,Nagpur,Nagpur Kitchen,South Indian,4,597.37,15,53,UPI,Delayed,3.0
+FD0464,2026-07-28,Customer_051,Thane,Thane Food Hub,Biryani,2,233.64,10,43,Credit Card,Delivered,5.0
+FD0465,2025-12-18,Customer_029,Pune,Pune Food Hub,Biryani,5,1862.49,0,29,Credit Card,Delivered,5.0
+FD0466,2025-08-20,Customer_009,Nagpur,Nagpur Bistro,Desserts,1,133.4,20,38,Credit Card,Delivered,5.0
+FD0467,2025-04-10,Customer_042,Mumbai,Mumbai Spice House,Indian,2,412.52,10,49,UPI,Delivered,4.0
+FD0468,2025-10-02,Customer_093,Mumbai,Mumbai Spice House,Indian,4,1201.16,0,23,UPI,Delivered,5.0
+FD0469,2026-03-04,Customer_036,Nashik,Nashik Kitchen,Burger,1,184.53,0,43,Credit Card,Delivered,3.0
+FD0470,2025-03-16,Customer_111,Nashik,Nashik Express,Burger,2,237.77,5,23,Wallet,Delivered,4.0
+FD0471,2026-09-16,Customer_110,Nagpur,Nagpur Kitchen,Chinese,2,352.61,10,26,Credit Card,Delivered,4.0
+FD0472,2026-04-20,Customer_066,Delhi,Delhi Bistro,Biryani,2,522.19,5,35,UPI,Delivered,3.0
+FD0473,2026-03-15,Customer_093,Delhi,Delhi Bistro,Burger,5,914.06,10,43,UPI,Cancelled,
+FD0474,2025-04-02,Customer_043,Delhi,Delhi Cafe,Biryani,2,578.67,0,49,UPI,Delivered,5.0
+FD0475,2026-07-18,Customer_082,Nagpur,Nagpur Food Hub,Biryani,2,483.44,0,27,Credit Card,Delivered,3.0
+FD0476,2025-10-19,Customer_055,Delhi,Delhi Spice House,Chinese,2,361.37,10,38,UPI,Delivered,4.0
+FD0477,2025-12-28,Customer_120,Delhi,Delhi Spice House,Chinese,3,686.26,10,41,UPI,Delivered,4.0
+FD0478,2026-06-11,Customer_101,Ahmedabad,Ahmedabad Food Hub,South Indian,2,232.06,10,53,UPI,Delivered,4.0
+FD0479,2025-03-24,Customer_099,Nagpur,Nagpur Kitchen,Burger,4,626.65,0,47,UPI,Delivered,3.0
+FD0480,2025-04-02,Customer_052,Pune,Pune Spice House,Biryani,1,120.68,15,34,Credit Card,Delivered,5.0
+FD0481,2025-01-16,Customer_074,Hyderabad,Hyderabad Spice House,Burger,2,334.14,0,37,UPI,Delivered,3.0
+FD0482,2025-10-24,Customer_025,Nashik,Nashik Bistro,Biryani,2,345.5,10,28,UPI,Delivered,5.0
+FD0483,2025-09-17,Customer_039,Bengaluru,Bengaluru Cafe,Indian,1,267.97,10,39,UPI,Delivered,5.0
+FD0484,2025-09-21,Customer_102,Pune,Pune Cafe,Healthy,1,202.13,5,32,UPI,Delivered,3.0
+FD0485,2026-08-18,Customer_075,Ahmedabad,Ahmedabad Spice House,Desserts,2,227.63,0,35,Cash,Delivered,3.0
+FD0486,2026-04-02,Customer_030,Bengaluru,Bengaluru Kitchen,Burger,1,187.55,5,47,Debit Card,Delivered,4.0
+FD0487,2026-09-08,Customer_071,Pune,Pune Cafe,Indian,2,479.56,0,34,UPI,Delivered,4.0
+FD0488,2026-04-25,Customer_039,Hyderabad,Hyderabad Food Hub,Burger,3,439.91,15,34,UPI,Delivered,4.0
+FD0489,2026-02-27,Customer_118,Chennai,Chennai Cafe,Burger,4,548.58,10,51,Credit Card,Delivered,5.0
+FD0490,2026-03-15,Customer_097,Nagpur,Nagpur Cafe,Biryani,1,198.96,0,23,Cash,Delivered,3.0
+FD0491,2025-08-30,Customer_010,Bengaluru,Bengaluru Bistro,Biryani,1,276.97,5,18,UPI,Delivered,4.0
+FD0492,2025-01-21,Customer_070,Mumbai,Mumbai Bistro,Biryani,2,520.41,0,57,Credit Card,Delivered,4.0
+FD0493,2026-06-28,Customer_093,Bengaluru,Bengaluru Bistro,South Indian,4,415.29,0,42,Debit Card,Delivered,3.0
+FD0494,2026-09-08,Customer_025,Bengaluru,Bengaluru Bistro,Pizza,1,172.87,10,20,UPI,Delivered,3.0
+FD0495,2025-08-25,Customer_120,Ahmedabad,Ahmedabad Food Hub,Biryani,1,209.66,15,28,Debit Card,Delivered,4.0
+FD0496,2026-04-15,Customer_101,Hyderabad,Hyderabad Spice House,Indian,1,247.07,0,22,Credit Card,Delivered,3.0
+FD0497,2026-02-06,Customer_059,Delhi,Delhi Food Hub,Indian,4,405.35,15,35,Credit Card,Delivered,5.0
+FD0498,2026-02-01,Customer_088,Nagpur,Nagpur Bistro,Pizza,1,215.65,0,38,Cash,Delivered,5.0
+FD0499,2026-08-15,Customer_068,Delhi,Delhi Bistro,Biryani,1,259.21,0,37,UPI,Delivered,3.0
+FD0500,2025-04-17,Customer_117,Chennai,Chennai Cafe,Healthy,1,238.13,10,54,Credit Card,Delivered,4.0
+FD0501,2026-06-25,Customer_088,Bengaluru,Bengaluru Express,Pizza,1,355.2,0,38,UPI,Delivered,4.0
+FD0502,2026-05-09,Customer_007,Thane,Thane Food Hub,Burger,2,357.66,15,36,UPI,Delivered,3.0
+FD0503,2026-01-09,Customer_040,Ahmedabad,Ahmedabad Food Hub,Chinese,2,330.56,0,46,UPI,Delivered,5.0
+FD0504,2026-08-17,Customer_046,Nashik,Nashik Spice House,Indian,3,419.91,5,42,Cash,Delayed,3.0
+FD0505,2025-03-28,Customer_080,Hyderabad,Hyderabad Express,Indian,2,363.63,0,36,UPI,Delivered,5.0
+FD0506,2026-09-09,Customer_013,Delhi,Delhi Spice House,Burger,1,178.47,0,32,UPI,Delivered,5.0
+FD0507,2026-07-23,Customer_044,Pune,Pune Bistro,Chinese,3,605.5,10,43,Credit Card,Delivered,5.0
+FD0508,2025-12-04,Customer_016,Hyderabad,Hyderabad Bistro,Burger,2,259.42,10,38,Credit Card,Delivered,2.0
+FD0509,2026-05-06,Customer_079,Delhi,Delhi Express,Biryani,1,188.44,10,53,Cash,Delivered,5.0
+FD0510,2025-12-15,Customer_064,Nagpur,Nagpur Kitchen,Desserts,6,494.34,10,53,UPI,Delivered,5.0
+FD0511,2025-06-30,Customer_050,Delhi,Delhi Cafe,Chinese,4,696.55,15,39,UPI,Cancelled,
+FD0512,2026-06-20,Customer_040,Hyderabad,Hyderabad Food Hub,Burger,3,411.75,20,35,UPI,Delivered,4.0
+FD0513,2025-06-15,Customer_016,Delhi,Delhi Cafe,Healthy,1,238.24,15,31,Credit Card,Cancelled,
+FD0514,2025-07-31,Customer_093,Chennai,Chennai Food Hub,Burger,3,542.89,10,30,Debit Card,Delivered,3.0
+FD0515,2025-12-14,Customer_065,Nashik,Nashik Kitchen,Burger,3,469.26,0,38,UPI,Delivered,2.0
+FD0516,2026-07-15,Customer_032,Thane,Thane Bistro,Pizza,1,135.74,15,59,UPI,Delayed,4.0
+FD0517,2025-09-15,Customer_042,Nashik,Nashik Express,South Indian,4,772.33,0,49,Credit Card,Delivered,5.0
+FD0518,2025-11-28,Customer_073,Hyderabad,Hyderabad Food Hub,Healthy,3,536.32,0,46,Wallet,Delivered,3.0
+FD0519,2025-01-29,Customer_072,Nagpur,Nagpur Express,Burger,3,430.15,5,27,UPI,Delivered,5.0
+FD0520,2025-03-20,Customer_047,Delhi,Delhi Spice House,Chinese,4,440.57,5,32,UPI,Delivered,3.0
+FD0521,2025-02-08,Customer_031,Thane,Thane Bistro,Pizza,2,588.21,10,38,UPI,Delivered,3.0
+FD0522,2025-02-19,Customer_066,Pune,Pune Kitchen,South Indian,1,297.07,0,36,Wallet,Delivered,3.0
+FD0523,2026-08-05,Customer_066,Ahmedabad,Ahmedabad Food Hub,Burger,5,708.45,10,18,UPI,Delivered,4.0
+FD0524,2026-07-18,Customer_060,Thane,Thane Food Hub,Biryani,1,216.0,15,47,Credit Card,Delivered,5.0
+FD0525,2026-07-05,Customer_008,Delhi,Delhi Cafe,Chinese,5,1293.11,0,32,Debit Card,Delivered,5.0
+FD0526,2025-02-08,Customer_048,Nagpur,Nagpur Bistro,Healthy,1,247.1,15,40,Cash,Delivered,3.0
+FD0527,2025-02-22,Customer_062,Chennai,Chennai Spice House,Indian,1,97.69,5,25,UPI,Delayed,2.0
+FD0528,2025-07-08,Customer_096,Delhi,Delhi Kitchen,Chinese,2,304.85,10,20,Credit Card,Delivered,5.0
+FD0529,2026-01-14,Customer_053,Hyderabad,Hyderabad Spice House,Burger,1,210.78,0,35,Debit Card,Delivered,3.0
+FD0530,2025-08-13,Customer_035,Mumbai,Mumbai Spice House,South Indian,3,232.36,15,33,UPI,Cancelled,
+FD0531,2025-11-23,Customer_056,Delhi,Delhi Spice House,Chinese,4,392.23,5,43,UPI,Delivered,3.0
+FD0532,2025-04-27,Customer_018,Ahmedabad,Ahmedabad Express,Burger,3,435.26,10,28,Debit Card,Delivered,5.0
+FD0533,2026-05-05,Customer_010,Mumbai,Mumbai Express,Indian,3,392.52,10,43,Credit Card,Delivered,5.0
+FD0534,2025-07-30,Customer_068,Mumbai,Mumbai Food Hub,Desserts,2,539.79,10,45,Debit Card,Delivered,5.0
+FD0535,2025-02-15,Customer_099,Delhi,Delhi Bistro,Chinese,3,542.1,0,43,Credit Card,Delivered,3.0
+FD0536,2026-05-13,Customer_085,Ahmedabad,Ahmedabad Kitchen,Indian,3,569.61,5,19,UPI,Delivered,5.0
+FD0537,2026-08-28,Customer_059,Delhi,Delhi Spice House,Burger,2,181.22,0,33,UPI,Delivered,4.0
+FD0538,2025-01-11,Customer_005,Hyderabad,Hyderabad Kitchen,Pizza,1,449.61,10,42,Credit Card,Delivered,5.0
+FD0539,2025-10-20,Customer_099,Pune,Pune Spice House,Chinese,2,467.87,15,64,Wallet,Cancelled,
+FD0540,2026-07-08,Customer_045,Mumbai,Mumbai Kitchen,Pizza,1,322.84,5,45,Debit Card,Delivered,4.0
+FD0541,2026-04-18,Customer_029,Delhi,Delhi Kitchen,Biryani,2,600.67,0,19,UPI,Delivered,5.0
+FD0542,2026-07-28,Customer_090,Mumbai,Mumbai Spice House,Chinese,3,850.43,0,30,UPI,Delivered,3.0
+FD0543,2025-10-06,Customer_075,Ahmedabad,Ahmedabad Food Hub,Biryani,2,655.2,10,31,Cash,Delivered,5.0
+FD0544,2025-09-07,Customer_075,Bengaluru,Bengaluru Food Hub,Indian,1,303.8,0,40,Debit Card,Delivered,4.0
+FD0545,2026-04-20,Customer_028,Mumbai,Mumbai Food Hub,Burger,1,321.09,0,46,Wallet,Delivered,4.0
+FD0546,2025-04-14,Customer_100,Bengaluru,Bengaluru Kitchen,Burger,2,161.8,5,40,Debit Card,Delivered,3.0
+FD0547,2025-06-10,Customer_046,Mumbai,Mumbai Spice House,South Indian,3,522.44,0,22,UPI,Delivered,4.0
+FD0548,2026-02-07,Customer_054,Hyderabad,Hyderabad Cafe,Pizza,2,484.42,15,45,Debit Card,Delivered,2.0
+FD0549,2026-03-24,Customer_076,Ahmedabad,Ahmedabad Bistro,Pizza,1,486.93,0,45,UPI,Delivered,4.0
+FD0550,2025-03-22,Customer_066,Nashik,Nashik Spice House,South Indian,1,96.63,15,30,Wallet,Delivered,3.0
+FD0551,2025-12-07,Customer_018,Mumbai,Mumbai Spice House,Chinese,4,897.42,0,38,UPI,Delivered,4.0
+FD0552,2025-09-02,Customer_031,Pune,Pune Spice House,Indian,1,376.39,0,41,UPI,Delivered,5.0
+FD0553,2025-12-03,Customer_037,Thane,Thane Bistro,Healthy,5,915.57,15,38,Credit Card,Delivered,4.0
+FD0554,2026-10-04,Customer_095,Thane,Thane Cafe,Pizza,3,917.9,10,25,Credit Card,Delivered,5.0
+FD0555,2025-02-22,Customer_072,Ahmedabad,Ahmedabad Spice House,Indian,1,182.82,15,51,Wallet,Delivered,4.0
+FD0556,2026-10-28,Customer_037,Nagpur,Nagpur Spice House,Indian,2,376.08,20,21,UPI,Delivered,5.0
+FD0557,2025-10-29,Customer_074,Thane,Thane Cafe,South Indian,3,514.1,0,20,Credit Card,Delayed,5.0
+FD0558,2026-06-01,Customer_074,Ahmedabad,Ahmedabad Kitchen,Chinese,1,348.97,15,36,Wallet,Delivered,4.0
+FD0559,2025-10-12,Customer_040,Nashik,Nashik Bistro,Desserts,2,192.88,10,44,Debit Card,Delayed,3.0
+FD0560,2025-07-28,Customer_041,Mumbai,Mumbai Spice House,Indian,5,746.14,5,41,Credit Card,Delivered,3.0
+FD0561,2026-05-31,Customer_090,Ahmedabad,Ahmedabad Food Hub,Burger,1,161.6,0,32,UPI,Delivered,4.0
+FD0562,2026-04-06,Customer_057,Hyderabad,Hyderabad Cafe,Chinese,3,658.93,20,10,Wallet,Delivered,5.0
+FD0563,2025-04-08,Customer_015,Mumbai,Mumbai Bistro,Chinese,1,275.26,0,45,UPI,Delivered,5.0
+FD0564,2026-04-18,Customer_072,Pune,Pune Cafe,Healthy,1,177.31,0,24,UPI,Delivered,4.0
+FD0565,2026-05-20,Customer_059,Bengaluru,Bengaluru Kitchen,Chinese,1,284.27,0,32,UPI,Delivered,4.0
+FD0566,2025-09-18,Customer_051,Hyderabad,Hyderabad Bistro,Burger,2,336.43,10,33,UPI,Delivered,4.0
+FD0567,2026-09-12,Customer_073,Chennai,Chennai Food Hub,Biryani,4,596.05,20,31,Cash,Delivered,3.0
+FD0568,2026-03-06,Customer_091,Pune,Pune Kitchen,South Indian,2,384.15,0,22,Wallet,Delivered,3.0
+FD0569,2025-08-12,Customer_034,Delhi,Delhi Spice House,Biryani,1,227.02,5,47,Wallet,Delivered,5.0
+FD0570,2025-01-09,Customer_042,Pune,Pune Express,Burger,1,178.47,15,44,Cash,Delivered,4.0
+FD0571,2026-03-28,Customer_019,Nagpur,Nagpur Express,Healthy,3,759.54,0,37,Debit Card,Delivered,4.0
+FD0572,2025-05-21,Customer_065,Pune,Pune Express,Biryani,2,451.17,10,44,UPI,Delayed,2.0
+FD0573,2026-05-22,Customer_041,Ahmedabad,Ahmedabad Cafe,Indian,2,367.12,5,50,UPI,Delivered,5.0
+FD0574,2025-12-18,Customer_035,Hyderabad,Hyderabad Food Hub,Healthy,3,690.45,0,38,Wallet,Delivered,3.0
+FD0575,2025-11-09,Customer_070,Thane,Thane Cafe,Burger,2,216.97,5,16,Cash,Delivered,3.0
+FD0576,2025-04-21,Customer_041,Ahmedabad,Ahmedabad Cafe,Biryani,2,471.22,10,45,Debit Card,Delivered,4.0
+FD0577,2026-04-22,Customer_047,Hyderabad,Hyderabad Express,Burger,2,338.21,10,44,UPI,Delivered,4.0
+FD0578,2025-04-22,Customer_045,Ahmedabad,Ahmedabad Express,Burger,4,392.54,5,18,Debit Card,Delivered,5.0
+FD0579,2025-10-08,Customer_026,Pune,Pune Bistro,Chinese,1,199.12,0,38,UPI,Delivered,5.0
+FD0580,2026-07-14,Customer_013,Chennai,Chennai Kitchen,Biryani,3,718.68,15,35,Cash,Cancelled,
+FD0581,2026-09-08,Customer_083,Nagpur,Nagpur Kitchen,Chinese,2,341.17,15,23,Credit Card,Delivered,5.0
+FD0582,2026-10-24,Customer_010,Chennai,Chennai Bistro,Chinese,2,164.99,5,42,UPI,Delivered,3.0
+FD0583,2026-10-03,Customer_033,Bengaluru,Bengaluru Kitchen,Biryani,1,397.87,0,58,UPI,Cancelled,
+FD0584,2026-01-08,Customer_067,Mumbai,Mumbai Cafe,Healthy,3,726.56,5,47,Cash,Delivered,4.0
+FD0585,2025-05-15,Customer_014,Bengaluru,Bengaluru Kitchen,South Indian,3,440.85,20,40,Credit Card,Cancelled,
+FD0586,2026-07-16,Customer_066,Ahmedabad,Ahmedabad Food Hub,Biryani,2,585.46,15,36,Cash,Delivered,4.0
+FD0587,2026-06-21,Customer_074,Nashik,Nashik Kitchen,Indian,1,387.39,0,29,UPI,Delivered,4.0
+FD0588,2026-10-25,Customer_067,Pune,Pune Food Hub,Indian,1,156.29,5,14,Debit Card,Cancelled,
+FD0589,2026-03-12,Customer_031,Chennai,Chennai Food Hub,Pizza,5,850.44,20,28,Credit Card,Delivered,5.0
+FD0590,2025-04-06,Customer_002,Mumbai,Mumbai Cafe,Healthy,3,795.3,0,43,Cash,Delivered,4.0
+FD0591,2025-12-03,Customer_089,Bengaluru,Bengaluru Kitchen,Indian,3,298.68,15,18,UPI,Cancelled,
+FD0592,2025-10-28,Customer_033,Mumbai,Mumbai Kitchen,Biryani,2,483.98,10,22,UPI,Delivered,5.0
+FD0593,2026-07-19,Customer_081,Chennai,Chennai Kitchen,Healthy,1,140.6,10,37,Credit Card,Delivered,4.0
+FD0594,2025-09-21,Customer_020,Bengaluru,Bengaluru Kitchen,Biryani,2,393.11,5,35,Cash,Delivered,3.0
+FD0595,2025-08-09,Customer_017,Pune,Pune Cafe,Pizza,4,789.6,10,43,Debit Card,Delivered,3.0
+FD0596,2025-02-24,Customer_078,Hyderabad,Hyderabad Cafe,Biryani,2,329.44,10,44,Debit Card,Delivered,4.0
+FD0597,2026-07-14,Customer_094,Nagpur,Nagpur Kitchen,Biryani,2,631.41,20,19,Wallet,Delivered,5.0
+FD0598,2026-05-21,Customer_087,Mumbai,Mumbai Spice House,Indian,5,860.67,10,34,Credit Card,Delivered,4.0
+FD0599,2025-01-29,Customer_076,Nagpur,Nagpur Express,Indian,1,377.64,15,24,Credit Card,Delivered,3.0
+FD0600,2025-10-18,Customer_025,Chennai,Chennai Cafe,Pizza,1,254.26,0,49,Debit Card,Delivered,3.0
+FD0601,2025-11-18,Customer_092,Mumbai,Mumbai Cafe,Healthy,3,862.93,0,45,Cash,Delivered,4.0
+FD0602,2025-11-11,Customer_067,Thane,Thane Cafe,Burger,1,129.7,25,18,UPI,Delivered,4.0
+FD0603,2026-09-07,Customer_018,Mumbai,Mumbai Kitchen,Biryani,1,477.98,5,24,UPI,Delivered,4.0
+FD0604,2025-04-12,Customer_013,Ahmedabad,Ahmedabad Kitchen,Indian,2,406.19,5,17,Wallet,Delivered,3.0
+FD0605,2025-07-25,Customer_088,Thane,Thane Spice House,Indian,2,548.75,10,45,UPI,Delivered,4.0
+FD0606,2025-05-02,Customer_028,Thane,Thane Bistro,Pizza,1,143.36,20,51,UPI,Delayed,4.0
+FD0607,2025-06-14,Customer_077,Delhi,Delhi Cafe,Chinese,6,1394.14,0,32,Debit Card,Delivered,4.0
+FD0608,2026-08-30,Customer_014,Hyderabad,Hyderabad Kitchen,Indian,5,1303.67,20,40,Debit Card,Delivered,4.0
+FD0609,2026-09-22,Customer_029,Thane,Thane Bistro,Burger,3,392.2,10,20,Credit Card,Delivered,4.0
+FD0610,2025-01-31,Customer_029,Pune,Pune Cafe,Biryani,1,203.03,15,28,Cash,Delivered,5.0
+FD0611,2026-02-28,Customer_029,Pune,Pune Spice House,Chinese,2,456.67,20,51,Wallet,Cancelled,
+FD0612,2025-06-06,Customer_068,Delhi,Delhi Cafe,Chinese,5,1323.26,0,43,Debit Card,Delivered,5.0
+FD0613,2025-05-10,Customer_092,Mumbai,Mumbai Food Hub,Desserts,2,499.43,5,50,Debit Card,Delivered,4.0
+FD0614,2025-07-16,Customer_092,Ahmedabad,Ahmedabad Express,Pizza,2,203.86,15,12,Cash,Delivered,4.0
+FD0615,2025-05-11,Customer_075,Chennai,Chennai Express,South Indian,1,82.54,0,43,UPI,Delivered,3.0
+FD0616,2025-11-25,Customer_021,Nashik,Nashik Express,Biryani,2,493.52,15,44,Debit Card,Delayed,4.0
+FD0617,2026-10-29,Customer_097,Thane,Thane Cafe,Chinese,2,374.43,10,47,Credit Card,Delivered,3.0
+FD0618,2026-01-28,Customer_055,Chennai,Chennai Cafe,Pizza,1,237.8,0,45,Debit Card,Delivered,3.0
+FD0619,2026-04-30,Customer_055,Nashik,Nashik Express,Indian,1,423.83,10,25,UPI,Delivered,4.0
+FD0620,2025-11-27,Customer_071,Ahmedabad,Ahmedabad Cafe,Biryani,5,630.11,15,37,Cash,Delivered,5.0
+FD0621,2025-01-11,Customer_077,Nashik,Nashik Spice House,Indian,2,374.49,0,41,Cash,Delayed,3.0
+FD0622,2025-02-27,Customer_096,Chennai,Chennai Kitchen,Biryani,4,719.12,15,42,Cash,Cancelled,
+FD0623,2025-06-30,Customer_059,Ahmedabad,Ahmedabad Food Hub,Chinese,1,271.75,5,40,UPI,Delivered,5.0
+FD0624,2025-06-13,Customer_062,Thane,Thane Bistro,Burger,2,373.85,10,24,Credit Card,Delivered,3.0
+FD0625,2026-07-17,Customer_075,Nashik,Nashik Express,Pizza,4,750.75,0,41,UPI,Delivered,4.0
+FD0626,2026-07-19,Customer_026,Pune,Pune Bistro,Chinese,2,204.45,0,50,UPI,Delivered,5.0
+FD0627,2026-07-26,Customer_031,Bengaluru,Bengaluru Food Hub,Biryani,3,460.31,15,38,Debit Card,Delivered,5.0
+FD0628,2026-03-03,Customer_063,Chennai,Chennai Kitchen,Indian,2,290.4,5,24,Debit Card,Delivered,3.0
+FD0629,2026-01-08,Customer_007,Thane,Thane Cafe,Indian,3,418.67,0,47,Debit Card,Cancelled,
+FD0630,2026-03-11,Customer_033,Ahmedabad,Ahmedabad Cafe,Biryani,2,398.2,0,40,UPI,Delivered,4.0
+FD0631,2025-09-30,Customer_072,Pune,Pune Bistro,Chinese,1,192.82,0,40,UPI,Delivered,5.0
+FD0632,2026-03-25,Customer_098,Bengaluru,Bengaluru Bistro,Indian,4,915.2,10,49,Debit Card,Delayed,3.0
+FD0633,2026-06-16,Customer_052,Mumbai,Mumbai Cafe,Desserts,4,835.23,5,32,Wallet,Delivered,2.0
+FD0634,2026-05-26,Customer_040,Chennai,Chennai Bistro,Biryani,1,592.93,5,36,Wallet,Delivered,5.0
+FD0635,2026-02-16,Customer_045,Nagpur,Nagpur Express,Healthy,3,686.46,5,32,Debit Card,Delivered,5.0
+FD0636,2025-02-09,Customer_069,Ahmedabad,Ahmedabad Kitchen,Desserts,3,382.19,10,32,UPI,Delivered,4.0
+FD0637,2026-05-01,Customer_055,Pune,Pune Cafe,Pizza,5,1272.08,5,18,UPI,Cancelled,
+FD0638,2025-09-03,Customer_003,Thane,Thane Spice House,Chinese,1,216.57,10,26,UPI,Delivered,5.0
+FD0639,2026-05-13,Customer_054,Thane,Thane Bistro,Biryani,4,930.94,5,42,Credit Card,Delivered,4.0
+FD0640,2025-12-28,Customer_041,Chennai,Chennai Bistro,Chinese,1,200.02,5,32,UPI,Delivered,3.0
+FD0641,2026-08-13,Customer_071,Mumbai,Mumbai Bistro,Biryani,2,582.16,0,52,Credit Card,Delivered,4.0
+FD0642,2025-08-16,Customer_088,Nashik,Nashik Bistro,Indian,1,228.3,0,46,Credit Card,Delivered,3.0
+FD0643,2026-09-16,Customer_097,Pune,Pune Spice House,Chinese,2,490.41,15,67,Wallet,Cancelled,
+FD0644,2026-07-20,Customer_062,Ahmedabad,Ahmedabad Bistro,Pizza,3,683.41,15,22,UPI,Delivered,2.0
+FD0645,2025-08-11,Customer_037,Delhi,Delhi Food Hub,Indian,4,382.06,10,30,Credit Card,Delivered,4.0
+FD0646,2025-11-20,Customer_045,Mumbai,Mumbai Express,Desserts,2,543.5,5,24,Debit Card,Delivered,5.0
+FD0647,2025-12-22,Customer_018,Delhi,Delhi Food Hub,Chinese,4,750.37,5,35,Cash,Delivered,5.0
+FD0648,2026-05-30,Customer_094,Delhi,Delhi Bistro,Indian,3,476.72,0,55,Debit Card,Delivered,3.0
+FD0649,2026-04-07,Customer_085,Nagpur,Nagpur Express,Indian,2,247.32,0,21,UPI,Delivered,4.0
+FD0650,2026-07-25,Customer_086,Hyderabad,Hyderabad Spice House,Desserts,1,107.39,25,38,Debit Card,Delivered,5.0
+FD0651,2025-09-06,Customer_033,Nashik,Nashik Express,Pizza,4,815.64,0,50,UPI,Delivered,5.0
+FD0652,2025-12-05,Customer_033,Pune,Pune Spice House,Indian,1,216.52,5,30,Credit Card,Delivered,4.0
+FD0653,2025-10-16,Customer_086,Pune,Pune Bistro,Burger,1,198.59,0,32,UPI,Delayed,5.0
+FD0654,2026-09-01,Customer_055,Pune,Pune Cafe,Indian,2,514.14,0,33,Debit Card,Delivered,3.0
+FD0655,2025-07-24,Customer_071,Bengaluru,Bengaluru Kitchen,Indian,2,321.22,15,14,UPI,Cancelled,
+FD0656,2026-01-29,Customer_049,Bengaluru,Bengaluru Spice House,Biryani,4,1196.81,0,42,UPI,Delivered,5.0
+FD0657,2025-03-23,Customer_045,Hyderabad,Hyderabad Spice House,Burger,2,273.67,10,43,Cash,Delivered,4.0
+FD0658,2026-07-23,Customer_064,Ahmedabad,Ahmedabad Spice House,Indian,2,175.05,5,27,Credit Card,Delivered,4.0
+FD0659,2025-09-15,Customer_082,Chennai,Chennai Express,South Indian,1,94.13,5,36,UPI,Delivered,4.0
+FD0660,2025-08-17,Customer_034,Ahmedabad,Ahmedabad Bistro,Pizza,3,388.34,5,31,Credit Card,Delayed,4.0
+FD0661,2026-01-26,Customer_081,Delhi,Delhi Bistro,Biryani,1,255.18,0,29,UPI,Delivered,3.0
+FD0662,2025-12-01,Customer_025,Hyderabad,Hyderabad Kitchen,Indian,6,1055.76,10,45,Debit Card,Delivered,5.0
+FD0663,2026-07-22,Customer_041,Ahmedabad,Ahmedabad Bistro,Pizza,2,605.74,5,30,UPI,Delivered,2.0
+FD0664,2025-12-22,Customer_092,Nagpur,Nagpur Food Hub,South Indian,2,277.66,15,27,UPI,Delivered,2.0
+FD0665,2025-12-13,Customer_096,Delhi,Delhi Express,Indian,2,862.03,0,28,Debit Card,Delivered,4.0
+FD0666,2025-03-13,Customer_093,Nagpur,Nagpur Express,Chinese,2,300.55,20,57,Credit Card,Delivered,5.0
+FD0667,2025-01-16,Customer_032,Pune,Pune Bistro,South Indian,4,965.99,0,48,Debit Card,Delivered,3.0
+FD0668,2025-09-25,Customer_085,Nagpur,Nagpur Bistro,Chinese,2,464.53,5,27,Credit Card,Delayed,4.0
+FD0669,2026-10-30,Customer_094,Nashik,Nashik Cafe,South Indian,4,473.07,5,37,UPI,Delivered,5.0
+FD0670,2026-09-06,Customer_098,Hyderabad,Hyderabad Spice House,South Indian,1,136.89,10,27,Debit Card,Cancelled,
+FD0671,2026-02-26,Customer_003,Pune,Pune Cafe,Healthy,2,486.05,15,45,Cash,Delivered,3.0
+FD0672,2026-02-27,Customer_075,Mumbai,Mumbai Cafe,Desserts,5,675.04,0,32,Wallet,Delivered,2.0
+FD0673,2025-09-20,Customer_100,Thane,Thane Spice House,Biryani,3,746.15,15,60,Cash,Delivered,4.0
+FD0674,2025-04-30,Customer_077,Nashik,Nashik Bistro,Burger,1,135.15,5,55,UPI,Delivered,3.0
+FD0675,2025-01-07,Customer_024,Hyderabad,Hyderabad Bistro,Burger,3,277.76,10,29,Credit Card,Delivered,4.0
+FD0676,2025-08-16,Customer_077,Chennai,Chennai Food Hub,Healthy,1,277.18,0,50,Debit Card,Cancelled,
+FD0677,2025-08-01,Customer_011,Nashik,Nashik Kitchen,Burger,3,469.13,0,43,UPI,Delivered,3.0
+FD0678,2025-05-09,Customer_049,Bengaluru,Bengaluru Kitchen,Biryani,1,414.16,5,59,UPI,Cancelled,
+FD0679,2025-06-24,Customer_063,Nashik,Nashik Kitchen,Healthy,1,170.55,20,35,UPI,Delivered,3.0
+FD0680,2025-01-18,Customer_046,Thane,Thane Bistro,Pizza,1,641.96,15,34,UPI,Delivered,4.0
+FD0681,2026-02-12,Customer_070,Nashik,Nashik Express,Burger,2,258.08,5,22,Wallet,Delivered,4.0
+FD0682,2026-09-13,Customer_025,Hyderabad,Hyderabad Spice House,Indian,2,869.15,15,38,Credit Card,Delayed,3.0
+FD0683,2026-04-08,Customer_061,Ahmedabad,Ahmedabad Spice House,Indian,1,212.6,5,37,Wallet,Delivered,4.0
+FD0684,2025-10-28,Customer_065,Hyderabad,Hyderabad Bistro,Burger,1,259.46,15,33,Credit Card,Delivered,3.0
+FD0685,2025-10-09,Customer_064,Nagpur,Nagpur Kitchen,South Indian,3,438.93,5,32,Wallet,Delivered,3.0
+FD0686,2025-07-26,Customer_029,Nagpur,Nagpur Express,Burger,2,175.14,15,24,UPI,Delivered,4.0
+FD0687,2025-04-07,Customer_031,Nagpur,Nagpur Bistro,Chinese,2,520.44,0,22,Credit Card,Delayed,4.0
+FD0688,2026-02-05,Customer_026,Mumbai,Mumbai Spice House,Indian,2,377.66,15,15,Credit Card,Delivered,3.0
+FD0689,2026-01-15,Customer_047,Nagpur,Nagpur Kitchen,Biryani,2,680.76,15,21,Wallet,Delivered,5.0
+FD0690,2025-01-06,Customer_059,Bengaluru,Bengaluru Cafe,Pizza,2,147.88,5,33,Cash,Delivered,5.0
+FD0691,2025-10-06,Customer_037,Mumbai,Mumbai Spice House,Indian,4,762.55,10,41,Credit Card,Delivered,3.0
+FD0692,2025-07-06,Customer_041,Mumbai,Mumbai Kitchen,Pizza,1,304.89,5,48,Debit Card,Delivered,4.0
+FD0693,2025-04-25,Customer_029,Nagpur,Nagpur Food Hub,South Indian,4,512.27,15,22,UPI,Delivered,3.0
+FD0694,2026-04-16,Customer_022,Hyderabad,Hyderabad Spice House,Healthy,1,319.78,10,49,Cash,Delivered,5.0
+FD0695,2025-12-19,Customer_066,Pune,Pune Spice House,Biryani,1,124.22,15,38,Credit Card,Delivered,4.0
+FD0696,2026-03-01,Customer_082,Bengaluru,Bengaluru Spice House,Chinese,2,643.29,20,41,UPI,Delivered,3.0
+FD0697,2026-04-23,Customer_030,Mumbai,Mumbai Cafe,South Indian,2,238.82,10,26,UPI,Delivered,3.0
+FD0698,2026-10-19,Customer_087,Delhi,Delhi Express,Chinese,3,383.71,15,30,Debit Card,Delivered,3.0
+FD0699,2026-06-22,Customer_058,Mumbai,Mumbai Express,Indian,3,318.38,15,32,UPI,Cancelled,
+FD0700,2026-02-20,Customer_017,Hyderabad,Hyderabad Spice House,Burger,2,350.47,0,36,UPI,Delivered,3.0
+FD0701,2026-08-12,Customer_037,Mumbai,Mumbai Bistro,Chinese,2,243.47,5,40,UPI,Delivered,4.0
+FD0702,2025-11-16,Customer_001,Ahmedabad,Ahmedabad Bistro,Biryani,5,600.27,15,25,UPI,Delivered,5.0
+FD0703,2026-10-21,Customer_004,Nagpur,Nagpur Kitchen,South Indian,3,487.04,5,33,Wallet,Delivered,5.0
+FD0704,2026-05-25,Customer_034,Nagpur,Nagpur Food Hub,Pizza,3,1112.88,5,12,Cash,Delivered,5.0
+FD0705,2026-03-12,Customer_046,Thane,Thane Express,Chinese,1,249.6,0,40,UPI,Delivered,5.0
+FD0706,2026-08-28,Customer_080,Nagpur,Nagpur Express,Biryani,2,560.92,5,41,Cash,Delivered,4.0
+FD0707,2025-12-12,Customer_014,Chennai,Chennai Kitchen,Indian,2,326.24,0,37,Debit Card,Delivered,3.0
+FD0708,2026-04-28,Customer_084,Ahmedabad,Ahmedabad Spice House,Desserts,3,223.71,5,30,Cash,Delivered,2.0
+FD0709,2025-07-11,Customer_024,Nagpur,Nagpur Express,Biryani,4,909.4,5,38,Wallet,Delivered,3.0
+FD0710,2026-10-07,Customer_014,Nashik,Nashik Spice House,South Indian,1,89.55,15,37,Wallet,Delivered,2.0
+FD0711,2026-02-22,Customer_070,Bengaluru,Bengaluru Food Hub,Burger,2,227.4,0,28,Cash,Delayed,4.0
+FD0712,2026-06-08,Customer_078,Nashik,Nashik Kitchen,Burger,3,475.19,0,31,UPI,Delivered,2.0
+FD0713,2025-11-05,Customer_061,Chennai,Chennai Bistro,Pizza,1,444.63,0,23,Cash,Delivered,3.0
+FD0714,2026-08-04,Customer_012,Mumbai,Mumbai Cafe,Pizza,4,509.09,15,36,UPI,Delivered,4.0
+FD0715,2025-02-20,Customer_012,Hyderabad,Hyderabad Spice House,Healthy,1,289.54,15,40,Cash,Delivered,5.0
+FD0716,2025-03-19,Customer_040,Pune,Pune Food Hub,Pizza,3,436.66,20,47,UPI,Delivered,4.0
+FD0717,2025-12-06,Customer_046,Bengaluru,Bengaluru Food Hub,Biryani,1,427.66,20,33,Debit Card,Delivered,5.0
+FD0718,2026-05-06,Customer_100,Nashik,Nashik Kitchen,Indian,2,457.18,0,25,UPI,Delivered,3.0
+FD0719,2026-06-26,Customer_029,Nagpur,Nagpur Express,Burger,2,220.48,5,15,UPI,Delivered,5.0
+FD0720,2025-10-22,Customer_020,Hyderabad,Hyderabad Spice House,Burger,4,567.82,10,21,UPI,Delivered,4.0
+FD0721,2026-03-11,Customer_095,Hyderabad,Hyderabad Spice House,Burger,2,297.69,15,37,Cash,Delivered,4.0
+FD0722,2026-01-06,Customer_016,Nashik,Nashik Bistro,Chinese,2,571.65,5,50,Debit Card,Delivered,4.0
+FD0723,2026-10-06,Customer_003,Pune,Pune Cafe,Biryani,1,220.2,15,30,Cash,Delivered,5.0
+FD0724,2026-03-14,Customer_043,Nashik,Nashik Bistro,Indian,2,332.16,0,26,Cash,Cancelled,
+FD0725,2025-10-07,Customer_041,Chennai,Chennai Kitchen,Indian,4,853.31,0,38,Debit Card,Cancelled,
+FD0726,2026-10-11,Customer_062,Chennai,Chennai Spice House,Indian,2,456.85,0,19,Credit Card,Delivered,4.0
+FD0727,2025-03-14,Customer_088,Pune,Pune Bistro,Chinese,2,535.88,20,23,UPI,Delivered,3.0
+FD0728,2026-10-21,Customer_094,Delhi,Delhi Food Hub,Desserts,5,608.84,0,47,Credit Card,Delivered,4.0
+FD0729,2025-04-14,Customer_029,Thane,Thane Cafe,South Indian,2,387.4,0,29,Credit Card,Delayed,5.0
+FD0730,2025-07-13,Customer_099,Pune,Pune Express,Indian,3,598.36,0,33,Debit Card,Delayed,4.0
+FD0731,2026-07-04,Customer_064,Ahmedabad,Ahmedabad Cafe,Indian,3,374.14,5,49,UPI,Delivered,5.0
+FD0732,2026-05-07,Customer_007,Delhi,Delhi Spice House,Pizza,1,205.0,0,26,Cash,Delayed,4.0
+FD0733,2026-10-12,Customer_094,Nashik,Nashik Cafe,Pizza,2,259.57,5,33,UPI,Delivered,3.0
+FD0734,2026-05-17,Customer_014,Mumbai,Mumbai Spice House,Chinese,2,888.55,0,28,UPI,Delivered,5.0
+FD0735,2026-03-03,Customer_059,Nashik,Nashik Express,Burger,2,303.13,5,46,Cash,Delivered,4.0
+FD0736,2025-08-21,Customer_080,Hyderabad,Hyderabad Cafe,Indian,1,335.14,0,15,UPI,Delivered,4.0
+FD0737,2025-01-05,Customer_025,Bengaluru,Bengaluru Cafe,Pizza,2,519.75,5,47,Credit Card,Delivered,4.0
+FD0738,2025-03-25,Customer_028,Hyderabad,Hyderabad Express,Indian,3,388.82,0,35,UPI,Delivered,4.0
+FD0739,2025-07-19,Customer_048,Nagpur,Nagpur Bistro,Healthy,2,243.56,10,31,UPI,Delivered,5.0
+FD0740,2025-01-29,Customer_089,Pune,Pune Express,Burger,1,149.49,10,29,Credit Card,Delivered,4.0
+FD0741,2025-12-07,Customer_023,Nagpur,Nagpur Bistro,Chinese,4,782.97,15,54,Cash,Delivered,4.0
+FD0742,2026-06-05,Customer_067,Nagpur,Nagpur Cafe,Biryani,3,656.19,5,40,UPI,Delivered,5.0
+FD0743,2026-10-07,Customer_046,Nagpur,Nagpur Kitchen,Desserts,6,449.6,20,45,UPI,Delivered,5.0
+FD0744,2025-11-25,Customer_012,Nashik,Nashik Cafe,Indian,1,177.26,0,30,UPI,Delayed,3.0
+FD0745,2026-08-09,Customer_072,Bengaluru,Bengaluru Kitchen,South Indian,3,404.54,25,43,Credit Card,Cancelled,
+FD0746,2026-10-22,Customer_084,Pune,Pune Bistro,Chinese,4,552.23,10,40,Credit Card,Delivered,5.0
+FD0747,2026-07-30,Customer_058,Bengaluru,Bengaluru Food Hub,Indian,3,488.6,20,27,Debit Card,Delivered,5.0
+FD0748,2025-11-08,Customer_018,Hyderabad,Hyderabad Kitchen,Biryani,4,1531.59,10,35,Debit Card,Delivered,5.0
+FD0749,2025-08-07,Customer_016,Thane,Thane Bistro,Pizza,1,130.33,15,52,UPI,Delayed,4.0
+FD0750,2026-10-17,Customer_043,Ahmedabad,Ahmedabad Kitchen,Burger,1,157.35,0,35,UPI,Delivered,4.0
+FD0751,2025-06-12,Customer_051,Nashik,Nashik Spice House,Chinese,2,460.1,0,32,Wallet,Delayed,4.0
+FD0752,2025-10-03,Customer_056,Nashik,Nashik Express,Burger,2,305.11,0,50,Cash,Delivered,5.0
+FD0753,2025-02-20,Customer_025,Pune,Pune Express,Biryani,1,441.63,10,44,UPI,Delayed,2.0
+FD0754,2026-06-16,Customer_051,Nashik,Nashik Food Hub,Indian,5,908.17,5,42,UPI,Delivered,4.0
+FD0755,2026-03-12,Customer_030,Bengaluru,Bengaluru Spice House,Biryani,3,1232.27,0,41,UPI,Delivered,5.0
+FD0756,2025-02-27,Customer_069,Thane,Thane Bistro,Indian,1,238.05,0,38,Debit Card,Delivered,3.0
+FD0757,2025-05-30,Customer_080,Ahmedabad,Ahmedabad Bistro,Pizza,1,611.61,0,47,UPI,Delivered,4.0
+FD0758,2026-01-08,Customer_066,Nashik,Nashik Spice House,Indian,1,424.65,0,36,Debit Card,Cancelled,
+FD0759,2025-12-28,Customer_001,Nagpur,Nagpur Kitchen,Pizza,1,172.17,0,33,Debit Card,Delivered,5.0
+FD0760,2026-06-21,Customer_100,Delhi,Delhi Bistro,Chinese,1,143.75,20,22,Credit Card,Delivered,5.0
+FD0761,2025-06-28,Customer_003,Bengaluru,Bengaluru Kitchen,Chinese,1,303.98,0,14,UPI,Delivered,4.0
+FD0762,2026-09-11,Customer_100,Nagpur,Nagpur Kitchen,Chinese,1,154.75,10,21,UPI,Delivered,4.0
+FD0763,2025-10-25,Customer_004,Ahmedabad,Ahmedabad Bistro,South Indian,2,249.98,10,25,Cash,Delivered,4.0
+FD0764,2026-07-05,Customer_052,Nagpur,Nagpur Kitchen,South Indian,5,524.39,20,61,UPI,Delayed,3.0
+FD0765,2025-06-10,Customer_011,Ahmedabad,Ahmedabad Food Hub,Biryani,1,213.56,15,28,Debit Card,Delivered,5.0
+FD0766,2025-01-26,Customer_010,Pune,Pune Food Hub,Pizza,1,168.69,10,29,UPI,Delivered,5.0
+FD0767,2025-02-07,Customer_069,Nagpur,Nagpur Express,Burger,1,209.05,10,24,UPI,Delivered,5.0
+FD0768,2025-09-07,Customer_073,Thane,Thane Bistro,Biryani,4,864.43,5,46,Credit Card,Delivered,5.0
+FD0769,2026-09-30,Customer_012,Delhi,Delhi Cafe,Burger,1,202.26,0,50,Credit Card,Delivered,4.0
+FD0770,2025-02-03,Customer_098,Nashik,Nashik Cafe,Pizza,2,290.37,0,35,UPI,Delivered,5.0
+FD0771,2025-09-05,Customer_033,Pune,Pune Kitchen,Desserts,2,479.35,5,25,UPI,Delivered,5.0
+FD0772,2025-03-16,Customer_032,Hyderabad,Hyderabad Spice House,South Indian,1,141.4,10,13,Debit Card,Cancelled,
+FD0773,2026-09-16,Customer_030,Delhi,Delhi Kitchen,Burger,3,333.17,0,46,UPI,Delivered,5.0
+FD0774,2026-03-29,Customer_047,Pune,Pune Spice House,Biryani,1,133.08,20,39,Credit Card,Delivered,5.0
+FD0775,2026-05-26,Customer_018,Mumbai,Mumbai Kitchen,Pizza,3,691.89,10,16,Credit Card,Delivered,4.0
+FD0776,2026-04-23,Customer_043,Mumbai,Mumbai Cafe,Chinese,3,337.99,0,10,UPI,Delivered,3.0
+FD0777,2026-03-16,Customer_021,Thane,Thane Cafe,Pizza,2,846.37,5,28,Credit Card,Delivered,3.0
+FD0778,2026-06-02,Customer_006,Ahmedabad,Ahmedabad Bistro,Pizza,2,411.81,10,43,Credit Card,Delayed,4.0
+FD0779,2025-01-07,Customer_037,Hyderabad,Hyderabad Express,Healthy,2,346.84,5,12,UPI,Delivered,5.0
+FD0780,2026-08-03,Customer_068,Delhi,Delhi Spice House,Indian,2,268.98,10,23,Credit Card,Delivered,4.0
+FD0781,2026-05-11,Customer_077,Thane,Thane Express,Chinese,3,646.4,0,33,UPI,Delivered,4.0
+FD0782,2026-05-10,Customer_036,Chennai,Chennai Food Hub,Desserts,1,64.08,20,34,Cash,Delivered,5.0
+FD0783,2025-09-21,Customer_033,Chennai,Chennai Cafe,Burger,3,170.41,10,39,UPI,Delivered,4.0
+FD0784,2026-06-20,Customer_079,Chennai,Chennai Kitchen,South Indian,1,328.94,0,20,UPI,Delivered,4.0
+FD0785,2025-09-14,Customer_069,Ahmedabad,Ahmedabad Cafe,Indian,3,694.53,5,47,Debit Card,Delivered,4.0
+FD0786,2025-02-03,Customer_084,Nashik,Nashik Kitchen,Burger,1,162.03,5,48,Credit Card,Delivered,3.0
+FD0787,2026-08-31,Customer_091,Bengaluru,Bengaluru Kitchen,Biryani,1,421.42,0,57,UPI,Cancelled,
+FD0788,2025-06-07,Customer_083,Thane,Thane Express,South Indian,2,265.94,0,22,UPI,Delivered,5.0
+FD0789,2025-03-11,Customer_094,Bengaluru,Bengaluru Food Hub,Desserts,4,577.42,15,33,UPI,Delivered,4.0
+FD0790,2026-02-21,Customer_042,Nashik,Nashik Kitchen,Chinese,1,264.1,5,24,Cash,Delivered,4.0
+FD0791,2025-06-07,Customer_040,Nagpur,Nagpur Spice House,Chinese,2,620.54,0,49,UPI,Delivered,4.0
+FD0792,2026-07-29,Customer_033,Ahmedabad,Ahmedabad Kitchen,South Indian,2,304.94,5,49,UPI,Delayed,3.0
+FD0793,2025-10-25,Customer_024,Delhi,Delhi Spice House,Chinese,3,709.01,5,37,UPI,Delivered,4.0
+FD0794,2025-01-05,Customer_075,Hyderabad,Hyderabad Express,Burger,3,278.83,10,36,UPI,Delivered,3.0
+FD0795,2026-09-29,Customer_072,Hyderabad,Hyderabad Spice House,Burger,1,196.28,0,32,Debit Card,Delivered,3.0
+FD0796,2025-12-11,Customer_081,Nagpur,Nagpur Spice House,Burger,4,546.0,5,45,Cash,Delivered,3.0
+FD0797,2025-06-26,Customer_017,Ahmedabad,Ahmedabad Spice House,Indian,3,982.46,0,28,UPI,Delivered,4.0
+FD0798,2026-03-30,Customer_050,Nashik,Nashik Spice House,Indian,3,346.68,10,37,Cash,Delayed,2.0
+FD0799,2025-12-22,Customer_023,Delhi,Delhi Spice House,Healthy,2,346.99,5,30,Cash,Delivered,4.0
+FD0800,2025-01-21,Customer_090,Hyderabad,Hyderabad Express,Pizza,3,693.65,10,50,UPI,Delivered,4.0
+FD0801,2026-05-24,Customer_027,Thane,Thane Bistro,Healthy,5,1053.87,15,39,Credit Card,Delivered,5.0
+FD0802,2025-09-27,Customer_015,Hyderabad,Hyderabad Kitchen,Pizza,2,565.22,5,38,Credit Card,Delivered,5.0
+FD0803,2026-04-14,Customer_057,Nashik,Nashik Express,Burger,5,699.04,5,32,Cash,Delivered,3.0
+FD0804,2026-08-23,Customer_088,Delhi,Delhi Kitchen,Pizza,1,290.23,5,19,UPI,Delivered,1.0
+FD0805,2026-02-13,Customer_092,Bengaluru,Bengaluru Food Hub,Desserts,4,622.41,15,41,UPI,Delivered,5.0
+FD0806,2026-03-26,Customer_010,Nagpur,Nagpur Bistro,Chinese,4,789.92,15,51,Cash,Delivered,4.0
+FD0807,2025-06-21,Customer_033,Ahmedabad,Ahmedabad Kitchen,Desserts,4,381.05,20,33,UPI,Delivered,4.0
+FD0808,2025-06-09,Customer_016,Mumbai,Mumbai Food Hub,Desserts,2,541.43,0,38,Debit Card,Delivered,4.0
+FD0809,2025-10-06,Customer_031,Delhi,Delhi Cafe,Indian,1,476.74,0,27,Credit Card,Delivered,5.0
+FD0810,2026-07-25,Customer_054,Nagpur,Nagpur Express,Biryani,3,460.24,5,49,Debit Card,Delayed,5.0
+FD0811,2025-12-18,Customer_029,Hyderabad,Hyderabad Kitchen,Indian,5,1304.42,15,46,Debit Card,Delivered,4.0
+FD0812,2025-08-22,Customer_007,Hyderabad,Hyderabad Bistro,Desserts,1,142.56,15,11,UPI,Delivered,3.0
+FD0813,2026-06-06,Customer_052,Delhi,Delhi Express,Chinese,3,369.08,10,22,Debit Card,Delivered,4.0
+FD0814,2026-07-26,Customer_006,Pune,Pune Spice House,Indian,1,227.58,0,26,Credit Card,Delivered,3.0
+FD0815,2026-08-27,Customer_023,Nagpur,Nagpur Kitchen,Burger,1,187.29,15,60,Debit Card,Delivered,5.0
+FD0816,2025-07-20,Customer_001,Chennai,Chennai Cafe,Biryani,3,480.79,0,21,UPI,Delivered,3.0
+FD0817,2026-04-21,Customer_009,Bengaluru,Bengaluru Kitchen,Indian,3,462.0,15,49,Debit Card,Delivered,5.0
+FD0818,2026-01-31,Customer_044,Mumbai,Mumbai Bistro,Indian,5,1489.58,10,49,Credit Card,Delivered,4.0
+FD0819,2025-10-28,Customer_086,Nashik,Nashik Express,Burger,2,237.51,5,24,Wallet,Delivered,3.0
+FD0820,2025-09-24,Customer_078,Delhi,Delhi Spice House,Biryani,1,652.5,0,31,Debit Card,Delivered,3.0
+FD0821,2025-03-19,Customer_010,Pune,Pune Bistro,South Indian,3,742.8,5,41,Debit Card,Delivered,3.0
+FD0822,2025-07-04,Customer_004,Pune,Pune Cafe,Healthy,1,433.61,20,33,Cash,Delivered,4.0
+FD0823,2026-01-04,Customer_034,Thane,Thane Kitchen,Healthy,2,400.03,0,38,Cash,Delivered,4.0
+FD0824,2026-08-17,Customer_066,Pune,Pune Bistro,Burger,1,160.57,5,45,UPI,Delayed,3.0
+FD0825,2026-08-03,Customer_075,Hyderabad,Hyderabad Food Hub,Burger,3,408.6,20,34,UPI,Delivered,4.0
+FD0826,2025-05-07,Customer_083,Delhi,Delhi Bistro,Indian,2,415.4,0,41,Debit Card,Delivered,5.0
+FD0827,2026-03-31,Customer_035,Bengaluru,Bengaluru Food Hub,Biryani,1,196.08,15,10,Credit Card,Delivered,2.0
+FD0828,2025-02-27,Customer_017,Thane,Thane Cafe,Chinese,2,366.4,5,50,Credit Card,Delivered,3.0
+FD0829,2026-03-28,Customer_003,Nagpur,Nagpur Bistro,Chinese,4,852.2,10,52,Cash,Delivered,4.0
+FD0830,2025-08-18,Customer_015,Mumbai,Mumbai Food Hub,Desserts,4,552.52,5,39,Debit Card,Delivered,5.0
+FD0831,2025-10-29,Customer_007,Thane,Thane Cafe,South Indian,2,460.47,0,18,Credit Card,Delayed,5.0
+FD0832,2026-04-26,Customer_087,Pune,Pune Kitchen,South Indian,3,324.13,0,27,Wallet,Delivered,3.0
+FD0833,2025-10-12,Customer_027,Nagpur,Nagpur Bistro,Healthy,1,278.44,0,32,UPI,Delivered,4.0
+FD0834,2026-06-25,Customer_083,Ahmedabad,Ahmedabad Kitchen,Burger,2,118.86,10,10,Debit Card,Delivered,5.0
+FD0835,2025-12-24,Customer_056,Chennai,Chennai Food Hub,Healthy,1,265.98,0,47,Debit Card,Cancelled,
+FD0836,2026-10-31,Customer_054,Pune,Pune Bistro,Chinese,2,533.53,15,25,UPI,Delivered,3.0
+FD0837,2026-03-04,Customer_046,Nashik,Nashik Bistro,Biryani,2,383.67,10,36,UPI,Delivered,4.0
+FD0838,2025-07-18,Customer_082,Pune,Pune Bistro,Indian,1,176.38,15,28,UPI,Delivered,3.0
+FD0839,2026-06-03,Customer_005,Nashik,Nashik Bistro,Indian,3,373.65,5,22,Cash,Cancelled,
+FD0840,2025-10-01,Customer_010,Delhi,Delhi Spice House,Chinese,4,597.56,10,42,UPI,Delivered,4.0
+FD0841,2025-12-24,Customer_043,Ahmedabad,Ahmedabad Cafe,Biryani,2,418.41,0,39,UPI,Delivered,5.0
+FD0842,2025-04-03,Customer_040,Thane,Thane Express,Pizza,5,1034.68,5,37,Debit Card,Delivered,3.0
+FD0843,2025-03-22,Customer_055,Chennai,Chennai Kitchen,Indian,4,941.12,0,51,UPI,Delivered,3.0
+FD0844,2026-01-21,Customer_074,Nashik,Nashik Food Hub,Burger,1,179.17,15,36,Credit Card,Delivered,3.0
+FD0845,2025-05-06,Customer_059,Chennai,Chennai Food Hub,Biryani,3,635.6,15,43,Cash,Delivered,4.0
+FD0846,2026-10-30,Customer_026,Thane,Thane Express,South Indian,1,93.19,15,10,Credit Card,Delivered,4.0
+FD0847,2026-07-27,Customer_033,Hyderabad,Hyderabad Spice House,Indian,1,273.94,0,14,Credit Card,Delivered,2.0
+FD0848,2026-04-15,Customer_076,Nashik,Nashik Kitchen,Burger,1,203.1,5,40,Credit Card,Delivered,3.0
+FD0849,2026-05-07,Customer_021,Pune,Pune Kitchen,Burger,1,179.87,0,44,Credit Card,Delivered,4.0
+FD0850,2026-02-03,Customer_051,Delhi,Delhi Kitchen,Biryani,2,550.38,0,24,UPI,Delivered,4.0
+FD0851,2025-02-11,Customer_054,Nashik,Nashik Spice House,Pizza,1,367.99,15,28,Debit Card,Delivered,4.0
+FD0852,2025-09-21,Customer_076,Hyderabad,Hyderabad Spice House,Pizza,3,608.22,0,54,UPI,Delivered,4.0
+FD0853,2025-11-29,Customer_072,Ahmedabad,Ahmedabad Bistro,South Indian,1,232.99,10,19,Cash,Delivered,5.0
+FD0854,2026-09-05,Customer_047,Bengaluru,Bengaluru Kitchen,Indian,3,316.16,25,12,UPI,Cancelled,
+FD0855,2025-05-28,Customer_031,Ahmedabad,Ahmedabad Spice House,Desserts,3,222.59,0,42,Cash,Delivered,3.0
+FD0856,2025-11-29,Customer_037,Delhi,Delhi Food Hub,Indian,4,441.29,15,36,Credit Card,Delivered,5.0
+FD0857,2025-08-19,Customer_042,Delhi,Delhi Kitchen,Burger,2,308.5,0,42,UPI,Delivered,4.0
+FD0858,2025-04-01,Customer_022,Nashik,Nashik Cafe,Chinese,3,474.23,0,46,UPI,Delivered,5.0
+FD0859,2025-03-11,Customer_063,Mumbai,Mumbai Cafe,Desserts,3,834.85,0,33,Wallet,Delivered,1.0
+FD0860,2025-09-03,Customer_021,Chennai,Chennai Kitchen,Biryani,3,788.16,5,25,UPI,Delivered,3.0
+FD0861,2025-02-26,Customer_065,Chennai,Chennai Bistro,Pizza,3,867.84,0,32,UPI,Delivered,4.0
+FD0862,2025-02-15,Customer_076,Nashik,Nashik Cafe,Chinese,2,410.38,5,54,UPI,Delivered,4.0
+FD0863,2025-08-24,Customer_097,Bengaluru,Bengaluru Cafe,Indian,1,163.55,20,34,UPI,Delivered,5.0
+FD0864,2025-05-16,Customer_012,Hyderabad,Hyderabad Cafe,Pizza,3,533.05,15,41,Debit Card,Delivered,3.0
+FD0865,2026-01-07,Customer_076,Ahmedabad,Ahmedabad Cafe,Biryani,3,717.23,20,45,Cash,Delivered,5.0
+FD0866,2025-01-13,Customer_009,Ahmedabad,Ahmedabad Cafe,Desserts,5,692.98,15,16,UPI,Delivered,5.0
+FD0867,2025-07-22,Customer_034,Pune,Pune Express,Burger,1,165.57,15,45,Cash,Delivered,4.0
+FD0868,2025-10-31,Customer_018,Delhi,Delhi Cafe,Indian,2,451.79,0,23,Credit Card,Delivered,5.0
+FD0869,2026-10-07,Customer_017,Hyderabad,Hyderabad Spice House,South Indian,1,131.31,0,13,Debit Card,Cancelled,
+FD0870,2026-03-01,Customer_018,Thane,Thane Food Hub,Burger,1,365.85,5,32,UPI,Delivered,4.0
+FD0871,2026-08-13,Customer_005,Nashik,Nashik Cafe,South Indian,4,493.19,5,43,UPI,Delivered,5.0
+FD0872,2025-08-19,Customer_083,Bengaluru,Bengaluru Spice House,Biryani,3,1024.93,0,39,UPI,Delivered,4.0
+FD0873,2025-10-29,Customer_007,Bengaluru,Bengaluru Kitchen,Chinese,1,273.95,5,42,UPI,Delivered,4.0
+FD0874,2025-10-09,Customer_040,Chennai,Chennai Food Hub,Indian,2,261.48,0,47,Credit Card,Delivered,4.0
+FD0875,2026-08-17,Customer_070,Delhi,Delhi Bistro,Chinese,4,591.02,0,35,Credit Card,Delivered,4.0
+FD0876,2026-10-04,Customer_100,Nagpur,Nagpur Kitchen,Desserts,5,418.86,20,57,UPI,Delivered,5.0
+FD0877,2026-10-06,Customer_086,Hyderabad,Hyderabad Spice House,Healthy,1,285.67,10,46,Cash,Delivered,5.0
+FD0878,2026-05-19,Customer_014,Nagpur,Nagpur Bistro,South Indian,5,815.36,0,28,UPI,Delivered,4.0
+FD0879,2025-12-04,Customer_099,Nashik,Nashik Express,Pizza,4,498.03,20,23,Cash,Delivered,5.0
+FD0880,2025-12-29,Customer_066,Nagpur,Nagpur Express,Biryani,4,1072.92,5,37,Wallet,Delivered,3.0
+FD0881,2026-10-18,Customer_018,Ahmedabad,Ahmedabad Spice House,Desserts,2,142.26,0,24,Credit Card,Delivered,4.0
+FD0882,2025-07-11,Customer_045,Nashik,Nashik Kitchen,Burger,1,170.0,0,35,Credit Card,Delivered,3.0
+FD0883,2025-08-21,Customer_092,Delhi,Delhi Cafe,Biryani,3,518.01,0,45,UPI,Delivered,5.0
+FD0884,2026-08-24,Customer_040,Mumbai,Mumbai Spice House,Burger,6,509.11,0,14,Credit Card,Delivered,4.0
+FD0885,2025-09-17,Customer_019,Thane,Thane Spice House,Chinese,1,172.94,5,22,UPI,Delivered,5.0
+FD0886,2025-06-08,Customer_088,Nashik,Nashik Kitchen,Pizza,1,285.16,5,29,Wallet,Delivered,5.0
+FD0887,2026-01-11,Customer_096,Mumbai,Mumbai Food Hub,Burger,2,321.61,0,45,Wallet,Delivered,3.0
+FD0888,2025-08-07,Customer_098,Thane,Thane Bistro,Indian,1,148.36,5,48,UPI,Delivered,4.0
+FD0889,2026-08-20,Customer_096,Nashik,Nashik Cafe,Chinese,2,509.43,0,46,UPI,Delivered,5.0
+FD0890,2026-09-01,Customer_088,Hyderabad,Hyderabad Spice House,Indian,3,664.33,10,37,Credit Card,Delayed,2.0
+FD0891,2025-07-25,Customer_046,Nagpur,Nagpur Bistro,South Indian,5,812.99,5,34,UPI,Delivered,4.0
+FD0892,2025-12-21,Customer_020,Nashik,Nashik Spice House,Chinese,2,490.46,0,34,Wallet,Delayed,5.0
+FD0893,2026-10-21,Customer_062,Mumbai,Mumbai Bistro,Chinese,1,263.31,0,33,UPI,Delivered,4.0
+FD0894,2026-05-12,Customer_023,Hyderabad,Hyderabad Express,South Indian,1,111.05,15,17,UPI,Delivered,5.0
+FD0895,2025-05-26,Customer_048,Hyderabad,Hyderabad Cafe,Indian,1,309.75,0,23,UPI,Delivered,5.0
+FD0896,2026-01-31,Customer_066,Pune,Pune Bistro,Burger,4,833.89,0,47,UPI,Delivered,5.0
+FD0897,2026-02-20,Customer_095,Hyderabad,Hyderabad Spice House,Pizza,2,509.9,0,48,UPI,Delivered,4.0
+FD0898,2026-03-14,Customer_029,Chennai,Chennai Bistro,Biryani,5,703.94,5,27,UPI,Delivered,4.0
+FD0899,2025-01-18,Customer_026,Pune,Pune Spice House,Indian,1,223.29,0,24,Credit Card,Delivered,4.0
+FD0900,2025-07-20,Customer_074,Delhi,Delhi Express,Pizza,2,271.12,5,47,UPI,Delivered,5.0
+FD0901,2026-07-26,Customer_001,Chennai,Chennai Cafe,Healthy,2,245.02,10,58,Credit Card,Delivered,5.0
+FD0902,2025-06-12,Customer_057,Delhi,Delhi Kitchen,Burger,3,344.06,10,51,UPI,Delivered,5.0
+FD0903,2025-07-21,Customer_075,Pune,Pune Bistro,South Indian,3,929.53,0,39,Debit Card,Delivered,2.0
+FD0904,2025-08-05,Customer_056,Bengaluru,Bengaluru Kitchen,Burger,2,209.64,10,43,Debit Card,Delivered,5.0
+FD0905,2025-04-30,Customer_039,Nagpur,Nagpur Bistro,Burger,2,496.54,15,11,UPI,Delivered,4.0
+FD0906,2025-04-15,Customer_083,Thane,Thane Bistro,Pizza,2,520.0,15,39,UPI,Delivered,3.0
+FD0907,2025-08-21,Customer_038,Hyderabad,Hyderabad Express,Indian,2,417.88,0,46,UPI,Delivered,3.0
+FD0908,2026-08-09,Customer_072,Thane,Thane Bistro,Indian,2,546.78,5,27,Credit Card,Delivered,5.0
+FD0909,2025-01-03,Customer_047,Mumbai,Mumbai Spice House,Indian,4,1139.82,0,24,UPI,Delivered,5.0
+FD0910,2025-07-10,Customer_003,Pune,Pune Spice House,Pizza,2,585.02,10,37,Credit Card,Delivered,4.0
+FD0911,2025-02-11,Customer_054,Nagpur,Nagpur Kitchen,Pizza,1,209.27,5,32,Debit Card,Delivered,3.0
+FD0912,2026-01-12,Customer_005,Nagpur,Nagpur Kitchen,Chinese,3,507.52,5,28,UPI,Delivered,4.0
+FD0913,2025-06-18,Customer_094,Pune,Pune Food Hub,Burger,2,382.24,0,35,UPI,Delivered,4.0
+FD0914,2026-06-15,Customer_061,Delhi,Delhi Spice House,Pizza,4,1075.51,0,10,Credit Card,Delivered,4.0
+FD0915,2026-01-27,Customer_038,Thane,Thane Food Hub,South Indian,2,169.24,0,22,UPI,Delivered,4.0
+FD0916,2026-06-09,Customer_049,Ahmedabad,Ahmedabad Bistro,Pizza,2,480.48,0,43,UPI,Delivered,4.0
+FD0917,2026-03-02,Customer_062,Ahmedabad,Ahmedabad Spice House,Desserts,2,209.65,0,40,Cash,Delivered,4.0
+FD0918,2025-10-21,Customer_027,Nagpur,Nagpur Cafe,Burger,3,298.9,5,14,Credit Card,Delivered,5.0
+FD0919,2026-07-31,Customer_029,Thane,Thane Food Hub,Burger,2,638.84,5,41,UPI,Delivered,5.0
+FD0920,2025-11-16,Customer_042,Thane,Thane Kitchen,Indian,3,692.37,5,50,UPI,Cancelled,
+FD0921,2026-09-28,Customer_026,Thane,Thane Food Hub,Biryani,2,207.27,10,47,Credit Card,Delivered,5.0
+FD0922,2026-10-28,Customer_076,Hyderabad,Hyderabad Kitchen,Desserts,2,224.47,0,23,Cash,Delivered,5.0
+FD0923,2026-01-30,Customer_011,Chennai,Chennai Food Hub,Pizza,5,862.08,15,29,Credit Card,Delivered,5.0
+FD0924,2026-03-28,Customer_083,Pune,Pune Food Hub,Pizza,1,167.0,15,31,UPI,Delivered,4.0
+FD0925,2025-06-21,Customer_035,Delhi,Delhi Express,Indian,3,866.88,5,34,Debit Card,Delivered,4.0
+FD0926,2026-06-30,Customer_057,Thane,Thane Cafe,Burger,3,155.74,25,20,UPI,Delivered,5.0
+FD0927,2026-03-26,Customer_016,Thane,Thane Kitchen,Indian,1,213.24,20,44,Debit Card,Delivered,4.0
+FD0928,2026-08-27,Customer_039,Mumbai,Mumbai Kitchen,Biryani,3,462.87,5,26,UPI,Delivered,4.0
+FD0929,2025-06-29,Customer_076,Chennai,Chennai Express,Chinese,2,470.73,10,54,UPI,Delivered,5.0
+FD0930,2026-06-12,Customer_028,Nashik,Nashik Spice House,Biryani,3,775.64,0,52,Credit Card,Delivered,4.0
+FD0931,2025-11-12,Customer_014,Pune,Pune Bistro,Chinese,3,667.27,15,48,Credit Card,Delivered,5.0
+FD0932,2025-05-05,Customer_053,Chennai,Chennai Spice House,Biryani,1,299.32,0,36,Credit Card,Delivered,3.0
+FD0933,2025-04-26,Customer_017,Nashik,Nashik Spice House,Biryani,4,1408.34,0,23,Cash,Delivered,3.0
+FD0934,2026-01-12,Customer_032,Delhi,Delhi Spice House,Pizza,5,1006.91,0,16,Credit Card,Delivered,4.0
+FD0935,2025-08-03,Customer_046,Hyderabad,Hyderabad Express,Indian,2,435.31,0,36,UPI,Delivered,5.0
+FD0936,2025-03-11,Customer_057,Nashik,Nashik Kitchen,Pizza,1,300.6,0,41,Wallet,Delivered,3.0
+FD0937,2025-10-14,Customer_064,Nagpur,Nagpur Kitchen,Pizza,1,208.0,25,61,UPI,Delivered,4.0
+FD0938,2026-03-14,Customer_068,Thane,Thane Food Hub,Biryani,2,245.16,10,50,Credit Card,Delivered,5.0
+FD0939,2025-08-03,Customer_085,Nagpur,Nagpur Express,Chinese,3,673.09,0,37,Credit Card,Delivered,4.0
+FD0940,2026-10-02,Customer_007,Thane,Thane Cafe,Desserts,3,213.04,20,30,UPI,Delivered,4.0
+FD0941,2026-06-06,Customer_037,Pune,Pune Cafe,Indian,3,551.16,5,28,UPI,Delivered,5.0
+FD0942,2025-12-10,Customer_001,Bengaluru,Bengaluru Cafe,Pizza,1,117.65,5,43,Cash,Delivered,5.0
+FD0943,2026-09-18,Customer_001,Delhi,Delhi Bistro,Pizza,2,524.59,10,25,Credit Card,Delivered,3.0
+FD0944,2025-10-18,Customer_022,Hyderabad,Hyderabad Spice House,Burger,3,811.62,5,29,UPI,Delayed,3.0
+FD0945,2025-04-05,Customer_060,Nashik,Nashik Food Hub,Healthy,3,403.91,0,37,Credit Card,Delivered,4.0
+FD0946,2025-01-25,Customer_090,Bengaluru,Bengaluru Cafe,Pizza,2,595.9,5,47,Credit Card,Delivered,3.0
+FD0947,2026-09-20,Customer_078,Pune,Pune Food Hub,Indian,1,141.56,5,13,Debit Card,Cancelled,
+FD0948,2026-10-05,Customer_065,Ahmedabad,Ahmedabad Food Hub,South Indian,2,225.4,10,52,UPI,Delivered,4.0
+FD0949,2026-05-10,Customer_078,Nagpur,Nagpur Spice House,Burger,4,649.29,0,51,Cash,Delivered,3.0
+FD0950,2025-03-11,Customer_018,Ahmedabad,Ahmedabad Food Hub,South Indian,2,411.37,5,50,Credit Card,Delayed,3.0
+FD0951,2025-07-17,Customer_084,Hyderabad,Hyderabad Spice House,Burger,2,349.91,5,42,UPI,Delivered,2.0
+FD0952,2025-01-29,Customer_090,Nagpur,Nagpur Kitchen,South Indian,3,636.84,20,58,UPI,Delayed,4.0
+FD0953,2025-02-05,Customer_010,Nagpur,Nagpur Bistro,Burger,2,474.13,15,18,UPI,Delivered,5.0
+FD0954,2025-06-15,Customer_047,Chennai,Chennai Express,Chinese,2,492.28,10,55,UPI,Delivered,4.0
+FD0955,2026-01-19,Customer_084,Delhi,Delhi Spice House,Burger,3,280.27,20,38,Debit Card,Delivered,4.0
+FD0956,2025-02-14,Customer_048,Mumbai,Mumbai Food Hub,Desserts,4,559.07,0,39,Debit Card,Delivered,4.0
+FD0957,2026-10-21,Customer_085,Thane,Thane Kitchen,Healthy,2,404.47,15,36,UPI,Delivered,3.0
+FD0958,2025-11-02,Customer_094,Thane,Thane Food Hub,Burger,1,275.26,15,37,Cash,Delivered,4.0
+FD0959,2025-06-27,Customer_048,Chennai,Chennai Kitchen,Healthy,2,128.26,15,31,Credit Card,Delivered,2.0
+FD0960,2025-12-12,Customer_006,Nashik,Nashik Bistro,Burger,1,139.44,5,41,UPI,Delivered,4.0
+FD0961,2026-06-13,Customer_035,Nashik,Nashik Bistro,Burger,1,167.81,5,58,UPI,Delivered,4.0
+FD0962,2025-07-29,Customer_022,Nagpur,Nagpur Bistro,Chinese,5,878.57,15,61,Cash,Delivered,3.0
+FD0963,2025-02-02,Customer_048,Chennai,Chennai Kitchen,Biryani,4,772.39,0,28,UPI,Delivered,3.0
+FD0964,2025-02-05,Customer_059,Mumbai,Mumbai Kitchen,Pizza,2,640.16,5,30,Credit Card,Delivered,3.0
+FD0965,2026-07-25,Customer_047,Ahmedabad,Ahmedabad Kitchen,Indian,2,329.14,5,15,Wallet,Delivered,3.0
+FD0966,2025-03-17,Customer_020,Pune,Pune Cafe,Healthy,1,216.32,5,33,UPI,Delivered,3.0
+FD0967,2026-03-02,Customer_031,Delhi,Delhi Kitchen,Biryani,2,705.2,0,22,UPI,Delivered,3.0
+FD0968,2025-09-15,Customer_068,Delhi,Delhi Spice House,Burger,2,277.73,15,37,Debit Card,Delivered,3.0
+FD0969,2026-06-05,Customer_003,Pune,Pune Kitchen,Burger,1,210.79,0,44,Credit Card,Delivered,5.0
+FD0970,2025-02-11,Customer_022,Mumbai,Mumbai Spice House,Indian,3,392.54,5,43,UPI,Delivered,4.0
+FD0971,2026-08-24,Customer_090,Chennai,Chennai Spice House,Biryani,1,276.39,0,34,Credit Card,Delivered,4.0
+FD0972,2026-04-13,Customer_010,Mumbai,Mumbai Kitchen,Biryani,2,485.49,0,30,UPI,Delivered,5.0
+FD0973,2025-10-29,Customer_042,Hyderabad,Hyderabad Express,Indian,2,438.52,0,33,UPI,Delivered,3.0
+FD0974,2025-05-20,Customer_021,Thane,Thane Cafe,Pizza,4,837.27,15,28,Credit Card,Delivered,4.0
+FD0975,2026-10-16,Customer_011,Ahmedabad,Ahmedabad Cafe,Biryani,2,445.98,0,32,UPI,Delivered,3.0
+FD0976,2025-07-22,Customer_043,Delhi,Delhi Bistro,Burger,1,141.44,5,34,Credit Card,Delivered,4.0
+FD0977,2025-11-25,Customer_053,Bengaluru,Bengaluru Express,Pizza,1,162.82,5,33,Credit Card,Delivered,3.0
+FD0978,2025-09-22,Customer_018,Thane,Thane Food Hub,South Indian,2,154.25,0,31,UPI,Delivered,4.0
+FD0979,2025-06-05,Customer_008,Bengaluru,Bengaluru Cafe,Pizza,2,561.21,0,46,Credit Card,Delivered,3.0
+FD0980,2025-10-07,Customer_014,Nagpur,Nagpur Express,Biryani,2,465.92,10,51,Debit Card,Delayed,5.0
+FD0981,2025-04-13,Customer_066,Ahmedabad,Ahmedabad Food Hub,South Indian,2,401.74,10,47,Credit Card,Delayed,2.0
+FD0982,2025-01-03,Customer_087,Ahmedabad,Ahmedabad Kitchen,Burger,1,122.71,20,10,Debit Card,Delivered,5.0
+FD0983,2025-07-14,Customer_019,Ahmedabad,Ahmedabad Kitchen,Biryani,2,423.07,15,11,UPI,Delivered,5.0
+FD0984,2025-03-17,Customer_033,Thane,Thane Spice House,Indian,2,505.97,5,44,UPI,Delivered,4.0
+FD0985,2025-10-06,Customer_035,Ahmedabad,Ahmedabad Cafe,Indian,2,430.37,5,40,UPI,Delivered,4.0
+FD0986,2026-08-01,Customer_037,Delhi,Delhi Bistro,Indian,1,400.63,5,62,Debit Card,Delivered,4.0
+FD0987,2025-04-20,Customer_025,Nashik,Nashik Cafe,South Indian,3,539.62,5,44,UPI,Delivered,4.0
+FD0988,2025-01-02,Customer_006,Bengaluru,Bengaluru Express,Burger,4,849.15,0,14,UPI,Cancelled,
+FD0989,2025-03-17,Customer_053,Chennai,Chennai Kitchen,Indian,1,270.46,0,21,Debit Card,Delivered,5.0
+FD0990,2025-12-07,Customer_036,Nagpur,Nagpur Food Hub,South Indian,4,496.07,10,14,UPI,Delivered,4.0
+FD0991,2025-07-04,Customer_035,Mumbai,Mumbai Spice House,Indian,1,469.34,15,42,UPI,Delivered,4.0
+FD0992,2025-11-24,Customer_027,Pune,Pune Spice House,Biryani,2,466.19,5,29,UPI,Delivered,4.0
+FD0993,2025-01-21,Customer_093,Thane,Thane Kitchen,Indian,2,287.19,10,61,Credit Card,Delivered,4.0
+FD0994,2025-08-12,Customer_062,Pune,Pune Cafe,Pizza,5,1518.07,10,13,UPI,Cancelled,
+FD0995,2025-10-02,Customer_042,Hyderabad,Hyderabad Cafe,Biryani,3,385.56,10,42,Debit Card,Delivered,5.0
+FD0996,2025-10-17,Customer_021,Delhi,Delhi Bistro,Pizza,1,178.29,10,41,UPI,Delivered,3.0
+FD0997,2026-01-05,Customer_081,Delhi,Delhi Express,Chinese,1,388.3,15,26,Debit Card,Delivered,3.0
+FD0998,2026-06-07,Customer_089,Bengaluru,Bengaluru Spice House,Biryani,3,859.0,5,23,UPI,Delivered,2.0
+FD0999,2025-11-10,Customer_004,Thane,Thane Food Hub,Biryani,1,256.03,10,44,Credit Card,Delivered,5.0
+FD1000,2026-07-17,Customer_093,Ahmedabad,Ahmedabad Bistro,Desserts,5,576.74,0,32,Credit Card,Delivered,4.0
+FD1001,2025-12-21,Customer_070,Mumbai,Mumbai Cafe,Chinese,2,589.09,10,45,UPI,Delivered,5.0
+FD1002,2025-06-24,Customer_010,Ahmedabad,Ahmedabad Kitchen,Chinese,1,241.3,25,34,UPI,Delivered,5.0
+FD1003,2025-06-03,Customer_076,Nashik,Nashik Bistro,Biryani,2,392.19,10,32,UPI,Delivered,4.0
+FD1004,2025-08-05,Customer_011,Pune,Pune Spice House,Biryani,2,527.72,5,25,UPI,Delivered,4.0
+FD1005,2026-02-05,Customer_006,Thane,Thane Express,Chinese,3,617.98,0,35,UPI,Delivered,3.0
+FD1006,2025-06-12,Customer_012,Thane,Thane Bistro,Chinese,5,907.51,0,40,Wallet,Delivered,4.0
+FD1007,2026-09-04,Customer_046,Bengaluru,Bengaluru Express,Burger,4,881.3,5,10,UPI,Cancelled,
+FD1008,2025-11-18,Customer_062,Ahmedabad,Ahmedabad Food Hub,Pizza,2,340.81,5,47,UPI,Delivered,4.0
+FD1009,2026-08-01,Customer_041,Bengaluru,Bengaluru Bistro,Pizza,3,1081.03,15,46,UPI,Delivered,4.0
+FD1010,2026-04-03,Customer_013,Bengaluru,Bengaluru Food Hub,Biryani,1,224.01,15,11,Credit Card,Delivered,4.0
+FD1011,2025-08-12,Customer_020,Nagpur,Nagpur Bistro,Pizza,2,213.23,0,36,Cash,Delivered,5.0
+FD1012,2025-06-03,Customer_086,Nagpur,Nagpur Bistro,South Indian,5,772.08,5,23,UPI,Delivered,4.0
+FD1013,2026-05-13,Customer_097,Chennai,Chennai Kitchen,Healthy,1,121.92,10,38,Credit Card,Delivered,3.0
+FD1014,2025-08-10,Customer_076,Pune,Pune Spice House,Chinese,3,565.38,10,29,UPI,Delivered,4.0
+FD1015,2025-06-15,Customer_011,Pune,Pune Spice House,Biryani,1,111.0,20,30,Credit Card,Delivered,5.0
+FD1016,2026-09-15,Customer_082,Nashik,Nashik Bistro,Burger,2,152.27,5,33,UPI,Delivered,5.0
+FD1017,2025-11-20,Customer_070,Nashik,Nashik Kitchen,Indian,1,283.6,20,30,Debit Card,Delivered,5.0
+FD1018,2025-02-03,Customer_053,Mumbai,Mumbai Food Hub,Burger,3,257.59,0,47,Wallet,Delivered,4.0
+FD1019,2025-11-28,Customer_015,Ahmedabad,Ahmedabad Cafe,Biryani,2,473.73,10,39,Debit Card,Delivered,3.0
+FD1020,2025-11-05,Customer_100,Nashik,Nashik Bistro,Chinese,3,468.38,0,29,Debit Card,Delivered,5.0
+FD1021,2026-08-02,Customer_045,Delhi,Delhi Kitchen,Burger,5,496.54,5,33,Debit Card,Delivered,4.0
+FD1022,2026-04-22,Customer_005,Nashik,Nashik Cafe,South Indian,2,326.94,0,30,Wallet,Delivered,4.0
+FD1023,2025-05-09,Customer_021,Nashik,Nashik Express,Biryani,3,521.62,5,36,Credit Card,Cancelled,
+FD1024,2025-04-12,Customer_041,Nashik,Nashik Spice House,Biryani,3,1424.81,0,22,Cash,Delivered,4.0
+FD1025,2026-02-09,Customer_007,Thane,Thane Kitchen,Indian,1,143.03,5,24,Cash,Delivered,4.0
+FD1026,2025-02-02,Customer_033,Delhi,Delhi Express,Pizza,2,238.78,0,41,UPI,Delivered,5.0
+FD1027,2025-08-03,Customer_047,Ahmedabad,Ahmedabad Food Hub,Burger,1,160.23,0,29,UPI,Delivered,4.0
+FD1028,2025-04-04,Customer_095,Thane,Thane Bistro,Indian,1,652.45,5,20,Credit Card,Delivered,5.0
+FD1029,2025-01-15,Customer_009,Nagpur,Nagpur Bistro,Burger,1,275.99,5,42,Debit Card,Delivered,5.0
+FD1030,2026-09-07,Customer_058,Pune,Pune Kitchen,Burger,2,543.29,5,44,Cash,Delivered,4.0
+FD1031,2025-03-03,Customer_092,Hyderabad,Hyderabad Express,South Indian,1,134.84,10,19,UPI,Delivered,4.0
+FD1032,2025-01-08,Customer_081,Delhi,Delhi Kitchen,Biryani,1,668.94,0,24,UPI,Delivered,5.0
+FD1033,2026-09-17,Customer_093,Ahmedabad,Ahmedabad Kitchen,Chinese,1,371.71,15,36,Wallet,Delivered,3.0
+FD1034,2025-05-07,Customer_018,Delhi,Delhi Spice House,Healthy,3,348.42,0,31,Cash,Delivered,4.0
+FD1035,2026-07-01,Customer_081,Delhi,Delhi Food Hub,Pizza,1,242.67,25,15,UPI,Delivered,4.0
+FD1036,2025-01-22,Customer_098,Hyderabad,Hyderabad Spice House,Indian,2,781.8,15,30,Credit Card,Delayed,3.0
+FD1037,2025-04-14,Customer_033,Nashik,Nashik Bistro,Chinese,1,628.89,5,42,Debit Card,Delivered,4.0
+FD1038,2025-03-16,Customer_050,Ahmedabad,Ahmedabad Cafe,Biryani,3,658.2,20,40,Cash,Delivered,5.0
+FD1039,2026-04-18,Customer_054,Ahmedabad,Ahmedabad Express,Biryani,2,415.56,20,40,Wallet,Delivered,4.0
+FD1040,2026-02-20,Customer_050,Hyderabad,Hyderabad Express,Pizza,3,650.87,10,46,UPI,Delivered,4.0
+FD1041,2025-11-15,Customer_029,Bengaluru,Bengaluru Express,Healthy,2,506.27,5,38,UPI,Delivered,3.0
+FD1042,2025-06-12,Customer_098,Ahmedabad,Ahmedabad Kitchen,Pizza,3,710.63,25,41,Credit Card,Delayed,3.0
+FD1043,2025-03-02,Customer_096,Pune,Pune Spice House,Indian,1,419.12,0,40,UPI,Delivered,5.0
+FD1044,2026-01-17,Customer_039,Nagpur,Nagpur Kitchen,Pizza,1,183.55,0,47,Debit Card,Delivered,3.0
+FD1045,2025-06-05,Customer_081,Thane,Thane Bistro,Indian,1,173.24,0,45,UPI,Delivered,5.0
+FD1046,2026-01-31,Customer_040,Ahmedabad,Ahmedabad Express,Desserts,2,273.47,0,48,Cash,Delivered,5.0
+FD1047,2026-04-06,Customer_080,Thane,Thane Bistro,Pizza,4,1245.17,0,41,Credit Card,Delivered,4.0
+FD1048,2026-07-23,Customer_059,Nashik,Nashik Cafe,Pizza,2,235.75,0,38,UPI,Delivered,5.0
+FD1049,2025-11-27,Customer_048,Nashik,Nashik Food Hub,Burger,1,180.99,15,33,Credit Card,Delivered,2.0
+FD1050,2025-01-05,Customer_013,Thane,Thane Express,Pizza,3,879.06,15,39,Cash,Delivered,4.0
+FD1051,2025-07-08,Customer_066,Thane,Thane Kitchen,Burger,3,440.66,0,36,UPI,Delivered,5.0
+FD1052,2026-07-26,Customer_033,Nashik,Nashik Food Hub,Pizza,1,332.52,10,36,Credit Card,Delivered,4.0
+FD1053,2025-12-24,Customer_022,Ahmedabad,Ahmedabad Kitchen,Burger,2,139.07,10,12,Debit Card,Delivered,5.0
+FD1054,2026-02-19,Customer_020,Pune,Pune Bistro,Indian,1,208.34,20,33,UPI,Delivered,5.0
+FD1055,2025-11-03,Customer_099,Bengaluru,Bengaluru Bistro,South Indian,4,388.53,0,44,Debit Card,Delivered,3.0
+FD1056,2025-04-20,Customer_011,Chennai,Chennai Express,South Indian,1,102.21,0,35,UPI,Delivered,4.0
+FD1057,2026-08-23,Customer_080,Hyderabad,Hyderabad Spice House,Healthy,1,220.36,10,49,Cash,Delivered,5.0
+FD1058,2026-06-02,Customer_087,Pune,Pune Bistro,Burger,4,674.97,5,59,UPI,Delivered,5.0
+FD1059,2026-10-28,Customer_004,Bengaluru,Bengaluru Kitchen,Chinese,1,283.79,5,12,UPI,Delivered,5.0
+FD1060,2026-07-27,Customer_059,Delhi,Delhi Express,Chinese,3,510.49,10,43,Cash,Delivered,5.0
+FD1061,2025-07-15,Customer_058,Delhi,Delhi Bistro,Biryani,1,300.54,15,51,Cash,Delivered,5.0
+FD1062,2025-06-20,Customer_036,Nagpur,Nagpur Spice House,Indian,1,398.61,15,20,UPI,Delivered,4.0
+FD1063,2025-06-16,Customer_067,Nashik,Nashik Express,Burger,2,302.98,0,49,Cash,Delivered,5.0
+FD1064,2026-09-07,Customer_041,Pune,Pune Kitchen,Burger,1,206.19,0,43,Credit Card,Delivered,5.0
+FD1065,2026-01-09,Customer_044,Thane,Thane Express,Pizza,2,395.76,0,30,UPI,Delivered,4.0
+FD1066,2025-11-01,Customer_044,Bengaluru,Bengaluru Food Hub,Biryani,1,208.14,20,19,Credit Card,Delivered,3.0
+FD1067,2026-10-10,Customer_081,Nagpur,Nagpur Kitchen,Chinese,2,383.13,0,33,UPI,Delivered,4.0
+FD1068,2026-02-09,Customer_064,Bengaluru,Bengaluru Cafe,Chinese,2,678.26,15,25,Credit Card,Cancelled,
+FD1069,2026-09-01,Customer_038,Nagpur,Nagpur Bistro,Healthy,1,267.08,5,30,Cash,Delivered,4.0
+FD1070,2026-10-21,Customer_093,Thane,Thane Express,South Indian,2,283.04,0,28,UPI,Delivered,5.0
+FD1071,2025-02-24,Customer_081,Nagpur,Nagpur Food Hub,Biryani,2,413.22,5,30,Credit Card,Delivered,3.0
+FD1072,2025-08-31,Customer_094,Delhi,Delhi Express,Indian,4,787.31,0,33,Debit Card,Delivered,5.0
+FD1073,2026-05-07,Customer_074,Bengaluru,Bengaluru Spice House,Indian,5,815.34,0,22,UPI,Delivered,3.0
+FD1074,2026-06-29,Customer_040,Ahmedabad,Ahmedabad Express,Indian,2,514.59,0,23,UPI,Delivered,5.0
+FD1075,2025-04-11,Customer_078,Ahmedabad,Ahmedabad Kitchen,Indian,3,363.99,5,16,Wallet,Delivered,2.0
+FD1076,2025-08-02,Customer_033,Chennai,Chennai Food Hub,Indian,2,292.77,0,44,Credit Card,Delivered,5.0
+FD1077,2026-01-03,Customer_028,Nagpur,Nagpur Kitchen,South Indian,4,632.63,10,60,UPI,Delayed,3.0
+FD1078,2026-06-19,Customer_046,Hyderabad,Hyderabad Kitchen,Indian,3,401.59,0,11,Credit Card,Delivered,5.0
+FD1079,2025-03-18,Customer_097,Hyderabad,Hyderabad Cafe,Pizza,3,423.56,10,49,Debit Card,Delivered,3.0
+FD1080,2026-02-07,Customer_057,Hyderabad,Hyderabad Kitchen,Chinese,1,557.87,5,41,Cash,Delivered,4.0
+FD1081,2025-07-19,Customer_039,Mumbai,Mumbai Express,Indian,4,353.14,5,28,Credit Card,Delivered,4.0
+FD1082,2025-05-26,Customer_047,Mumbai,Mumbai Cafe,Healthy,3,884.4,0,41,Cash,Delivered,5.0
+FD1083,2025-12-12,Customer_030,Pune,Pune Cafe,Healthy,2,435.07,15,41,Cash,Delivered,3.0
+FD1084,2025-10-05,Customer_066,Bengaluru,Bengaluru Food Hub,Indian,3,444.34,20,38,Credit Card,Delivered,5.0
+FD1085,2026-03-02,Customer_036,Pune,Pune Kitchen,Burger,3,476.34,10,30,Debit Card,Delivered,4.0
+FD1086,2025-08-02,Customer_056,Nagpur,Nagpur Kitchen,South Indian,4,587.56,15,45,UPI,Delayed,2.0
+FD1087,2026-07-05,Customer_037,Thane,Thane Cafe,Indian,4,775.26,10,41,Credit Card,Delivered,5.0
+FD1088,2025-02-23,Customer_033,Pune,Pune Food Hub,Chinese,1,115.45,15,31,Debit Card,Delivered,3.0
+FD1089,2026-07-31,Customer_098,Nagpur,Nagpur Food Hub,Chinese,3,552.52,10,10,UPI,Delivered,5.0
+FD1090,2025-01-21,Customer_035,Nashik,Nashik Food Hub,Desserts,4,289.65,15,30,Cash,Delivered,4.0
+FD1091,2026-05-08,Customer_008,Hyderabad,Hyderabad Cafe,Burger,4,739.4,10,18,Credit Card,Delivered,5.0
+FD1092,2025-08-21,Customer_038,Hyderabad,Hyderabad Spice House,Burger,4,672.15,10,29,UPI,Delivered,5.0
+FD1093,2025-09-15,Customer_054,Nagpur,Nagpur Kitchen,Biryani,4,766.3,20,26,Wallet,Delivered,5.0
+FD1094,2025-01-14,Customer_010,Nagpur,Nagpur Cafe,Biryani,1,176.54,5,26,Cash,Delivered,3.0
+FD1095,2026-04-16,Customer_031,Pune,Pune Bistro,South Indian,4,810.91,5,46,Debit Card,Delivered,3.0
+FD1096,2025-04-22,Customer_017,Thane,Thane Kitchen,Burger,3,488.95,0,43,UPI,Delivered,5.0
+FD1097,2026-03-18,Customer_051,Delhi,Delhi Food Hub,Desserts,5,613.37,5,42,Credit Card,Delivered,5.0
+FD1098,2026-05-01,Customer_073,Nashik,Nashik Spice House,South Indian,1,98.78,15,29,Wallet,Delivered,2.0
+FD1099,2026-07-20,Customer_097,Pune,Pune Express,Burger,1,167.47,5,13,Credit Card,Delivered,5.0
+FD1100,2026-04-20,Customer_039,Nagpur,Nagpur Bistro,Healthy,1,289.71,5,28,Cash,Delivered,4.0
+FD1101,2025-07-22,Customer_087,Bengaluru,Bengaluru Kitchen,Indian,2,375.44,15,19,Debit Card,Delivered,3.0
+FD1102,2026-05-10,Customer_022,Nashik,Nashik Spice House,South Indian,1,106.72,20,22,Wallet,Delivered,3.0
+FD1103,2026-07-07,Customer_079,Chennai,Chennai Spice House,Biryani,1,277.27,0,26,Credit Card,Delivered,5.0
+FD1104,2025-08-01,Customer_057,Pune,Pune Kitchen,South Indian,1,155.97,5,12,Cash,Delivered,3.0
+FD1105,2025-03-25,Customer_076,Hyderabad,Hyderabad Kitchen,Pizza,3,451.08,10,34,Credit Card,Delivered,3.0
+FD1106,2026-08-19,Customer_076,Delhi,Delhi Bistro,Biryani,1,259.3,15,45,Cash,Delivered,5.0
+FD1107,2025-04-10,Customer_054,Hyderabad,Hyderabad Kitchen,South Indian,3,512.38,20,32,Debit Card,Delivered,5.0
+FD1108,2026-02-02,Customer_026,Nashik,Nashik Food Hub,Burger,1,175.99,20,29,Credit Card,Delivered,2.0
+FD1109,2025-06-08,Customer_053,Pune,Pune Cafe,Healthy,1,212.2,0,28,UPI,Delivered,4.0
+FD1110,2025-03-27,Customer_083,Delhi,Delhi Spice House,Pizza,1,187.13,0,15,Cash,Delayed,5.0
+FD1111,2026-06-04,Customer_098,Mumbai,Mumbai Cafe,Healthy,3,896.56,0,38,Cash,Delivered,5.0
+FD1112,2025-04-08,Customer_093,Ahmedabad,Ahmedabad Cafe,Indian,2,430.78,0,42,UPI,Delivered,3.0
+FD1113,2026-03-25,Customer_019,Delhi,Delhi Bistro,Burger,1,163.14,10,29,Credit Card,Delivered,4.0
+FD1114,2026-04-09,Customer_060,Mumbai,Mumbai Bistro,Indian,3,729.17,5,23,Wallet,Delivered,4.0
+FD1115,2025-02-11,Customer_011,Thane,Thane Cafe,Burger,2,208.97,0,17,Cash,Delivered,5.0
+FD1116,2025-04-27,Customer_067,Thane,Thane Food Hub,South Indian,2,176.1,5,38,Cash,Delivered,4.0
+FD1117,2026-06-16,Customer_100,Bengaluru,Bengaluru Cafe,Chinese,2,700.81,20,32,Credit Card,Cancelled,
+FD1118,2025-12-06,Customer_006,Ahmedabad,Ahmedabad Kitchen,South Indian,2,318.08,5,52,UPI,Delayed,3.0
+FD1119,2025-03-24,Customer_066,Delhi,Delhi Food Hub,Biryani,2,548.89,15,33,UPI,Delivered,3.0
+FD1120,2026-10-26,Customer_095,Chennai,Chennai Cafe,Pizza,1,309.2,0,48,Debit Card,Delivered,3.0
+FD1121,2025-06-28,Customer_085,Hyderabad,Hyderabad Express,Indian,3,457.53,0,45,UPI,Delivered,3.0
+FD1122,2025-01-04,Customer_040,Pune,Pune Express,Biryani,2,504.73,25,43,Credit Card,Delivered,3.0
+FD1123,2026-09-11,Customer_011,Delhi,Delhi Kitchen,Biryani,2,589.79,5,25,UPI,Delivered,3.0
+FD1124,2025-01-13,Customer_093,Delhi,Delhi Express,Indian,3,874.2,5,20,Debit Card,Delivered,5.0
+FD1125,2026-01-06,Customer_093,Mumbai,Mumbai Spice House,Burger,2,237.4,10,36,UPI,Delivered,5.0
+FD1126,2026-10-27,Customer_058,Delhi,Delhi Bistro,Indian,2,405.51,0,57,Debit Card,Delivered,3.0
+FD1127,2026-01-22,Customer_098,Mumbai,Mumbai Express,Indian,2,349.46,25,31,UPI,Cancelled,
+FD1128,2026-01-27,Customer_001,Mumbai,Mumbai Bistro,Chinese,1,261.94,0,30,UPI,Delivered,5.0
+FD1129,2025-09-18,Customer_062,Chennai,Chennai Express,South Indian,2,90.49,0,46,UPI,Delivered,4.0
+FD1130,2025-03-27,Customer_004,Mumbai,Mumbai Bistro,Chinese,2,253.58,0,36,UPI,Delivered,5.0
+FD1131,2026-01-19,Customer_094,Hyderabad,Hyderabad Spice House,Healthy,1,224.79,15,41,Cash,Delivered,4.0
+FD1132,2026-08-24,Customer_069,Delhi,Delhi Cafe,Chinese,1,208.2,15,41,Wallet,Cancelled,
+FD1133,2025-03-03,Customer_092,Hyderabad,Hyderabad Express,Indian,1,458.8,0,46,UPI,Delivered,4.0
+FD1134,2026-08-13,Customer_057,Nashik,Nashik Express,Pizza,3,581.35,20,25,Cash,Delivered,4.0
+FD1135,2025-10-06,Customer_009,Ahmedabad,Ahmedabad Food Hub,Burger,6,834.66,15,10,UPI,Delivered,4.0
+FD1136,2025-12-26,Customer_003,Chennai,Chennai Cafe,South Indian,2,237.62,5,14,Debit Card,Delivered,5.0
+FD1137,2025-04-22,Customer_034,Mumbai,Mumbai Bistro,Burger,2,367.46,0,21,UPI,Delivered,4.0
+FD1138,2026-02-21,Customer_075,Thane,Thane Food Hub,Burger,3,670.09,0,38,UPI,Delivered,5.0
+FD1139,2025-05-03,Customer_016,Bengaluru,Bengaluru Kitchen,Chinese,1,314.71,5,24,UPI,Delivered,4.0
+FD1140,2025-07-03,Customer_086,Nagpur,Nagpur Food Hub,Biryani,2,439.7,0,33,Credit Card,Delivered,4.0
+FD1141,2026-04-29,Customer_024,Chennai,Chennai Cafe,Burger,2,190.7,10,37,UPI,Delivered,4.0
+FD1142,2025-02-04,Customer_050,Pune,Pune Bistro,Burger,2,198.03,0,43,UPI,Delayed,4.0
+FD1143,2025-10-27,Customer_021,Nashik,Nashik Express,Pizza,5,796.62,10,47,UPI,Delivered,4.0
+FD1144,2026-02-03,Customer_047,Ahmedabad,Ahmedabad Spice House,Pizza,1,225.94,15,31,UPI,Delivered,4.0
+FD1145,2025-03-31,Customer_046,Thane,Thane Spice House,Biryani,4,698.82,15,45,Cash,Delivered,5.0
+FD1146,2025-07-17,Customer_001,Nashik,Nashik Food Hub,Indian,5,986.25,5,36,UPI,Delivered,4.0
+FD1147,2025-08-19,Customer_057,Chennai,Chennai Food Hub,Healthy,1,290.53,0,51,Debit Card,Cancelled,
+FD1148,2026-03-21,Customer_079,Chennai,Chennai Cafe,Indian,4,954.67,5,34,Credit Card,Delivered,4.0
+FD1149,2026-10-16,Customer_094,Hyderabad,Hyderabad Spice House,Burger,3,350.64,0,38,UPI,Delivered,3.0
+FD1150,2026-07-14,Customer_034,Ahmedabad,Ahmedabad Spice House,Indian,3,1014.97,5,36,UPI,Delivered,4.0
+FD1151,2025-05-08,Customer_089,Hyderabad,Hyderabad Spice House,Burger,2,920.79,0,27,UPI,Delayed,3.0
+FD1152,2025-01-14,Customer_088,Pune,Pune Cafe,Pizza,1,509.57,10,39,Cash,Delivered,2.0
+FD1153,2025-02-05,Customer_099,Nashik,Nashik Bistro,Indian,2,400.7,5,25,Cash,Cancelled,
+FD1154,2026-02-03,Customer_038,Mumbai,Mumbai Kitchen,Biryani,2,469.79,5,18,UPI,Delivered,5.0
+FD1155,2025-04-16,Customer_086,Bengaluru,Bengaluru Bistro,Indian,4,837.76,5,38,Debit Card,Delayed,2.0
+FD1156,2025-06-05,Customer_057,Nashik,Nashik Spice House,Pizza,2,478.87,20,20,Debit Card,Delivered,3.0
+FD1157,2026-07-22,Customer_006,Chennai,Chennai Food Hub,Pizza,5,773.23,25,39,Credit Card,Delivered,4.0
+FD1158,2026-08-08,Customer_028,Thane,Thane Food Hub,Burger,3,318.81,15,40,Cash,Delivered,5.0
+FD1159,2026-07-16,Customer_068,Thane,Thane Express,Desserts,4,463.76,10,51,UPI,Delivered,5.0
+FD1160,2025-06-20,Customer_017,Hyderabad,Hyderabad Cafe,Biryani,2,317.32,5,38,Debit Card,Delivered,3.0
+FD1161,2026-02-19,Customer_044,Pune,Pune Express,Indian,2,630.44,0,33,Debit Card,Delayed,4.0
+FD1162,2026-02-13,Customer_078,Delhi,Delhi Cafe,Healthy,1,258.81,20,27,Credit Card,Cancelled,
+FD1163,2025-05-05,Customer_015,Delhi,Delhi Food Hub,Chinese,5,827.19,5,27,Cash,Delivered,4.0
+FD1164,2026-01-06,Customer_050,Nashik,Nashik Bistro,Indian,3,338.3,0,31,Cash,Cancelled,
+FD1165,2025-12-18,Customer_022,Delhi,Delhi Spice House,Burger,2,269.48,20,41,Debit Card,Delivered,4.0
+FD1166,2025-09-23,Customer_054,Hyderabad,Hyderabad Kitchen,Desserts,2,269.49,0,16,Cash,Delivered,5.0
+FD1167,2026-05-19,Customer_025,Delhi,Delhi Kitchen,Healthy,1,190.46,10,51,Debit Card,Delivered,4.0
+FD1168,2026-03-30,Customer_097,Hyderabad,Hyderabad Food Hub,Burger,1,252.13,15,28,UPI,Delivered,3.0
+FD1169,2025-12-23,Customer_008,Delhi,Delhi Bistro,Desserts,3,431.43,0,27,Cash,Cancelled,
+FD1170,2026-05-01,Customer_097,Delhi,Delhi Bistro,Pizza,2,570.36,10,20,Credit Card,Delivered,4.0
+FD1171,2026-05-26,Customer_080,Delhi,Delhi Spice House,Chinese,2,709.79,5,34,UPI,Delivered,5.0
+FD1172,2026-01-15,Customer_086,Thane,Thane Kitchen,Healthy,1,405.46,0,30,Cash,Delivered,5.0
+FD1173,2025-06-29,Customer_086,Nagpur,Nagpur Express,Indian,2,412.72,10,32,Credit Card,Delivered,3.0
+FD1174,2026-05-23,Customer_019,Nagpur,Nagpur Kitchen,Desserts,4,464.06,15,52,UPI,Delivered,4.0
+FD1175,2026-04-26,Customer_094,Chennai,Chennai Kitchen,Indian,5,902.57,0,53,UPI,Delivered,4.0
+FD1176,2026-10-20,Customer_060,Ahmedabad,Ahmedabad Cafe,Indian,2,483.52,5,54,Credit Card,Delivered,4.0
+FD1177,2025-04-12,Customer_097,Pune,Pune Food Hub,Pizza,1,188.38,20,31,UPI,Delivered,5.0
+FD1178,2025-10-09,Customer_088,Pune,Pune Bistro,Chinese,3,665.38,10,46,Credit Card,Delivered,5.0
+FD1179,2026-09-11,Customer_058,Hyderabad,Hyderabad Kitchen,Indian,2,389.27,10,13,Credit Card,Delivered,5.0
+FD1180,2025-12-11,Customer_038,Mumbai,Mumbai Spice House,Indian,4,1144.0,0,19,UPI,Delivered,5.0
+FD1181,2026-09-23,Customer_012,Nashik,Nashik Bistro,Burger,1,164.53,5,55,UPI,Delivered,3.0
+FD1182,2025-01-10,Customer_011,Bengaluru,Bengaluru Bistro,Burger,1,299.72,0,41,Credit Card,Delayed,4.0
+FD1183,2025-01-25,Customer_039,Pune,Pune Spice House,Biryani,1,108.14,15,40,Credit Card,Delivered,5.0
+FD1184,2026-06-17,Customer_082,Pune,Pune Spice House,Biryani,1,123.67,20,36,Credit Card,Delivered,5.0
+FD1185,2025-08-29,Customer_051,Chennai,Chennai Kitchen,Burger,4,379.37,20,45,UPI,Delayed,3.0
+FD1186,2025-12-15,Customer_049,Hyderabad,Hyderabad Cafe,Burger,4,733.55,10,27,Credit Card,Delivered,5.0
+FD1187,2025-10-14,Customer_025,Nagpur,Nagpur Food Hub,South Indian,1,261.78,15,15,UPI,Delivered,4.0
+FD1188,2025-10-01,Customer_057,Chennai,Chennai Cafe,Pizza,3,460.18,5,14,UPI,Delivered,4.0
+FD1189,2026-09-21,Customer_064,Mumbai,Mumbai Spice House,South Indian,4,492.2,0,12,UPI,Delivered,2.0
+FD1190,2025-03-05,Customer_099,Ahmedabad,Ahmedabad Bistro,Pizza,1,451.62,5,46,Credit Card,Delayed,4.0
+FD1191,2026-06-01,Customer_073,Delhi,Delhi Bistro,Biryani,1,294.1,0,44,UPI,Delivered,3.0
+FD1192,2026-08-19,Customer_061,Nagpur,Nagpur Express,Healthy,3,661.18,5,40,Debit Card,Delivered,4.0
+FD1193,2026-03-17,Customer_092,Nagpur,Nagpur Bistro,Desserts,1,148.44,25,36,Credit Card,Delivered,5.0
+FD1194,2025-09-22,Customer_043,Delhi,Delhi Cafe,Biryani,2,663.2,5,53,UPI,Delivered,4.0
+FD1195,2025-04-18,Customer_094,Mumbai,Mumbai Cafe,Desserts,4,809.9,0,29,Wallet,Delivered,3.0
+FD1196,2026-04-02,Customer_037,Bengaluru,Bengaluru Cafe,South Indian,2,340.13,0,33,Credit Card,Delivered,3.0
+FD1197,2025-11-11,Customer_013,Chennai,Chennai Kitchen,Indian,4,835.31,5,38,Debit Card,Cancelled,
+FD1198,2025-04-11,Customer_042,Nashik,Nashik Cafe,Pizza,1,224.71,5,29,UPI,Delivered,5.0
+FD1199,2025-08-30,Customer_013,Bengaluru,Bengaluru Food Hub,Indian,3,473.49,20,34,Credit Card,Delivered,4.0
+FD1200,2026-10-06,Customer_012,Nagpur,Nagpur Kitchen,Desserts,5,520.06,15,45,UPI,Delivered,4.0
+FD1201,2025-06-28,Customer_089,Nagpur,Nagpur Spice House,Burger,3,669.39,10,47,Cash,Delivered,3.0
+FD1202,2025-05-01,Customer_080,Bengaluru,Bengaluru Kitchen,Indian,2,389.5,15,24,Debit Card,Delivered,4.0
+FD1203,2026-04-02,Customer_023,Nagpur,Nagpur Bistro,Chinese,2,459.1,0,23,Credit Card,Delayed,5.0
+FD1204,2025-05-15,Customer_084,Nagpur,Nagpur Kitchen,Chinese,2,147.68,5,24,UPI,Delivered,3.0
+FD1205,2026-09-08,Customer_007,Hyderabad,Hyderabad Food Hub,Healthy,4,663.13,5,50,Wallet,Delivered,5.0
+FD1206,2026-07-29,Customer_029,Pune,Pune Bistro,Chinese,1,209.73,0,41,UPI,Delivered,5.0
+FD1207,2026-10-20,Customer_071,Ahmedabad,Ahmedabad Kitchen,Indian,1,401.4,5,22,Wallet,Delivered,2.0
+FD1208,2026-09-03,Customer_031,Chennai,Chennai Bistro,Pizza,3,965.24,0,34,Credit Card,Delivered,3.0
+FD1209,2025-06-13,Customer_074,Ahmedabad,Ahmedabad Cafe,Biryani,2,420.75,10,42,Debit Card,Delivered,5.0
+FD1210,2025-05-23,Customer_088,Mumbai,Mumbai Kitchen,Chinese,2,259.53,15,19,UPI,Delivered,4.0
+FD1211,2025-08-18,Customer_007,Mumbai,Mumbai Cafe,Indian,3,457.74,10,30,Cash,Delivered,4.0
+FD1212,2025-11-11,Customer_003,Hyderabad,Hyderabad Kitchen,Indian,3,335.06,5,10,Credit Card,Delivered,5.0
+FD1213,2026-08-12,Customer_095,Mumbai,Mumbai Bistro,Indian,6,1276.58,5,41,Credit Card,Delivered,5.0
+FD1214,2026-05-06,Customer_053,Mumbai,Mumbai Food Hub,Indian,2,347.64,10,44,UPI,Delivered,2.0
+FD1215,2026-03-08,Customer_051,Pune,Pune Kitchen,Burger,3,579.24,10,46,Cash,Delivered,5.0
+FD1216,2026-08-11,Customer_047,Hyderabad,Hyderabad Express,Burger,1,141.24,10,25,Credit Card,Delivered,4.0
+FD1217,2026-03-09,Customer_044,Hyderabad,Hyderabad Bistro,Burger,3,450.65,10,43,Debit Card,Delivered,3.0
+FD1218,2025-09-12,Customer_070,Nashik,Nashik Express,Burger,2,323.64,0,53,Cash,Delivered,4.0
+FD1219,2025-10-04,Customer_058,Mumbai,Mumbai Bistro,Burger,2,317.07,0,26,UPI,Delivered,3.0
+FD1220,2025-12-13,Customer_017,Hyderabad,Hyderabad Express,South Indian,1,132.36,15,13,UPI,Delivered,5.0
+FD1221,2025-03-02,Customer_063,Chennai,Chennai Cafe,Pizza,1,276.93,5,35,Debit Card,Delivered,2.0
+FD1222,2026-05-12,Customer_067,Nagpur,Nagpur Bistro,Desserts,1,145.7,20,37,Credit Card,Delivered,5.0
+FD1223,2026-03-14,Customer_012,Chennai,Chennai Bistro,Pizza,2,755.23,0,44,UPI,Delivered,4.0
+FD1224,2026-05-05,Customer_038,Delhi,Delhi Express,Chinese,3,372.03,15,14,Debit Card,Delivered,4.0
+FD1225,2025-12-24,Customer_080,Delhi,Delhi Bistro,Burger,1,147.2,5,37,Credit Card,Delivered,5.0
+FD1226,2026-06-09,Customer_062,Nagpur,Nagpur Kitchen,Biryani,2,225.25,15,52,UPI,Delivered,3.0
+FD1227,2026-09-28,Customer_014,Chennai,Chennai Kitchen,Indian,3,827.32,5,30,Debit Card,Cancelled,
+FD1228,2026-01-17,Customer_005,Bengaluru,Bengaluru Spice House,Chinese,3,523.55,20,31,UPI,Delivered,3.0
+FD1229,2025-10-25,Customer_059,Hyderabad,Hyderabad Spice House,Burger,3,776.49,0,24,UPI,Delayed,3.0
+FD1230,2025-03-12,Customer_047,Nashik,Nashik Spice House,Burger,2,437.64,15,47,Debit Card,Delivered,3.0
+FD1231,2026-06-06,Customer_097,Thane,Thane Cafe,Burger,1,123.39,5,37,Debit Card,Delivered,5.0
+FD1232,2026-08-28,Customer_053,Mumbai,Mumbai Kitchen,Pizza,4,585.31,10,20,Credit Card,Delivered,4.0
+FD1233,2026-04-14,Customer_094,Pune,Pune Kitchen,Burger,3,531.33,5,48,Cash,Delivered,3.0
+FD1234,2026-08-03,Customer_022,Thane,Thane Express,Chinese,3,514.12,0,32,Credit Card,Delivered,2.0
+FD1235,2026-07-31,Customer_045,Thane,Thane Kitchen,Pizza,2,314.68,0,29,Wallet,Delivered,5.0
+FD1236,2026-06-19,Customer_014,Chennai,Chennai Cafe,Burger,2,176.91,10,31,UPI,Delivered,4.0
+FD1237,2025-12-03,Customer_058,Bengaluru,Bengaluru Kitchen,Indian,3,463.07,10,40,Debit Card,Delivered,5.0
+FD1238,2025-03-09,Customer_019,Ahmedabad,Ahmedabad Cafe,Chinese,1,234.8,10,39,UPI,Delivered,5.0
+FD1239,2025-01-04,Customer_050,Chennai,Chennai Spice House,Biryani,1,298.34,0,33,Credit Card,Delivered,5.0
+FD1240,2025-05-18,Customer_035,Pune,Pune Cafe,Pizza,4,720.9,10,34,Debit Card,Delivered,5.0
+FD1241,2025-10-16,Customer_019,Pune,Pune Spice House,Chinese,4,564.68,10,27,UPI,Delivered,4.0
+FD1242,2026-05-13,Customer_010,Mumbai,Mumbai Food Hub,Indian,2,430.08,15,37,UPI,Delivered,4.0
+FD1243,2025-11-02,Customer_052,Ahmedabad,Ahmedabad Cafe,Biryani,3,419.06,0,38,UPI,Delivered,4.0
+FD1244,2025-01-17,Customer_095,Ahmedabad,Ahmedabad Cafe,Chinese,4,1234.99,5,10,UPI,Delivered,4.0
+FD1245,2025-05-22,Customer_020,Nagpur,Nagpur Express,Healthy,3,656.91,10,34,Debit Card,Delivered,5.0
+FD1246,2026-10-18,Customer_041,Pune,Pune Spice House,Indian,4,574.11,5,28,Credit Card,Delivered,4.0
+FD1247,2026-10-23,Customer_023,Nashik,Nashik Spice House,Pizza,2,387.09,10,28,Debit Card,Delivered,4.0
+FD1248,2025-09-10,Customer_081,Delhi,Delhi Cafe,Indian,3,419.57,0,17,Credit Card,Delivered,4.0
+FD1249,2026-06-23,Customer_042,Pune,Pune Food Hub,Indian,2,163.56,5,20,Debit Card,Cancelled,
+FD1250,2026-04-27,Customer_098,Thane,Thane Bistro,South Indian,5,389.15,5,22,UPI,Cancelled,
+FD1251,2026-09-16,Customer_025,Hyderabad,Hyderabad Spice House,Burger,2,306.6,0,39,UPI,Delivered,4.0
+FD1252,2026-08-17,Customer_009,Nashik,Nashik Cafe,South Indian,2,342.41,0,21,Wallet,Delivered,3.0
+FD1253,2026-02-25,Customer_059,Bengaluru,Bengaluru Spice House,Chinese,4,647.07,20,29,UPI,Delivered,4.0
+FD1254,2025-09-22,Customer_066,Nashik,Nashik Kitchen,Burger,1,161.32,0,35,Credit Card,Delivered,3.0
+FD1255,2026-02-24,Customer_100,Mumbai,Mumbai Food Hub,Desserts,2,616.22,5,37,Debit Card,Delivered,5.0
+FD1256,2025-08-03,Customer_088,Chennai,Chennai Bistro,Chinese,1,197.48,10,43,UPI,Delivered,2.0
+FD1257,2025-08-22,Customer_089,Hyderabad,Hyderabad Spice House,Healthy,1,285.48,15,38,Cash,Delivered,5.0
+FD1258,2026-02-12,Customer_064,Delhi,Delhi Spice House,Healthy,3,870.39,0,10,Debit Card,Delivered,4.0
+FD1259,2026-01-18,Customer_036,Hyderabad,Hyderabad Spice House,Burger,1,327.47,15,44,Cash,Delivered,3.0
+FD1260,2026-01-25,Customer_043,Thane,Thane Cafe,Burger,1,146.12,10,35,Debit Card,Delivered,5.0
+FD1261,2025-09-15,Customer_014,Nagpur,Nagpur Kitchen,Pizza,1,207.54,0,37,Debit Card,Delivered,5.0
+FD1262,2025-10-02,Customer_044,Bengaluru,Bengaluru Bistro,Indian,4,956.61,10,48,Debit Card,Delayed,3.0
+FD1263,2025-01-08,Customer_037,Nagpur,Nagpur Food Hub,Biryani,2,425.5,0,27,Credit Card,Delivered,3.0
+FD1264,2026-02-07,Customer_004,Nashik,Nashik Kitchen,Burger,1,174.33,5,50,Credit Card,Delivered,3.0
+FD1265,2026-01-21,Customer_021,Hyderabad,Hyderabad Spice House,Healthy,2,321.29,15,42,Cash,Delivered,5.0
+FD1266,2026-09-18,Customer_054,Delhi,Delhi Cafe,Chinese,5,1485.02,5,42,Debit Card,Delivered,4.0
+FD1267,2025-12-04,Customer_037,Delhi,Delhi Cafe,Burger,1,186.44,0,56,Credit Card,Delivered,3.0
+FD1268,2025-11-10,Customer_100,Chennai,Chennai Spice House,Indian,2,470.82,10,44,Debit Card,Delivered,4.0
+FD1269,2025-02-16,Customer_048,Chennai,Chennai Cafe,Pizza,2,304.15,0,39,Debit Card,Delivered,3.0
+FD1270,2025-05-13,Customer_096,Chennai,Chennai Bistro,Indian,1,154.14,15,54,UPI,Cancelled,
+FD1271,2025-08-15,Customer_067,Ahmedabad,Ahmedabad Kitchen,Chinese,1,205.53,20,36,UPI,Delivered,4.0
+FD1272,2025-09-10,Customer_005,Bengaluru,Bengaluru Bistro,Pizza,1,188.4,10,12,UPI,Delivered,4.0
+FD1273,2025-09-01,Customer_021,Ahmedabad,Ahmedabad Spice House,Desserts,1,143.79,5,22,Credit Card,Delivered,4.0
+FD1274,2025-09-22,Customer_071,Nashik,Nashik Kitchen,Burger,2,416.46,0,47,UPI,Delivered,4.0
+FD1275,2026-05-30,Customer_055,Bengaluru,Bengaluru Express,Pizza,1,196.25,15,18,Credit Card,Delivered,3.0
+FD1276,2025-03-30,Customer_031,Delhi,Delhi Spice House,Chinese,1,345.62,15,44,UPI,Delivered,5.0
+FD1277,2025-08-11,Customer_053,Delhi,Delhi Bistro,Indian,1,228.39,0,65,Cash,Delivered,5.0
+FD1278,2025-04-20,Customer_091,Delhi,Delhi Express,Chinese,3,383.92,15,29,Debit Card,Delivered,5.0
+FD1279,2025-07-26,Customer_039,Ahmedabad,Ahmedabad Cafe,Chinese,5,1061.64,5,11,UPI,Delivered,4.0
+FD1280,2026-04-04,Customer_005,Delhi,Delhi Express,Chinese,3,529.07,15,31,Cash,Delivered,5.0
+FD1281,2025-02-02,Customer_032,Nashik,Nashik Bistro,Pizza,1,370.55,25,12,Credit Card,Delivered,3.0
+FD1282,2025-08-16,Customer_094,Nagpur,Nagpur Express,Indian,2,375.01,5,22,Credit Card,Delivered,3.0
+FD1283,2025-01-17,Customer_077,Nashik,Nashik Kitchen,Pizza,1,275.29,5,42,Wallet,Delivered,4.0
+FD1284,2026-10-01,Customer_084,Nagpur,Nagpur Cafe,Burger,2,283.23,10,18,Credit Card,Delivered,5.0
+FD1285,2026-05-02,Customer_092,Chennai,Chennai Spice House,Indian,3,409.27,5,45,Debit Card,Delivered,4.0
+FD1286,2025-06-13,Customer_012,Mumbai,Mumbai Food Hub,Burger,5,962.14,20,26,UPI,Delivered,3.0
+FD1287,2025-05-14,Customer_029,Pune,Pune Food Hub,Healthy,1,205.71,0,41,UPI,Delivered,2.0
+FD1288,2025-03-09,Customer_006,Thane,Thane Cafe,Burger,1,227.02,0,12,Cash,Delivered,4.0
+FD1289,2025-11-13,Customer_001,Hyderabad,Hyderabad Spice House,Burger,2,236.12,0,42,Debit Card,Delivered,3.0
+FD1290,2026-05-20,Customer_084,Pune,Pune Spice House,Pizza,2,500.11,5,51,Credit Card,Delivered,4.0
+FD1291,2026-01-27,Customer_094,Nagpur,Nagpur Kitchen,Desserts,4,515.17,20,57,UPI,Delivered,5.0
+FD1292,2026-08-13,Customer_016,Nashik,Nashik Bistro,Chinese,1,506.0,10,49,Debit Card,Delivered,5.0
+FD1293,2025-08-19,Customer_073,Nashik,Nashik Bistro,Burger,1,161.78,15,61,UPI,Delivered,3.0
+FD1294,2025-07-06,Customer_054,Nashik,Nashik Spice House,Biryani,4,1574.02,0,22,Cash,Delivered,4.0
+FD1295,2025-11-17,Customer_007,Nagpur,Nagpur Kitchen,Healthy,3,620.54,5,33,Wallet,Delivered,5.0
+FD1296,2025-05-16,Customer_092,Pune,Pune Kitchen,Desserts,3,472.53,0,26,UPI,Delivered,4.0
+FD1297,2026-10-15,Customer_088,Ahmedabad,Ahmedabad Spice House,Desserts,2,236.29,0,41,Cash,Delivered,2.0
+FD1298,2025-05-06,Customer_057,Ahmedabad,Ahmedabad Express,Pizza,1,188.49,15,10,Cash,Delivered,5.0
+FD1299,2025-11-17,Customer_071,Delhi,Delhi Cafe,Indian,1,488.04,0,24,Credit Card,Delivered,5.0
+FD1300,2025-12-16,Customer_040,Mumbai,Mumbai Spice House,South Indian,1,244.35,15,21,UPI,Cancelled,
+FD1301,2025-02-09,Customer_080,Pune,Pune Spice House,Pizza,3,595.32,10,43,Credit Card,Delivered,4.0
+FD1302,2025-11-10,Customer_045,Bengaluru,Bengaluru Cafe,Pizza,1,130.7,0,35,Cash,Delivered,4.0
+FD1303,2025-11-01,Customer_099,Nashik,Nashik Food Hub,Burger,2,166.16,15,38,Credit Card,Delivered,3.0
+FD1304,2025-06-24,Customer_007,Delhi,Delhi Bistro,Desserts,2,434.09,5,36,Cash,Cancelled,
+FD1305,2025-03-28,Customer_018,Chennai,Chennai Spice House,Biryani,1,248.81,0,34,Credit Card,Delivered,4.0
+FD1306,2025-02-01,Customer_097,Delhi,Delhi Cafe,Chinese,6,1209.87,0,41,Debit Card,Delivered,4.0
+FD1307,2025-01-07,Customer_029,Hyderabad,Hyderabad Spice House,Burger,1,198.14,0,31,Debit Card,Delivered,2.0
+FD1308,2025-11-19,Customer_032,Ahmedabad,Ahmedabad Cafe,Pizza,1,239.5,10,44,Credit Card,Delivered,3.0
+FD1309,2025-03-03,Customer_080,Pune,Pune Cafe,Burger,1,132.34,0,25,Credit Card,Delivered,5.0
+FD1310,2026-10-04,Customer_019,Delhi,Delhi Bistro,Biryani,1,233.22,5,35,UPI,Delivered,2.0
+FD1311,2025-06-14,Customer_052,Hyderabad,Hyderabad Spice House,Pizza,2,474.82,5,48,UPI,Delivered,3.0
+FD1312,2026-03-13,Customer_029,Thane,Thane Spice House,Desserts,5,763.29,15,35,Credit Card,Delivered,5.0
+FD1313,2026-03-27,Customer_020,Chennai,Chennai Cafe,South Indian,2,256.92,10,11,Debit Card,Delivered,5.0
+FD1314,2025-11-28,Customer_097,Bengaluru,Bengaluru Spice House,Indian,5,653.59,5,32,UPI,Delivered,4.0
+FD1315,2026-08-15,Customer_020,Delhi,Delhi Kitchen,Burger,2,271.56,5,43,UPI,Delivered,5.0
+FD1316,2025-03-16,Customer_010,Nagpur,Nagpur Food Hub,Chinese,2,570.62,15,20,UPI,Delivered,5.0
+FD1317,2025-06-07,Customer_068,Nagpur,Nagpur Spice House,Indian,2,353.69,20,27,UPI,Delivered,3.0
+FD1318,2025-06-19,Customer_087,Pune,Pune Cafe,Healthy,3,512.81,15,39,Cash,Delivered,2.0
+FD1319,2025-04-02,Customer_013,Hyderabad,Hyderabad Kitchen,Indian,5,1113.48,15,43,Debit Card,Delivered,5.0
+FD1320,2025-07-17,Customer_071,Chennai,Chennai Cafe,Healthy,2,268.37,5,59,Credit Card,Delivered,3.0
+FD1321,2025-07-29,Customer_055,Hyderabad,Hyderabad Spice House,South Indian,1,128.08,10,14,Debit Card,Cancelled,
+FD1322,2026-05-27,Customer_084,Hyderabad,Hyderabad Kitchen,Indian,4,1196.8,15,40,Debit Card,Delivered,5.0
+FD1323,2025-07-22,Customer_013,Bengaluru,Bengaluru Bistro,Burger,2,234.72,5,30,Credit Card,Delayed,3.0
+FD1324,2026-08-10,Customer_098,Ahmedabad,Ahmedabad Kitchen,Chinese,1,260.02,15,41,UPI,Delivered,5.0
+FD1325,2026-06-02,Customer_062,Mumbai,Mumbai Bistro,Chinese,5,1057.29,10,46,Cash,Delivered,4.0
+FD1326,2026-08-27,Customer_085,Mumbai,Mumbai Cafe,Desserts,5,780.25,0,33,Wallet,Delivered,2.0
+FD1327,2025-03-13,Customer_037,Thane,Thane Express,Pizza,3,927.2,15,30,Cash,Delivered,4.0
+FD1328,2026-10-21,Customer_095,Delhi,Delhi Kitchen,Pizza,1,266.97,0,22,UPI,Delivered,1.0
+FD1329,2026-02-16,Customer_063,Delhi,Delhi Food Hub,Pizza,2,368.72,10,40,Cash,Delivered,5.0
+FD1330,2026-10-20,Customer_013,Thane,Thane Bistro,Healthy,1,474.9,0,48,UPI,Delivered,5.0
+FD1331,2025-08-27,Customer_093,Nashik,Nashik Express,Indian,3,440.21,10,21,UPI,Delivered,3.0
+FD1332,2026-09-30,Customer_080,Mumbai,Mumbai Spice House,Burger,5,588.4,0,10,Credit Card,Delivered,4.0
+FD1333,2026-01-30,Customer_031,Thane,Thane Bistro,Chinese,5,1036.24,0,39,Wallet,Delivered,4.0
+FD1334,2025-02-18,Customer_055,Thane,Thane Bistro,Indian,2,639.17,5,24,Credit Card,Delivered,4.0
+FD1335,2025-10-02,Customer_039,Nashik,Nashik Express,Pizza,3,822.09,0,55,UPI,Delivered,3.0
+FD1336,2025-04-04,Customer_055,Delhi,Delhi Kitchen,Burger,2,329.91,10,45,UPI,Delivered,5.0
+FD1337,2026-09-22,Customer_097,Pune,Pune Bistro,Chinese,1,527.48,20,29,UPI,Delivered,3.0
+FD1338,2025-07-24,Customer_090,Thane,Thane Cafe,Burger,2,135.82,15,15,UPI,Delivered,4.0
+FD1339,2025-05-30,Customer_022,Delhi,Delhi Bistro,Chinese,3,526.02,0,23,UPI,Delivered,3.0
+FD1340,2026-01-06,Customer_098,Delhi,Delhi Kitchen,South Indian,3,204.33,10,40,Credit Card,Delivered,4.0
+FD1341,2025-10-13,Customer_044,Hyderabad,Hyderabad Cafe,Biryani,3,375.52,10,36,Debit Card,Delivered,3.0
+FD1342,2025-03-07,Customer_071,Nashik,Nashik Spice House,Burger,2,383.62,20,34,Debit Card,Delivered,4.0
+FD1343,2026-07-01,Customer_077,Ahmedabad,Ahmedabad Bistro,Biryani,4,520.86,10,35,UPI,Delivered,5.0
+FD1344,2026-07-20,Customer_049,Thane,Thane Cafe,Chinese,2,372.11,5,53,Credit Card,Delivered,3.0
+FD1345,2026-05-13,Customer_046,Ahmedabad,Ahmedabad Spice House,Desserts,2,117.59,0,15,Credit Card,Delivered,4.0
+FD1346,2026-02-17,Customer_046,Ahmedabad,Ahmedabad Spice House,Desserts,1,132.21,0,18,Credit Card,Delivered,3.0
+FD1347,2025-09-27,Customer_087,Thane,Thane Bistro,South Indian,4,416.25,0,10,UPI,Cancelled,
+FD1348,2025-12-30,Customer_039,Bengaluru,Bengaluru Food Hub,Indian,3,425.2,20,48,Credit Card,Delivered,5.0
+FD1349,2025-12-16,Customer_028,Bengaluru,Bengaluru Food Hub,Pizza,3,901.21,5,37,UPI,Delivered,5.0
+FD1350,2025-04-22,Customer_037,Mumbai,Mumbai Spice House,Burger,1,223.82,5,25,UPI,Delivered,5.0
+FD1351,2025-02-25,Customer_020,Bengaluru,Bengaluru Bistro,Biryani,1,267.02,5,15,UPI,Delivered,3.0
+FD1352,2025-06-20,Customer_040,Hyderabad,Hyderabad Cafe,Burger,4,670.34,15,25,Credit Card,Delivered,5.0
+FD1353,2025-11-01,Customer_012,Nashik,Nashik Bistro,Biryani,1,378.15,10,24,UPI,Delivered,5.0
+FD1354,2025-04-19,Customer_009,Nagpur,Nagpur Kitchen,Biryani,3,693.37,15,26,Wallet,Delivered,5.0
+FD1355,2025-03-14,Customer_073,Ahmedabad,Ahmedabad Food Hub,South Indian,2,432.17,15,49,Credit Card,Delayed,4.0
+FD1356,2026-07-25,Customer_008,Ahmedabad,Ahmedabad Spice House,Indian,3,1040.68,10,38,UPI,Delivered,5.0
+FD1357,2025-09-09,Customer_057,Nashik,Nashik Express,Indian,2,503.45,10,19,UPI,Delivered,4.0
+FD1358,2026-01-27,Customer_078,Nagpur,Nagpur Cafe,Healthy,1,164.99,5,32,Credit Card,Delivered,5.0
+FD1359,2025-12-18,Customer_073,Chennai,Chennai Kitchen,Biryani,3,898.51,15,31,Cash,Cancelled,
+FD1360,2026-05-08,Customer_045,Hyderabad,Hyderabad Cafe,Burger,5,675.79,20,31,Credit Card,Delivered,3.0
+FD1361,2026-05-11,Customer_020,Ahmedabad,Ahmedabad Spice House,Desserts,2,221.79,0,38,Cash,Delivered,3.0
+FD1362,2025-07-18,Customer_094,Thane,Thane Food Hub,Biryani,2,235.41,10,44,Credit Card,Delivered,5.0
+FD1363,2026-07-22,Customer_084,Nagpur,Nagpur Cafe,Burger,2,280.23,5,20,Credit Card,Delivered,5.0
+FD1364,2025-09-06,Customer_062,Thane,Thane Food Hub,Burger,2,320.35,10,38,UPI,Delivered,3.0
+FD1365,2026-07-13,Customer_009,Bengaluru,Bengaluru Express,Pizza,1,177.69,15,21,Credit Card,Delivered,4.0
+FD1366,2025-09-29,Customer_004,Nagpur,Nagpur Food Hub,Pizza,4,1089.99,15,18,Cash,Delivered,5.0
+FD1367,2025-03-17,Customer_032,Bengaluru,Bengaluru Food Hub,Pizza,3,811.85,5,47,UPI,Delivered,5.0
+FD1368,2026-05-24,Customer_016,Nagpur,Nagpur Food Hub,Chinese,4,570.33,10,10,UPI,Delivered,5.0
+FD1369,2025-01-22,Customer_087,Nagpur,Nagpur Express,Burger,1,219.5,10,21,UPI,Delivered,4.0
+FD1370,2026-06-01,Customer_021,Ahmedabad,Ahmedabad Kitchen,Burger,1,142.04,0,32,UPI,Delivered,4.0
+FD1371,2025-01-30,Customer_029,Thane,Thane Express,Chinese,1,273.18,0,41,UPI,Delivered,5.0
+FD1372,2025-05-20,Customer_098,Delhi,Delhi Express,Biryani,1,207.69,15,41,Cash,Delivered,5.0
+FD1373,2026-02-09,Customer_082,Mumbai,Mumbai Cafe,Chinese,4,586.29,20,38,UPI,Delivered,5.0
+FD1374,2026-09-22,Customer_022,Ahmedabad,Ahmedabad Cafe,Burger,4,392.91,0,37,Credit Card,Delivered,1.0
+FD1375,2025-10-01,Customer_039,Hyderabad,Hyderabad Bistro,Burger,2,257.4,10,32,Credit Card,Delivered,3.0
+FD1376,2025-03-23,Customer_052,Chennai,Chennai Express,South Indian,1,88.41,0,45,UPI,Delivered,4.0
+FD1377,2025-06-06,Customer_067,Pune,Pune Bistro,Chinese,1,258.41,10,18,Cash,Delivered,4.0
+FD1378,2026-08-23,Customer_094,Hyderabad,Hyderabad Cafe,Chinese,3,687.74,10,13,Wallet,Delivered,4.0
+FD1379,2026-05-02,Customer_088,Bengaluru,Bengaluru Spice House,Biryani,2,1240.28,5,30,UPI,Delivered,3.0
+FD1380,2025-03-10,Customer_098,Mumbai,Mumbai Kitchen,Pizza,1,254.37,10,33,Debit Card,Delivered,4.0
+FD1381,2025-09-16,Customer_005,Bengaluru,Bengaluru Spice House,Chinese,4,527.99,20,32,UPI,Delivered,3.0
+FD1382,2025-06-27,Customer_024,Delhi,Delhi Express,Chinese,3,521.64,15,28,Cash,Delivered,4.0
+FD1383,2025-04-30,Customer_057,Mumbai,Mumbai Cafe,Pizza,3,519.43,20,49,UPI,Delivered,5.0
+FD1384,2026-07-21,Customer_005,Ahmedabad,Ahmedabad Kitchen,Chinese,2,333.59,10,25,Wallet,Delivered,4.0
+FD1385,2026-02-18,Customer_036,Nashik,Nashik Cafe,Chinese,3,744.61,0,32,UPI,Delivered,5.0
+FD1386,2025-05-01,Customer_016,Delhi,Delhi Cafe,Healthy,1,244.81,10,22,Credit Card,Cancelled,
+FD1387,2026-03-12,Customer_094,Ahmedabad,Ahmedabad Express,Desserts,1,243.55,5,42,Cash,Delivered,5.0
+FD1388,2025-10-05,Customer_007,Nashik,Nashik Express,Biryani,1,615.02,10,38,Credit Card,Cancelled,
+FD1389,2025-02-12,Customer_015,Delhi,Delhi Bistro,Chinese,1,482.79,0,24,UPI,Delivered,5.0
+FD1390,2025-10-29,Customer_020,Ahmedabad,Ahmedabad Cafe,Chinese,5,1016.03,15,10,UPI,Delivered,4.0
+FD1391,2025-05-05,Customer_015,Pune,Pune Food Hub,Chinese,1,114.7,10,32,Debit Card,Delivered,5.0
+FD1392,2025-06-14,Customer_057,Bengaluru,Bengaluru Express,Healthy,3,578.12,0,41,UPI,Delivered,3.0
+FD1393,2026-08-12,Customer_037,Hyderabad,Hyderabad Kitchen,Indian,2,375.35,0,11,Credit Card,Delivered,4.0
+FD1394,2026-04-21,Customer_092,Bengaluru,Bengaluru Bistro,Biryani,1,286.13,5,13,UPI,Delivered,3.0
+FD1395,2025-04-01,Customer_027,Chennai,Chennai Kitchen,Biryani,3,1009.16,5,37,UPI,Delivered,4.0
+FD1396,2026-07-24,Customer_054,Delhi,Delhi Spice House,South Indian,3,247.11,15,27,UPI,Delivered,4.0
+FD1397,2026-01-20,Customer_067,Nashik,Nashik Food Hub,Healthy,2,464.0,5,40,Credit Card,Delivered,4.0
+FD1398,2026-08-09,Customer_063,Ahmedabad,Ahmedabad Kitchen,Pizza,2,660.0,20,40,Credit Card,Delayed,3.0
+FD1399,2026-05-16,Customer_080,Chennai,Chennai Cafe,South Indian,3,468.62,5,50,UPI,Delivered,3.0
+FD1400,2025-08-16,Customer_021,Bengaluru,Bengaluru Kitchen,Indian,3,376.46,25,22,Debit Card,Delivered,3.0
+FD1401,2025-12-25,Customer_051,Ahmedabad,Ahmedabad Spice House,Desserts,1,124.34,0,14,Credit Card,Delivered,4.0
+FD1402,2025-12-22,Customer_081,Nagpur,Nagpur Spice House,Indian,3,427.32,15,26,UPI,Delivered,4.0
+FD1403,2026-04-27,Customer_087,Thane,Thane Kitchen,Pizza,2,441.14,5,29,UPI,Delivered,3.0
+FD1404,2025-06-16,Customer_062,Hyderabad,Hyderabad Cafe,Indian,1,453.06,0,64,UPI,Delivered,3.0
+FD1405,2025-08-12,Customer_066,Ahmedabad,Ahmedabad Express,Pizza,2,190.02,15,14,Cash,Delivered,4.0
+FD1406,2025-06-14,Customer_087,Bengaluru,Bengaluru Express,Healthy,2,527.73,0,43,UPI,Delivered,4.0
+FD1407,2025-07-18,Customer_063,Bengaluru,Bengaluru Kitchen,Chinese,1,331.77,0,44,UPI,Delivered,4.0
+FD1408,2025-04-19,Customer_095,Pune,Pune Express,Biryani,2,152.75,0,40,Wallet,Delivered,5.0
+FD1409,2025-01-26,Customer_013,Pune,Pune Kitchen,South Indian,1,379.28,0,21,Wallet,Delivered,3.0
+FD1410,2026-09-21,Customer_035,Mumbai,Mumbai Cafe,Desserts,5,742.84,5,20,Wallet,Delivered,1.0
+FD1411,2025-02-20,Customer_012,Thane,Thane Spice House,Biryani,3,791.27,10,44,Cash,Delivered,5.0
+FD1412,2026-08-18,Customer_010,Ahmedabad,Ahmedabad Food Hub,Burger,6,742.15,15,18,UPI,Delivered,3.0
+FD1413,2025-01-04,Customer_048,Chennai,Chennai Bistro,Indian,1,135.7,20,41,UPI,Cancelled,
+FD1414,2026-06-05,Customer_023,Bengaluru,Bengaluru Bistro,Biryani,1,291.39,10,26,UPI,Delivered,3.0
+FD1415,2025-08-09,Customer_041,Nashik,Nashik Cafe,Pizza,1,257.97,0,27,UPI,Delivered,4.0
+FD1416,2025-12-13,Customer_044,Ahmedabad,Ahmedabad Express,Pizza,1,176.76,20,20,Cash,Delivered,4.0
+FD1417,2025-07-09,Customer_063,Bengaluru,Bengaluru Food Hub,Desserts,4,585.86,10,37,UPI,Delivered,3.0
+FD1418,2025-11-25,Customer_095,Delhi,Delhi Bistro,Burger,2,180.87,0,23,Credit Card,Delivered,5.0
+FD1419,2025-10-30,Customer_085,Thane,Thane Express,South Indian,1,92.16,10,10,Credit Card,Delivered,5.0
+FD1420,2025-12-21,Customer_038,Nagpur,Nagpur Express,Indian,2,452.33,15,26,Credit Card,Delivered,4.0
+FD1421,2025-09-21,Customer_033,Thane,Thane Kitchen,Burger,2,154.72,0,24,UPI,Delivered,4.0
+FD1422,2025-12-26,Customer_078,Chennai,Chennai Bistro,Pizza,3,895.14,0,33,Credit Card,Delivered,4.0
+FD1423,2026-07-07,Customer_013,Nagpur,Nagpur Express,Burger,1,174.61,10,19,UPI,Delivered,5.0
+FD1424,2025-10-19,Customer_055,Thane,Thane Bistro,Indian,1,248.85,5,29,Debit Card,Delivered,2.0
+FD1425,2025-08-31,Customer_043,Bengaluru,Bengaluru Cafe,Chinese,3,669.02,20,24,Credit Card,Cancelled,
+FD1426,2025-03-31,Customer_019,Delhi,Delhi Cafe,Biryani,2,594.26,0,52,UPI,Delivered,5.0
+FD1427,2025-08-30,Customer_062,Ahmedabad,Ahmedabad Express,Biryani,2,513.63,20,52,Wallet,Delivered,5.0
+FD1428,2025-03-26,Customer_033,Bengaluru,Bengaluru Cafe,Pizza,1,134.46,5,37,Cash,Delivered,5.0
+FD1429,2025-05-03,Customer_019,Mumbai,Mumbai Kitchen,Pizza,3,597.73,10,30,Credit Card,Delivered,3.0
+FD1430,2026-09-30,Customer_066,Delhi,Delhi Food Hub,Desserts,5,741.11,5,37,Credit Card,Delivered,4.0
+FD1431,2025-03-02,Customer_018,Delhi,Delhi Bistro,Biryani,2,298.5,10,45,Cash,Delivered,5.0
+FD1432,2025-11-19,Customer_068,Nagpur,Nagpur Food Hub,Pizza,3,1120.87,15,11,Cash,Delivered,5.0
+FD1433,2026-07-13,Customer_017,Hyderabad,Hyderabad Express,Indian,2,414.06,0,42,UPI,Delivered,4.0
+FD1434,2026-09-30,Customer_044,Nashik,Nashik Cafe,Indian,1,213.27,0,34,UPI,Delayed,2.0
+FD1435,2025-04-10,Customer_081,Mumbai,Mumbai Spice House,South Indian,1,237.33,15,29,UPI,Cancelled,
+FD1436,2025-04-21,Customer_023,Nagpur,Nagpur Kitchen,Chinese,3,349.63,10,20,Credit Card,Delivered,4.0
+FD1437,2025-09-07,Customer_077,Thane,Thane Bistro,South Indian,4,428.34,5,10,UPI,Cancelled,
+FD1438,2026-01-07,Customer_073,Thane,Thane Kitchen,Healthy,2,343.28,15,34,UPI,Delivered,3.0
+FD1439,2026-10-05,Customer_091,Chennai,Chennai Food Hub,Healthy,1,251.0,5,43,Debit Card,Cancelled,
+FD1440,2025-05-20,Customer_017,Nashik,Nashik Food Hub,Healthy,2,346.62,10,28,Credit Card,Delivered,4.0
+FD1441,2025-04-21,Customer_072,Delhi,Delhi Food Hub,Biryani,1,408.05,15,19,Debit Card,Delayed,3.0
+FD1442,2025-06-20,Customer_094,Pune,Pune Kitchen,Burger,3,513.04,10,46,Debit Card,Delivered,5.0
+FD1443,2026-08-09,Customer_077,Bengaluru,Bengaluru Food Hub,Burger,5,610.38,15,16,UPI,Delivered,4.0
+FD1444,2025-01-22,Customer_019,Ahmedabad,Ahmedabad Cafe,Biryani,3,420.51,15,37,Debit Card,Delivered,4.0
+FD1445,2025-09-12,Customer_083,Hyderabad,Hyderabad Food Hub,Healthy,2,583.41,5,51,Wallet,Delivered,4.0
+FD1446,2025-03-22,Customer_011,Delhi,Delhi Express,Chinese,2,372.94,15,22,Debit Card,Delivered,3.0
+FD1447,2025-04-16,Customer_059,Pune,Pune Cafe,Indian,1,454.3,0,38,UPI,Delivered,5.0
+FD1448,2026-09-06,Customer_050,Pune,Pune Kitchen,South Indian,1,157.92,5,12,Cash,Delivered,4.0
+FD1449,2025-01-03,Customer_054,Delhi,Delhi Cafe,Biryani,3,658.13,0,50,UPI,Delivered,5.0
+FD1450,2025-08-04,Customer_052,Pune,Pune Food Hub,Burger,1,436.15,5,25,UPI,Delivered,4.0
+FD1451,2026-09-05,Customer_004,Mumbai,Mumbai Express,Indian,3,368.9,5,38,Credit Card,Delivered,4.0
+FD1452,2026-02-12,Customer_051,Chennai,Chennai Spice House,Indian,2,534.31,0,12,Credit Card,Delivered,5.0
+FD1453,2025-02-18,Customer_094,Thane,Thane Kitchen,Healthy,2,368.47,5,38,Cash,Delivered,4.0
+FD1454,2025-11-08,Customer_044,Nashik,Nashik Bistro,Pizza,2,491.97,5,16,Credit Card,Delivered,4.0
+FD1455,2026-10-12,Customer_028,Delhi,Delhi Bistro,Burger,1,164.37,5,33,Credit Card,Delivered,4.0
+FD1456,2025-09-26,Customer_100,Delhi,Delhi Spice House,South Indian,3,268.08,15,28,UPI,Delivered,4.0
+FD1457,2025-12-21,Customer_010,Thane,Thane Kitchen,Burger,2,247.67,0,43,UPI,Delivered,4.0
+FD1458,2025-12-23,Customer_049,Ahmedabad,Ahmedabad Cafe,Biryani,2,396.33,5,32,UPI,Delivered,4.0
+FD1459,2026-03-19,Customer_052,Bengaluru,Bengaluru Kitchen,Burger,1,173.37,5,55,Debit Card,Delivered,4.0
+FD1460,2025-05-07,Customer_048,Bengaluru,Bengaluru Kitchen,Chinese,1,327.07,0,43,UPI,Delivered,4.0
+FD1461,2026-07-16,Customer_093,Hyderabad,Hyderabad Spice House,Indian,4,830.2,10,31,Credit Card,Delayed,2.0
+FD1462,2026-10-24,Customer_043,Ahmedabad,Ahmedabad Bistro,Pizza,4,714.09,10,21,UPI,Delivered,2.0
+FD1463,2025-04-07,Customer_098,Chennai,Chennai Kitchen,Healthy,1,121.15,15,40,Credit Card,Delivered,4.0
+FD1464,2026-07-02,Customer_007,Nashik,Nashik Bistro,Desserts,2,272.52,0,34,Credit Card,Delivered,4.0
+FD1465,2026-07-01,Customer_074,Nagpur,Nagpur Food Hub,Biryani,1,448.22,0,19,Credit Card,Delivered,4.0
+FD1466,2026-05-12,Customer_060,Mumbai,Mumbai Food Hub,Burger,6,921.49,20,27,UPI,Delivered,3.0
+FD1467,2025-09-06,Customer_025,Chennai,Chennai Bistro,Chinese,2,524.24,20,56,UPI,Delivered,4.0
+FD1468,2025-11-11,Customer_023,Pune,Pune Bistro,Indian,1,171.64,20,25,UPI,Delivered,5.0
+FD1469,2026-07-16,Customer_072,Pune,Pune Kitchen,Burger,3,534.28,5,44,Cash,Delivered,4.0
+FD1470,2025-04-14,Customer_064,Thane,Thane Cafe,Chinese,2,364.61,5,45,Credit Card,Delivered,3.0
+FD1471,2026-07-09,Customer_062,Ahmedabad,Ahmedabad Bistro,South Indian,2,250.8,10,16,Cash,Delivered,4.0
+FD1472,2026-09-09,Customer_006,Mumbai,Mumbai Kitchen,Pizza,4,651.1,10,16,Credit Card,Delivered,3.0
+FD1473,2026-04-02,Customer_060,Pune,Pune Express,Biryani,1,394.09,15,41,Credit Card,Delivered,4.0
+FD1474,2025-08-18,Customer_099,Ahmedabad,Ahmedabad Cafe,Biryani,2,527.24,15,38,Debit Card,Delivered,4.0
+FD1475,2026-01-10,Customer_002,Nashik,Nashik Cafe,South Indian,1,321.4,0,16,Wallet,Delivered,3.0
+FD1476,2025-02-04,Customer_047,Mumbai,Mumbai Cafe,Healthy,1,209.87,5,35,Wallet,Cancelled,
+FD1477,2026-09-16,Customer_050,Nagpur,Nagpur Kitchen,Desserts,5,489.62,20,42,UPI,Delivered,5.0
+FD1478,2025-08-18,Customer_090,Chennai,Chennai Bistro,Pizza,4,1116.5,0,44,Credit Card,Delivered,3.0
+FD1479,2025-02-09,Customer_029,Nashik,Nashik Food Hub,Burger,3,415.77,15,20,Wallet,Delivered,5.0
+FD1480,2026-06-16,Customer_048,Pune,Pune Bistro,Chinese,1,235.57,0,51,UPI,Delivered,4.0
+FD1481,2026-03-17,Customer_072,Mumbai,Mumbai Food Hub,Burger,5,940.78,15,32,UPI,Delivered,3.0
+FD1482,2026-02-21,Customer_007,Delhi,Delhi Express,Desserts,1,266.51,0,29,UPI,Delivered,5.0
+FD1483,2025-02-07,Customer_081,Thane,Thane Cafe,South Indian,2,395.6,5,23,Credit Card,Delayed,5.0
+FD1484,2026-05-18,Customer_083,Mumbai,Mumbai Spice House,Pizza,2,532.46,5,47,Wallet,Delivered,5.0
+FD1485,2026-03-03,Customer_072,Delhi,Delhi Bistro,Chinese,2,127.76,20,31,Credit Card,Delivered,5.0
+FD1486,2026-06-16,Customer_065,Pune,Pune Cafe,Pizza,2,481.55,10,31,Cash,Delivered,3.0
+FD1487,2026-07-08,Customer_075,Bengaluru,Bengaluru Kitchen,Indian,2,334.88,20,31,Debit Card,Delivered,4.0
+FD1488,2025-05-23,Customer_079,Pune,Pune Bistro,Indian,1,186.25,20,27,UPI,Delivered,4.0
+FD1489,2025-05-22,Customer_091,Ahmedabad,Ahmedabad Food Hub,Pizza,1,270.6,5,35,UPI,Delivered,3.0
+FD1490,2026-09-11,Customer_043,Thane,Thane Bistro,Pizza,1,139.32,15,50,UPI,Delayed,5.0
+FD1491,2025-12-22,Customer_046,Mumbai,Mumbai Cafe,South Indian,2,298.37,10,25,UPI,Delivered,3.0
+FD1492,2025-10-21,Customer_064,Bengaluru,Bengaluru Spice House,Biryani,3,1348.3,10,17,UPI,Delivered,2.0
+FD1493,2025-07-12,Customer_020,Chennai,Chennai Bistro,Biryani,3,731.9,5,38,UPI,Delivered,5.0
+FD1494,2026-03-04,Customer_086,Nagpur,Nagpur Kitchen,Healthy,2,570.35,5,34,Wallet,Delivered,4.0
+FD1495,2026-05-20,Customer_078,Chennai,Chennai Cafe,Indian,4,703.08,10,40,Credit Card,Delivered,3.0
+FD1496,2025-01-03,Customer_064,Pune,Pune Express,Burger,1,146.64,15,20,Credit Card,Delivered,3.0
+FD1497,2026-01-06,Customer_031,Delhi,Delhi Cafe,Chinese,3,843.51,15,51,UPI,Cancelled,
+FD1498,2026-10-27,Customer_035,Hyderabad,Hyderabad Spice House,Healthy,3,336.5,15,40,Cash,Delivered,5.0
+FD1499,2025-07-08,Customer_044,Hyderabad,Hyderabad Spice House,Burger,2,382.18,0,31,UPI,Delivered,3.0
+FD1500,2025-07-08,Customer_067,Nashik,Nashik Express,South Indian,4,727.28,5,42,Credit Card,Delivered,5.0
